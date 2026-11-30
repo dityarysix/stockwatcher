@@ -4,7 +4,7 @@
   "sektor": "Transportasi",
   "situs_resmi": "https://www.garuda-indonesia.com",
   "status_data": "tidak_dapat_diakses",
-  "catatan": "Situs resmi garuda-indonesia.com menolak akses (403) saat pengumpulan data, sehingga belum ada dokumen yang bisa dibaca.",
+  "catatan": "Situs resmi garuda-indonesia.com menolak akses (403) saat pengumpulan data, sehingga belum ada dokumen yang bisa dibaca. Pembaruan 2026-11-30: garuda-indonesia.com tetap membalas 403; tidak dicoba lagi dan tidak ada pengambilan lewat cara lain.",
   "aksi_korporasi": [],
   "laporan_keuangan": null,
   "perubahan_manajemen": []

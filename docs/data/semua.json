@@ -10525,7 +10525,7 @@
    "sektor": "Logam & mineral",
    "situs_resmi": "https://www.krakatausteel.com/investor-relations",
    "status_data": "tidak_dapat_diakses",
-   "catatan": "Situs resmi (krakatausteel.com) membalas HTTP 403 pada beranda dan halaman Hubungan Investor (diakses 2026-11-30 dengan user-agent jujur). Sesuai panduan, pengambilan dihentikan untuk situs ini dan tidak ada data yang diambil dari sumber lain. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan.",
+   "catatan": "Situs resmi (krakatausteel.com) membalas HTTP 403 pada beranda dan halaman Hubungan Investor (diakses 2026-11-30 dengan user-agent jujur). Sesuai panduan, pengambilan dihentikan untuk situs ini dan tidak ada data yang diambil dari sumber lain. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan. Pembaruan 2026-11-30: situs krakatausteel.com tetap membalas 403; tidak dicoba lagi dan tidak ada pengambilan lewat cara lain.",
    "aksi_korporasi": [],
    "laporan_keuangan": null,
    "perubahan_manajemen": [],
@@ -10537,7 +10537,7 @@
    "sektor": "Konstruksi",
    "situs_resmi": "https://www.adhi.co.id/investor-relations",
    "status_data": "tidak_dapat_diakses",
-   "catatan": "Koneksi ke situs resmi (adhi.co.id) ditutup oleh peer (connection reset) pada dua percobaan pada 2026-11-30 di beranda dan halaman Hubungan Investor; proxy mencatat tunnel ditutup sebelum pertukaran selesai, bukan penolakan kebijakan. Pengambilan dihentikan untuk situs ini dan tidak ada data dari sumber lain yang dipakai. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan.",
+   "catatan": "Koneksi ke situs resmi (adhi.co.id) ditutup oleh peer (connection reset) pada dua percobaan pada 2026-11-30 di beranda dan halaman Hubungan Investor; proxy mencatat tunnel ditutup sebelum pertukaran selesai, bukan penolakan kebijakan. Pengambilan dihentikan untuk situs ini dan tidak ada data dari sumber lain yang dipakai. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan. Percobaan ulang 2026-11-30 (satu kali, user-agent jujur, verifikasi TLS aktif) juga gagal: koneksi ditutup (curl 35, TLS/koneksi). Tidak ada data dari sumber lain yang dipakai.",
    "aksi_korporasi": [],
    "laporan_keuangan": null,
    "perubahan_manajemen": [],
@@ -10814,7 +10814,7 @@
    "sektor": "Konstruksi",
    "situs_resmi": "https://www.waskita.co.id/",
    "status_data": "tidak_dapat_diakses",
-   "catatan": "Situs resmi (waskita.co.id) membalas koneksi ditutup (connection reset) pada tiga percobaan, termasuk satu percobaan ulang setelah jeda, dan di kedua alamat www maupun non-www, pada 2026-11-30. Tidak ada halaman Hubungan Investor yang dapat dibuka, sehingga pengambilan dihentikan untuk situs ini dan tidak ada data dari sumber lain yang dipakai. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan.",
+   "catatan": "Situs resmi (waskita.co.id) membalas koneksi ditutup (connection reset) pada tiga percobaan, termasuk satu percobaan ulang setelah jeda, dan di kedua alamat www maupun non-www, pada 2026-11-30. Tidak ada halaman Hubungan Investor yang dapat dibuka, sehingga pengambilan dihentikan untuk situs ini dan tidak ada data dari sumber lain yang dipakai. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan. Percobaan ulang 2026-11-30 (satu kali, user-agent jujur, verifikasi TLS aktif) juga gagal: koneksi ditutup (curl 35). Tidak ada data dari sumber lain yang dipakai.",
    "aksi_korporasi": [],
    "laporan_keuangan": null,
    "perubahan_manajemen": [],
@@ -10826,7 +10826,7 @@
    "sektor": "Konstruksi",
    "situs_resmi": "https://www.wika.co.id/",
    "status_data": "tidak_dapat_diakses",
-   "catatan": "Situs resmi (wika.co.id) membalas koneksi ditutup (connection reset) pada tiga percobaan, termasuk satu percobaan ulang setelah jeda, di beranda dan halaman Hubungan Investor, pada 2026-11-30. Pengambilan dihentikan untuk situs ini dan tidak ada data dari sumber lain yang dipakai. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan.",
+   "catatan": "Situs resmi (wika.co.id) membalas koneksi ditutup (connection reset) pada tiga percobaan, termasuk satu percobaan ulang setelah jeda, di beranda dan halaman Hubungan Investor, pada 2026-11-30. Pengambilan dihentikan untuk situs ini dan tidak ada data dari sumber lain yang dipakai. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan. Percobaan ulang 2026-11-30 (satu kali, user-agent jujur, verifikasi TLS aktif) juga gagal: koneksi ditutup (curl 35). Tidak ada data dari sumber lain yang dipakai.",
    "aksi_korporasi": [],
    "laporan_keuangan": null,
    "perubahan_manajemen": [],
@@ -10838,7 +10838,7 @@
    "sektor": "Infrastruktur",
    "situs_resmi": "https://www.jasamarga.com/id/investor-relations",
    "status_data": "tidak_dapat_diakses",
-   "catatan": "Situs resmi (jasamarga.com) membalas koneksi ditutup (connection reset) pada beberapa percobaan pada 2026-11-30, termasuk percobaan ulang dengan CA bundle proxy (verifikasi TLS tetap aktif; sebelumnya muncul kesalahan sertifikat lokal pada satu alamat). Pengambilan dihentikan untuk situs ini dan tidak ada data dari sumber lain yang dipakai. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan.",
+   "catatan": "Situs resmi (jasamarga.com) membalas koneksi ditutup (connection reset) pada beberapa percobaan pada 2026-11-30, termasuk percobaan ulang dengan CA bundle proxy (verifikasi TLS tetap aktif; sebelumnya muncul kesalahan sertifikat lokal pada satu alamat). Pengambilan dihentikan untuk situs ini dan tidak ada data dari sumber lain yang dipakai. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan. Percobaan ulang 2026-11-30 (satu kali, user-agent jujur, verifikasi TLS aktif) juga gagal: sertifikat TLS situs tidak dapat diverifikasi (curl 60). Verifikasi TLS tidak dimatikan; pengambilan dihentikan untuk situs ini.",
    "aksi_korporasi": [],
    "laporan_keuangan": null,
    "perubahan_manajemen": [],
@@ -11002,7 +11002,7 @@
    "sektor": "Kesehatan",
    "situs_resmi": "https://www.indofarma.co.id/investor-relations",
    "status_data": "tidak_dapat_diakses",
-   "catatan": "Situs resmi (indofarma.co.id) membalas koneksi ditutup (connection reset) pada dua kali percobaan, termasuk percobaan ulang setelah jeda, di beranda dan halaman Hubungan Investor, pada 2026-11-30. Pengambilan dihentikan untuk situs ini dan tidak ada data dari sumber lain yang dipakai. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan.",
+   "catatan": "Situs resmi (indofarma.co.id) membalas koneksi ditutup (connection reset) pada dua kali percobaan, termasuk percobaan ulang setelah jeda, di beranda dan halaman Hubungan Investor, pada 2026-11-30. Pengambilan dihentikan untuk situs ini dan tidak ada data dari sumber lain yang dipakai. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan. Percobaan ulang 2026-11-30 (satu kali, user-agent jujur, verifikasi TLS aktif) juga gagal: koneksi ditutup (curl 35). Tidak ada data dari sumber lain yang dipakai.",
    "aksi_korporasi": [],
    "laporan_keuangan": null,
    "perubahan_manajemen": [],
@@ -11014,7 +11014,7 @@
    "sektor": "Transportasi",
    "situs_resmi": "https://www.garuda-indonesia.com",
    "status_data": "sebagian",
-   "catatan": "Situs resmi garuda-indonesia.com menolak akses (403) saat pengumpulan data, sehingga belum ada dokumen yang bisa dibaca. Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
+   "catatan": "Situs resmi garuda-indonesia.com menolak akses (403) saat pengumpulan data, sehingga belum ada dokumen yang bisa dibaca. Pembaruan 2026-11-30: garuda-indonesia.com tetap membalas 403; tidak dicoba lagi dan tidak ada pengambilan lewat cara lain. Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
    "aksi_korporasi": [],
    "laporan_keuangan": {
     "periode": "30 September 2026 (9 bulan)",
@@ -11152,7 +11152,7 @@
    "sektor": "Properti",
    "situs_resmi": "https://www.adhicommuter.co.id",
    "status_data": "tidak_dapat_diakses",
-   "catatan": "Situs resmi adhicommuter.co.id tidak dapat dijangkau (502) saat pengumpulan data.",
+   "catatan": "Situs resmi adhicommuter.co.id tidak dapat dijangkau (502) saat pengumpulan data. Percobaan ulang 2026-11-30 (satu kali, user-agent jujur, verifikasi TLS aktif) juga gagal: koneksi ditutup (curl 56) dan sebelumnya 502. Tidak ada data dari sumber lain yang dipakai.",
    "aksi_korporasi": [],
    "laporan_keuangan": null,
    "perubahan_manajemen": [],
@@ -11164,48 +11164,75 @@
    "sektor": "Material dasar",
    "situs_resmi": "https://solusibangunindonesia.com",
    "status_data": "sebagian",
-   "catatan": "Laporan 30 September 2026 belum ditemukan di situs resmi yang bisa diakses. Yang dipakai adalah laporan resmi 30 September 2025 (periode sebelumnya). Keputusan RUPS dan aksi korporasi 2026 belum tercatat.",
-   "aksi_korporasi": [],
+   "catatan": "Pembaruan 2026-11-30: (1) RUPSLB 27 November 2026 sudah diverifikasi dari siaran pers resmi di solusibangunindonesia.com (tanggal 27 November 2026) dan dicatat sebagai dua entri aksi korporasi; menurut siaran pers, tidak ada perubahan pengurus dalam RUPSLB tersebut. (2) Laporan keuangan diganti dari 30 September 2025 ke 30 Juni 2026 (interim, tidak diaudit) karena lebih baru; laporan 30 September 2026 belum ditemukan di halaman laporan keuangan konsolidasi situs resmi. (3) Catatan perlu keputusan pemilik proyek: RUPSLB 25 September 2026 (pemberhentian Fadlansyah Lubis, pengangkatan Daniel Tumpal Sumurung Simanjuntak sebagai Komisaris Utama, susunan Dewan Direksi, dan penyesuaian Pasal 3 Anggaran Dasar) tercantum di siaran pers resmi 25 September 2026, tetapi di luar rentang pengumpulan minggu ini sehingga belum ditulis. Tanggal RUPSLB di sesi sebelumnya (27 November) sudah cocok dengan siaran pers 27 November; yang 25 September adalah RUPSLB lain.",
+   "aksi_korporasi": [
+    {
+     "tanggal": "2026-11-27",
+     "jenis": "Lainnya",
+     "judul": "RUPSLB 27 November 2026: persetujuan studi kelayakan pengaktifan kegiatan usaha perdagangan besar bahan konstruksi (KBLI 46733)",
+     "ringkasan": "Berdasarkan siaran pers resmi perseroan tanggal 27 November 2026. RUPSLB Jumat 27 November 2026 menyetujui studi kelayakan pengaktifan kegiatan usaha perdagangan besar bahan konstruksi dari tanah liat, kapur, semen, atau kaca (KBLI 46733). Persetujuan ini bagian dari pemenuhan POJK No. 17/POJK.04/2020 tentang Transaksi Material dan Perubahan Kegiatan Usaha. Rencana tersebut tercantum dalam keterbukaan informasi 21 Oktober 2026 dan perubahan/tambahan keterbukaan 25 November 2026 (kedua dokumen itu belum dibuka dan belum dikutip).",
+     "sumber": [
+      {
+       "judul": "Siaran pers: Solusi Bangun Indonesia Optimalkan Model Bisnis, Perluas Peluang Pasar Bahan Konstruksi (27 November 2026)",
+       "url": "https://solusibangunindonesia.com/solusi-bangun-indonesia-optimalkan-model-bisnis-perluas-peluang-pasar-bahan-konstruksi/",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-11-27",
+     "jenis": "Lainnya",
+     "judul": "RUPSLB 27 November 2026: pendelegasian persetujuan RKAP 2027 kepada Dewan Komisaris",
+     "ringkasan": "Berdasarkan siaran pers resmi perseroan tanggal 27 November 2026. RUPSLB 27 November 2026 menyetujui pendelegasian kewenangan persetujuan RKAP 2027, termasuk perubahannya, kepada Dewan Komisaris dengan terlebih dahulu memperoleh persetujuan Pemegang Saham Mayoritas.",
+     "sumber": [
+      {
+       "judul": "Siaran pers: Solusi Bangun Indonesia Optimalkan Model Bisnis, Perluas Peluang Pasar Bahan Konstruksi (27 November 2026)",
+       "url": "https://solusibangunindonesia.com/solusi-bangun-indonesia-optimalkan-model-bisnis-perluas-peluang-pasar-bahan-konstruksi/",
+       "diakses": "2026-11-30"
+      }
+     ]
+    }
+   ],
    "laporan_keuangan": {
-    "periode": "30 September 2025 (9 bulan)",
-    "pembanding_lr": "30 September 2024 (9 bulan)",
-    "pembanding_neraca": "31 Desember 2024",
+    "periode": "30 Juni 2026 (6 bulan)",
+    "pembanding_lr": "30 Juni 2025 (6 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
     "satuan": "juta rupiah",
     "format": "umum",
     "audit": "Tidak diaudit (konsolidasian interim)",
     "pos": {
      "aset": [
-      20362362,
-      21046352
+      20420307,
+      20379501
      ],
      "pendapatan": [
-      7878869,
-      8744663
+      5502337,
+      4973697
      ],
      "beban_usaha": [
-      956737,
-      933871
+      765264,
+      574043
      ],
      "laba_bersih": [
-      474524,
-      422535
+      278007,
+      266527
      ],
      "liabilitas": [
-      7342040,
-      8132242
+      7251164,
+      7174882
      ]
     },
     "label": {
      "pendapatan": "Pendapatan",
-     "beban_usaha": "Beban usaha (distribusi dan penjualan + umum dan administrasi)",
-     "laba_bersih": "Laba periode berjalan (belum dipisahkan ke pemilik entitas induk)",
-     "liabilitas": "Total liabilitas"
+     "beban_usaha": "Beban usaha (distribusi dan penjualan 619.846 + umum dan administrasi 145.418; pembanding 430.204 + 143.839)",
+     "laba_bersih": "Laba periode berjalan yang dapat diatribusikan kepada pemilik entitas induk",
+     "liabilitas": "Jumlah liabilitas"
     },
-    "catatan": "Angka sesuai laporan resmi 30 September 2025 dan periode pembanding.",
+    "catatan": "Angka dicek ulang dari PDF laporan interim resmi (pdftotext -layout). Beban usaha = distribusi dan penjualan + umum dan administrasi, tidak termasuk beban pokok pendapatan. Laba periode berjalan sama dengan laba yang diatribusikan kepada pemilik entitas induk (tidak ada kepentingan non-pengendali pada laba). Menggantikan laporan 30 September 2025 karena periode 30 Juni 2026 lebih baru.",
     "sumber": [
      {
-      "judul": "Laporan keuangan konsolidasian interim 30 September 2025 (resmi)",
-      "url": "https://solusibangunindonesia.com/wp-content/uploads/2025/11/PT-Solusi-Bangun-Indonesia-Tbk-dan-Entitas-Anak-30-September-2025.pdf",
+      "judul": "Laporan keuangan konsolidasian interim 30 Juni 2026 (tidak diaudit, resmi)",
+      "url": "https://solusibangunindonesia.com/media/2026/09/PT-Solusi-Bangun-Indonesia-Tbk-dan-Entitas-Anak-30-Jun-2026-.pdf",
       "diakses": "2026-11-30"
      }
     ]
@@ -11218,8 +11245,8 @@
    "nama": "Wijaya Karya Beton Tbk",
    "sektor": "Material dasar",
    "situs_resmi": "https://investor.wika-beton.co.id",
-   "status_data": "tidak_dapat_diakses",
-   "catatan": "Situs investor WIKA Beton (investor.wika-beton.co.id) tidak menampilkan laporan 2026 yang bisa diakses saat pengumpulan data. Berita pihak ketiga tidak dipakai sebagai sumber utama.",
+   "status_data": "sebagian",
+   "catatan": "Pembaruan 2026-11-30: halaman investor investor.wika-beton.co.id kini dapat diakses (halaman utama dan newsroom 2026). Tidak ditemukan dokumen yang terbit 23-30 November 2026 pada halaman yang terbaca, sehingga tidak ada entri baru. Daftar newsroom dan keterbukaan lengkap belum dapat ditelusuri penuh (sebagian konten dimuat lewat JavaScript) dan laporan keuangan 2026 belum dikumpulkan.",
    "aksi_korporasi": [],
    "laporan_keuangan": null,
    "perubahan_manajemen": [],
@@ -11229,9 +11256,9 @@
    "kode": "PPRO",
    "nama": "PP Properti Tbk",
    "sektor": "Properti",
-   "situs_resmi": "https://www.pp-properti.com",
-   "status_data": "tidak_dapat_diakses",
-   "catatan": "Halaman investor pp-properti.com tidak tersedia (404) saat pengumpulan data.",
+   "situs_resmi": "https://pp-properti.com/informasi-investor/rups",
+   "status_data": "sebagian",
+   "catatan": "Pembaruan 2026-11-30: situs pp-properti.com kini dapat diakses (sebelumnya 404 pada alamat www). Halaman RUPS dan berita perusahaan memuat dokumen RUPSLB 2026 (pemanggilan 30 September 2026, pengumuman 15 September, tata tertib 15 Oktober, ringkasan risalah 23 Oktober, dan berita 26 Oktober tentang melengkapi susunan direksi), tetapi tidak ada dokumen yang terbit 23-30 November 2026, sehingga tidak ada entri baru. Dokumen Oktober tersebut di luar rentang minggu ini; belum ditulis di file ini dan perlu keputusan pemilik proyek. Laporan keuangan dan aksi korporasi lain belum dikumpulkan.",
    "aksi_korporasi": [],
    "laporan_keuangan": null,
    "perubahan_manajemen": [],
@@ -11243,7 +11270,7 @@
    "sektor": "Material dasar",
    "situs_resmi": "https://www.waskitabetonprecast.com",
    "status_data": "tidak_dapat_diakses",
-   "catatan": "Situs resmi waskitabetonprecast.com tidak dapat dijangkau (502) saat pengumpulan data.",
+   "catatan": "Situs resmi waskitabetonprecast.com tidak dapat dijangkau (502) saat pengumpulan data. Percobaan ulang 2026-11-30 (satu kali, user-agent jujur, verifikasi TLS aktif) juga gagal: koneksi ditutup (curl 56) dan sebelumnya 502. Tidak ada data dari sumber lain yang dipakai.",
    "aksi_korporasi": [],
    "laporan_keuangan": null,
    "perubahan_manajemen": [],
@@ -11255,7 +11282,7 @@
    "sektor": "Konstruksi",
    "situs_resmi": "https://www.wika-gedung.co.id",
    "status_data": "tidak_dapat_diakses",
-   "catatan": "Situs resmi wika-gedung.co.id tidak dapat dijangkau (502) saat pengumpulan data.",
+   "catatan": "Situs resmi wika-gedung.co.id tidak dapat dijangkau (502) saat pengumpulan data. Percobaan ulang 2026-11-30 (satu kali, user-agent jujur, verifikasi TLS aktif) juga gagal: koneksi ditutup (curl 56) dan sebelumnya 502. Tidak ada data dari sumber lain yang dipakai.",
    "aksi_korporasi": [],
    "laporan_keuangan": null,
    "perubahan_manajemen": [],
