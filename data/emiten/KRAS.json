@@ -4,7 +4,7 @@
   "sektor": "Logam & mineral",
   "situs_resmi": "https://www.krakatausteel.com/investor-relations",
   "status_data": "tidak_dapat_diakses",
-  "catatan": "Situs resmi (krakatausteel.com) membalas HTTP 403 pada beranda dan halaman Hubungan Investor (diakses 2026-11-30 dengan user-agent jujur). Sesuai panduan, pengambilan dihentikan untuk situs ini dan tidak ada data yang diambil dari sumber lain. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan.",
+  "catatan": "Situs resmi (krakatausteel.com) membalas HTTP 403 pada beranda dan halaman Hubungan Investor (diakses 2026-11-30 dengan user-agent jujur). Sesuai panduan, pengambilan dihentikan untuk situs ini dan tidak ada data yang diambil dari sumber lain. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan. Pembaruan 2026-11-30: situs krakatausteel.com tetap membalas 403; tidak dicoba lagi dan tidak ada pengambilan lewat cara lain.",
   "aksi_korporasi": [],
   "laporan_keuangan": null,
   "perubahan_manajemen": []

@@ -4,7 +4,7 @@
   "sektor": "Makanan & minuman",
   "situs_resmi": "https://wahana-interfood.com/information-disclosure/",
   "status_data": "sebagian",
-  "catatan": "Situs resmi wahana-interfood.com (Win&Co Group) dapat diakses. Situs merek chocolatemonggo.com membalas 403/Cloudflare dan tidak dipakai. Dokumen keterbukaan rinci untuk rencana akuisisi PT Sari Murni Abadi (Momogi Group) tidak ditemukan di situs; yang ada hanya artikel berita perusahaan (CSPA ditandatangani 6 Mei 2026) dan uraian penggunaan dana di prospektus PMHMETD III. Per 30 September 2026 akuisisi belum tercermin di laporan keuangan. RUPST 12 Juni 2026 memutuskan tidak membagikan dividen dan tidak ada mata acara perubahan pengurus. Ringkasan risalah RUPST yang tersedia hanya versi bahasa Inggris.",
+  "catatan": "Situs resmi wahana-interfood.com (Win&Co Group) dapat diakses. Situs merek chocolatemonggo.com membalas 403/Cloudflare dan tidak dipakai. Dokumen keterbukaan rinci untuk rencana akuisisi PT Sari Murni Abadi (Momogi Group) tidak ditemukan di situs; yang ada hanya artikel berita perusahaan (CSPA ditandatangani 6 Mei 2026) dan uraian penggunaan dana di prospektus PMHMETD III. Per 30 September 2026 akuisisi belum tercermin di laporan keuangan. RUPST 12 Juni 2026 memutuskan tidak membagikan dividen dan tidak ada mata acara perubahan pengurus. Ringkasan risalah RUPST yang tersedia hanya versi bahasa Inggris. Pembaruan 30 November 2026: ditambahkan laporan fakta material 27 November 2026 tentang likuidasi tiga anak usaha nonoperasional; laporan keuangan belum diganti karena belum ada periode yang lebih baru dari 30 September 2026.",
   "aksi_korporasi": [
     {
       "tanggal": "2026-04-17",
@@ -26,6 +26,15 @@
       "sumber": [
         {"judul": "Berita perusahaan: Win&Co Group perkuat strategi bisnis regional (29 Juli 2026)", "url": "https://wahana-interfood.com/winco-vietnam-expansion/", "diakses": "2026-11-23"},
         {"judul": "Informasi tambahan dan/atau perbaikan atas Prospektus Ringkas PMHMETD III (penggunaan dana)", "url": "https://wahana-interfood.com/wp-content/uploads/2026/07/RI-COCO-2026-Informasi-tambahan-dan-atau-perbaikan-atas-Intam-Ringkas.pdf", "diakses": "2026-11-23"}
+      ]
+    },
+    {
+      "tanggal": "2026-11-27",
+      "jenis": "Lainnya",
+      "judul": "Pembubaran dan likuidasi tiga anak usaha nonoperasional (BKI, BKK, WNC)",
+      "ringkasan": "Perseroan melaporkan bahwa PT Biji Kopi Internusa (BKI), PT Bikoin Kopi Kreasi (BKK), dan PT Winco Niagatama Corpora (WNC), yang sebelumnya tidak beroperasi, telah berakhir status badan hukumnya karena pembubaran disertai likuidasi (surat Kementerian Hukum tertanggal 27 November 2026). Ketiganya dihapus dari Daftar Perusahaan dan tidak lagi menjadi anak usaha. Menurut Perseroan, tidak ada dampak material terhadap operasi maupun keuangan. Surat laporan kepada OJK bernomor 071/WIN-OJK/XI/2026 bertanggal 30 November 2026.",
+      "sumber": [
+        {"judul": "Laporan Informasi atau Fakta Material: pembubaran dan likuidasi anak usaha nonoperasional (surat OJK 071/WIN-OJK/XI/2026)", "url": "https://wahana-interfood.com/wp-content/uploads/2026/11/1.1-Laporan_Informasi_atau_Fakta_Material_EN.pdf", "diakses": "2026-11-30"}
       ]
     }
   ],

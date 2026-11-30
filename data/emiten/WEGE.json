@@ -4,7 +4,7 @@
   "sektor": "Konstruksi",
   "situs_resmi": "https://www.wika-gedung.co.id",
   "status_data": "tidak_dapat_diakses",
-  "catatan": "Situs resmi wika-gedung.co.id tidak dapat dijangkau (502) saat pengumpulan data.",
+  "catatan": "Situs resmi wika-gedung.co.id tidak dapat dijangkau (502) saat pengumpulan data. Percobaan ulang 2026-11-30 (satu kali, user-agent jujur, verifikasi TLS aktif) juga gagal: koneksi ditutup (curl 56) dan sebelumnya 502. Tidak ada data dari sumber lain yang dipakai.",
   "aksi_korporasi": [],
   "laporan_keuangan": null,
   "perubahan_manajemen": []
