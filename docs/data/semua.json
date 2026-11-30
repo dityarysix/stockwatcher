@@ -1088,7 +1088,7 @@
    "sektor": "Jasa tambang",
    "situs_resmi": "https://petrosea.com/investor/",
    "status_data": "sebagian",
-   "catatan": "Laporan keuangan 30 September 2026 belum tersedia di halaman Financial Statements Petrosea per 23 November 2026, jadi yang dipakai laporan 30 Juni 2026. RUPST 9 April 2026 memutuskan seluruh laba bersih 2025 dijadikan saldo laba, tanpa dividen. RUPSLB 23 November 2026 (agenda: rencana PMHMETD dan penjaminan aset di atas 50% aset bersih) jatuh pada hari pengumpulan data, dan hasilnya belum tersedia.",
+   "catatan": "Laporan keuangan 30 September 2026 belum tersedia di halaman Financial Statements Petrosea per 23 November 2026, jadi yang dipakai laporan 30 Juni 2026. RUPST 9 April 2026 memutuskan seluruh laba bersih 2025 dijadikan saldo laba, tanpa dividen. RUPSLB 23 November 2026 (agenda: rencana PMHMETD dan penjaminan aset di atas 50% aset bersih) sudah diselenggarakan; ringkasan risalah dipublikasikan 24 November 2026 dan memuat keputusan menyetujui kedua agenda (lihat entri tertanggal 2026-11-23).",
    "aksi_korporasi": [
     {
      "tanggal": "2026-04-20",
@@ -1133,7 +1133,7 @@
      "tanggal": "2026-10-15",
      "jenis": "Rights issue",
      "judul": "Rencana PMHMETD hingga 170.000.000 saham baru (diajukan ke RUPSLB 23 November 2026)",
-     "ringkasan": "Perseroan mengumumkan RUPSLB 23 November 2026 untuk menyetujui PMHMETD dengan penerbitan maksimal 170.000.000 saham baru bernominal Rp5, beserta perubahan Pasal 4 ayat (2) anggaran dasar. Agenda kedua adalah persetujuan menjaminkan aset senilai lebih dari 50% aset bersih. Hasil rapat belum tersedia.",
+     "ringkasan": "Perseroan mengumumkan RUPSLB 23 November 2026 untuk menyetujui PMHMETD dengan penerbitan maksimal 170.000.000 saham baru bernominal Rp5, beserta perubahan Pasal 4 ayat (2) anggaran dasar. Agenda kedua adalah persetujuan menjaminkan aset senilai lebih dari 50% aset bersih. Hasil rapat: lihat entri tertanggal 2026-11-23.",
      "sumber": [
       {
        "judul": "Pengumuman RUPSLB 23 November 2026 (15 Oktober 2026)",
@@ -1157,6 +1157,32 @@
        "judul": "Keterbukaan Informasi Transaksi Afiliasi HDK-HDS, 26 Oktober 2026",
        "url": "https://petrosea.com/wp-content/uploads/2026/10/PTRO_DOI-AT-HDK-HDS_26102026.pdf",
        "diakses": "2026-11-23"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-11-23",
+     "jenis": "Rights issue",
+     "judul": "RUPSLB setujui PMHMETD hingga 170.000.000 saham baru bernominal Rp5",
+     "ringkasan": "Risalah RUPSLB 23 November 2026 (dipublikasikan 24 November 2026) mencatat keputusan menyetujui PMHMETD dengan penerbitan sebanyak-banyaknya 170.000.000 saham baru bernominal Rp5 serta perubahan Pasal 4 ayat (2) anggaran dasar. Dicatat 7.892.959.666 saham setuju (99,9647% dari saham yang hadir) dan 2.111.248 saham tidak setuju. Kehadiran 78,283802% dari 10.086.050.000 saham.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPSLB 23 November 2026 (PT Petrosea Tbk, 24 November 2026)",
+       "url": "https://petrosea.com/wp-content/uploads/2026/11/PTRO-Ringkasan-Hasil-RUPSLB-23-Nov-2026_ID.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-11-23",
+     "jenis": "Transaksi material",
+     "judul": "RUPSLB setujui penjaminan aset lebih dari 50% kekayaan bersih",
+     "ringkasan": "Risalah RUPSLB 23 November 2026 mencatat persetujuan menjaminkan dan/atau mengalihkan lebih dari 50% jumlah kekayaan bersih Perseroan, dalam satu transaksi atau lebih, sebagai jaminan utang Perseroan dan anak usaha. Dicatat 7.713.792.380 saham setuju (97,6956% dari saham yang hadir) dan 151.826.634 saham tidak setuju.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPSLB 23 November 2026 (PT Petrosea Tbk, 24 November 2026)",
+       "url": "https://petrosea.com/wp-content/uploads/2026/11/PTRO-Ringkasan-Hasil-RUPSLB-23-Nov-2026_ID.pdf",
+       "diakses": "2026-11-30"
       }
      ]
     }
