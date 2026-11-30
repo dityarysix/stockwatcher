@@ -137,7 +137,51 @@ def entries(items, key, cls):
     return f'<ol class="entries">{"".join(out)}</ol>'
 
 
-def emiten_page(d):
+def ringkasan_emiten(d):
+    """Paragraf ringkasan yang disusun dari data emiten itu sendiri (bukan teks umum)."""
+    kode, nama, sektor = d["kode"], d.get("nama"), d.get("sektor")
+    ak = d.get("aksi_korporasi") or []
+    mn = d.get("perubahan_manajemen") or []
+    lk = d.get("laporan_keuangan")
+    kalimat = [f"{nama} ({kode}) termasuk sektor {sektor}."]
+    if ak:
+        jenis = sorted({x.get("jenis") for x in ak if x.get("jenis")})
+        kalimat.append(f"Sejak 1 Januari 2026 tercatat {len(ak)} aksi korporasi di situs resminya, meliputi {', '.join(j.lower() for j in jenis)}.")
+    elif d.get("status_data") == "tidak_dapat_diakses" or d.get("situs_diblokir"):
+        kalimat.append("Situs resminya tidak dapat dibaca otomatis, sehingga aksi korporasinya belum tercatat.")
+    else:
+        kalimat.append("Belum ditemukan aksi korporasi di situs resminya sejak 1 Januari 2026.")
+    if mn:
+        kalimat.append(f"Ada {len(mn)} perubahan manajemen yang tercatat, terakhir pada {tgl(max(x.get('tanggal') or '' for x in mn))}.")
+    if lk and (lk.get("pos") or {}).get("laba_bersih"):
+        cur, prev = lk["pos"]["laba_bersih"]
+        p_ = ((cur - prev) / abs(prev) * 100) if prev else None
+        arah = "" if p_ is None else (f", {'naik' if p_ >= 0 else 'turun'} {angka(abs(p_), 1)}% dibanding periode yang sama tahun lalu" )
+        kalimat.append(f"Laba bersih untuk {lk.get('periode')} tercatat {money(cur, lk.get('satuan'))}{arah}.")
+    return " ".join(kalimat)
+
+
+def highlights_static(d):
+    items = [(x.get("tanggal") or "", f"{x.get('judul')}", x.get("jenis")) for x in (d.get("aksi_korporasi") or [])]
+    items += [(x.get("tanggal") or "", f"{x.get('nama')}, {x.get('jabatan')}", x.get("jenis")) for x in (d.get("perubahan_manajemen") or [])]
+    items.sort(key=lambda t: t[0], reverse=True)
+    lis = "".join(f"<li><strong>{e(tgl(t))}:</strong> {e(txt)} <span class=\"co\">({e(jn)})</span></li>" for t, txt, jn in items[:3])
+    if not lis:
+        return ""
+    return f'<section class="highlights" aria-labelledby="hl-h"><h2 id="hl-h">Yang perlu diketahui</h2><ul>{lis}</ul></section>'
+
+
+def terkait(d, semua):
+    """Emiten lain di sektor yang sama, sebagai tautan internal."""
+    lain = [x for x in semua if x["sektor"] == d["sektor"] and x["kode"] != d["kode"]]
+    lain.sort(key=lambda x: x["kode"])
+    if not lain:
+        return ""
+    links = " · ".join(f'<a href="/emiten/{x["kode"].lower()}/">{e(x["kode"])}</a>' for x in lain[:8])
+    return f'<section class="related"><h2>Emiten lain di sektor {e(d["sektor"])}</h2><p>{links}</p></section>'
+
+
+def emiten_page(d, semua=()):
     kode, lk = d["kode"], d.get("laporan_keuangan")
     blocked = d.get("status_data") == "tidak_dapat_diakses" or d.get("situs_diblokir")
     note = ""
@@ -173,10 +217,13 @@ def emiten_page(d):
     body = f"""<p class="crumb"><a href="/">Ringkasan</a> / {e(kode)}</p>
 <div class="detail-head"><span class="big">{e(kode)}</span><h1>{e(d.get('nama'))}</h1></div>
 <p class="detail-meta">{e(d.get('sektor'))}. Status data: {e(STATUS.get(d.get('status_data'), d.get('status_data')))}. {situs}</p>
+<p class="summary">{e(ringkasan_emiten(d))}</p>
 {note}
+{highlights_static(d)}
 {sec('aksi_korporasi', 'k-aksi', 'Aksi korporasi', 'Tidak ada aksi korporasi yang ditemukan di situs resmi sejak 1 Januari 2026.')}
 <section class="section s-keu"><h2>Laporan keuangan</h2>{fin}</section>
-{sec('perubahan_manajemen', 'k-man', 'Perubahan manajemen', 'Tidak ada perubahan manajemen yang ditemukan di situs resmi sejak 1 Januari 2026.')}"""
+{sec('perubahan_manajemen', 'k-man', 'Perubahan manajemen', 'Tidak ada perubahan manajemen yang ditemukan di situs resmi sejak 1 Januari 2026.')}
+{terkait(d, semua)}"""
 
     bagian = []
     if lk and (lk.get("pos") or {}).get("laba_bersih"):
@@ -258,7 +305,7 @@ def main():
     for d in data["emiten"]:
         out = DOCS / "emiten" / d["kode"].lower() / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(emiten_page(d), encoding="utf-8")
+        out.write_text(emiten_page(d, data["emiten"]), encoding="utf-8")
         urls.append(f"{SITE}/emiten/{d['kode'].lower()}/")
     for slug, title, desc, body in (
         ("tentang", "Tentang Cek Saham", "Apa itu Cek Saham, dari mana datanya, dan bagaimana mengirim koreksi.", TENTANG),
