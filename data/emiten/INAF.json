@@ -1,0 +1,11 @@
+{
+  "kode": "INAF",
+  "nama": "Indofarma (Persero) Tbk",
+  "sektor": "Kesehatan",
+  "situs_resmi": "https://www.indofarma.co.id/investor-relations",
+  "status_data": "tidak_dapat_diakses",
+  "catatan": "Situs resmi (indofarma.co.id) membalas koneksi ditutup (connection reset) pada dua kali percobaan, termasuk percobaan ulang setelah jeda, di beranda dan halaman Hubungan Investor, pada 2026-11-30. Pengambilan dihentikan untuk situs ini dan tidak ada data dari sumber lain yang dipakai. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan.",
+  "aksi_korporasi": [],
+  "laporan_keuangan": null,
+  "perubahan_manajemen": []
+}

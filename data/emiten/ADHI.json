@@ -1,0 +1,11 @@
+{
+  "kode": "ADHI",
+  "nama": "Adhi Karya (Persero) Tbk",
+  "sektor": "Konstruksi",
+  "situs_resmi": "https://www.adhi.co.id/investor-relations",
+  "status_data": "tidak_dapat_diakses",
+  "catatan": "Koneksi ke situs resmi (adhi.co.id) ditutup oleh peer (connection reset) pada dua percobaan pada 2026-11-30 di beranda dan halaman Hubungan Investor; proxy mencatat tunnel ditutup sebelum pertukaran selesai, bukan penolakan kebijakan. Pengambilan dihentikan untuk situs ini dan tidak ada data dari sumber lain yang dipakai. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan.",
+  "aksi_korporasi": [],
+  "laporan_keuangan": null,
+  "perubahan_manajemen": []
+}

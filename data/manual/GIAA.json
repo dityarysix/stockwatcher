@@ -1,0 +1,46 @@
+{
+  "laporan_keuangan": {
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "juta dolar AS",
+    "format": "umum",
+    "audit": "Tidak diaudit (konsolidasian)",
+    "pos": {
+      "aset": [
+        7281,
+        7623
+      ],
+      "pendapatan": [
+        2707,
+        2390
+      ],
+      "beban_usaha": [
+        231,
+        277
+      ],
+      "laba_bersih": [
+        -195,
+        -183
+      ],
+      "liabilitas": [
+        7401,
+        7579
+      ]
+    },
+    "label": {
+      "pendapatan": "Penjualan dan pendapatan usaha",
+      "beban_usaha": "Beban usaha (penjualan + umum dan administrasi)",
+      "laba_bersih": "Laba (rugi) yang dapat diatribusikan ke entitas induk",
+      "liabilitas": "Total liabilitas"
+    },
+    "catatan": "Angka dalam juta dolar AS. Laba bersih negatif berarti rugi. Beban lainnya (termasuk beban bunga dan keuangan) tidak termasuk beban usaha.",
+    "sumber": [
+      {
+        "judul": "FinancialStatement-2026-III-GIAA.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+        "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
+        "diakses": "2026-11-30"
+      }
+    ]
+  }
+}

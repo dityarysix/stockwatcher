@@ -1,0 +1,46 @@
+{
+  "laporan_keuangan": {
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "juta rupiah",
+    "format": "bank",
+    "audit": "Ditelaah terbatas (limited review)",
+    "pos": {
+      "aset": [
+        566623300,
+        527793420
+      ],
+      "pendapatan": [
+        22041181,
+        23273535
+      ],
+      "beban_usaha": [
+        7696489,
+        6980344
+      ],
+      "laba_bersih": [
+        2822352,
+        2302680
+      ],
+      "liabilitas": [
+        495055884,
+        459700649
+      ]
+    },
+    "label": {
+      "pendapatan": "Pendapatan bunga",
+      "beban_usaha": "Beban operasional (umum dan administrasi + beban operasional lainnya)",
+      "laba_bersih": "Laba yang dapat diatribusikan ke entitas induk",
+      "liabilitas": "Total liabilitas"
+    },
+    "catatan": "Format bank: pendapatan memakai pendapatan bunga dan beban usaha memakai beban operasional, tidak termasuk beban bunga. ",
+    "sumber": [
+      {
+        "judul": "FinancialStatement-2026-III-BBTN.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+        "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
+        "diakses": "2026-11-30"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "kode": "KAEF",
+  "nama": "PT Kimia Farma (Persero) Tbk",
+  "sektor": "Kesehatan",
+  "situs_resmi": "https://www.kimiafarma.co.id/id/keterbukaan-informasi-yang-perlu-diketahui-publik",
+  "status_data": "sebagian",
+  "catatan": "Sumber utama: halaman Keterbukaan Informasi, Laporan Keuangan Triwulan, dan Keputusan RUPS di kimiafarma.co.id (diakses 2026-11-30). Laporan keuangan yang dipakai adalah laporan triwulan III 2026 (30 September 2026, 9 bulan), tidak diaudit, konsolidasian; satuan di laporan tertulis ribuan rupiah. Pendapatan memakai penjualan neto dan beban usaha memakai beban usaha (penjualan, umum, dan administrasi), tidak termasuk beban pokok penjualan. Laba bersih memakai laba (rugi) tahun berjalan yang diatribusikan kepada pemilik entitas induk. Status BUMN (Persero) sesuai nama resmi dan keterangan di dokumen keterbukaan informasi. Tidak ditemukan keputusan dividen pada RUPS 3 Juni 2026 (ringkasan mata acara: laporan tahunan, pengawasan, remunerasi, dan perubahan pengurus). Judul dan tanggal dokumen 28 Juni 2026 dan 27 Juli 2026 dibaca dari isi dokumen; uraian keputusan arbitrase dan dampak finansialnya belum dinilai.",
+  "aksi_korporasi": [
+    {
+      "tanggal": "2026-01-05",
+      "jenis": "Lainnya",
+      "judul": "Rencana pinjaman pemegang saham (SHL) Rp846 miliar dari PT Bio Farma (Persero)",
+      "ringkasan": "Keterbukaan informasi menyebut bagian dari Rencana Restrukturisasi Perusahaan: pinjaman pemegang saham atau SHL sebesar Rp846 miliar dari PT Bio Farma (Persero), dengan jaminan maksimal Rp775,2 miliar berupa aset tanah, bangunan, piutang, dan persediaan. Dokumen juga menyebut penilaian kewajaran atas rencana tersebut.",
+      "sumber": [
+        {"judul": "Keterbukaan Informasi sehubungan dengan Pinjaman Pemegang Saham Perseroan", "url": "https://www.kimiafarma.co.id/files/KI/Pinjaman%20Pemegang%20Saham.pdf", "diakses": "2026-11-30"}
+      ]
+    },
+    {
+      "tanggal": "2026-02-19",
+      "jenis": "Lainnya",
+      "judul": "Perubahan nama perusahaan menjadi PT Kimia Farma (Persero) Tbk",
+      "ringkasan": "Keterbukaan informasi OJK tanggal 19 Februari 2026 menyebut penyesuaian nama perusahaan mengikuti UU BUMN (UU 16/2025); tanggal kejadian 6 Februari 2026.",
+      "sumber": [
+        {"judul": "Keterbukaan Informasi terkait Perubahan Nama Perusahaan (surat 005/PR 000/19/II/2026)", "url": "https://www.kimiafarma.co.id/files/KI/005_PR%20000_19_II_2026%20-%20OJK%20-%20Keterbukaan%20Informasi%20terkait%20Perubahan%20Nama%20Perusahaan.pdf", "diakses": "2026-11-30"}
+      ]
+    },
+    {
+      "tanggal": "2026-06-28",
+      "jenis": "Lainnya",
+      "judul": "Keputusan arbitrase internasional terkait transaksi investasi dan kepemilikan saham",
+      "ringkasan": "Perseroan menyampaikan telah menerima keputusan arbitrase internasional, sebagai salah satu pihak, terkait perkara transaksi investasi dan kepemilikan saham pada Perseroan dan anak usaha. Perseroan sedang mengkaji putusan tersebut; dokumen tidak memuat nilai ganti rugi.",
+      "sumber": [
+        {"judul": "Laporan Informasi atau Fakta Material (surat 009/PR 000/28/VI/2026)", "url": "https://www.kimiafarma.co.id/files/KI/KI%20KAEF%2028%20Jun.pdf", "diakses": "2026-11-30"}
+      ]
+    }
+  ],
+  "laporan_keuangan": {
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "ribu rupiah",
+    "format": "umum",
+    "audit": "Tidak diaudit (konsolidasian)",
+    "pos": {
+      "aset": [14632869746, 14183178390],
+      "pendapatan": [7075624039, 7008211313],
+      "beban_usaha": [2339817897, 2407118425],
+      "laba_bersih": [-62009710, -179731982],
+      "liabilitas": [11901466396, 11447529116]
+    },
+    "label": {
+      "pendapatan": "Penjualan neto",
+      "beban_usaha": "Beban usaha",
+      "laba_bersih": "Laba (rugi) tahun berjalan yang dapat diatribusikan kepada pemilik entitas induk",
+      "liabilitas": "Jumlah liabilitas"
+    },
+    "catatan": "Laba (rugi) usaha periode berjalan Rp227.353.430 ribu rupiah (2025: Rp99.147.520 ribu), sedangkan laba (rugi) tahun berjalan konsolidasian sebesar minus Rp12.907.871 ribu rupiah (2025: minus Rp234.113.628 ribu). Angka negatif berarti rugi.",
+    "sumber": [
+      {"judul": "Laporan Keuangan Triwulan III 2026 PT Kimia Farma (Persero) Tbk (tidak diaudit)", "url": "https://www.kimiafarma.co.id/files/Lap_Keu/2026_LK_TW3.pdf", "diakses": "2026-11-30"}
+    ]
+  },
+  "perubahan_manajemen": [
+    {
+      "tanggal": "2026-01-02",
+      "jenis": "Pengangkatan",
+      "nama": "Ida Rasita",
+      "jabatan": "Sekretaris Perusahaan (Corporate Secretary)",
+      "ringkasan": "Pemberitahuan Direksi tanggal 6 Januari 2026 menyebut pengangkatan sebagai Sekretaris Perusahaan terhitung sejak 2 Januari 2026. Tanggal yang dipakai adalah tanggal berlaku, bukan tanggal pemberitahuan; jabatan ini bukan anggota Direksi atau Dewan Komisaris.",
+      "sumber": [{"judul": "Pemberitahuan Perubahan Sekretaris Perusahaan (6 Januari 2026)", "url": "https://www.kimiafarma.co.id/files/KI/Januari%202026-Pemberitahuan%20Perubahan%20Sekper.pdf", "diakses": "2026-11-30"}]
+    },
+    {
+      "tanggal": "2026-06-03",
+      "jenis": "Pemberhentian",
+      "nama": "Jasmine Kamiasti Karsono",
+      "jabatan": "Direktur Portofolio, Produk, & Layanan",
+      "ringkasan": "RUPS Tahunan Tahun Buku 2025 (3 Juni 2026, Mata Acara Ketujuh) menyetujui pemberhentian dengan hormat. Risalah juga menyetujui perubahan nomenklatur jabatan Direksi dan pengangkatan Bonanza Perwira Taihitu sebagai Komisaris.",
+      "sumber": [{"judul": "Risalah RUPS Tahunan Tahun Buku 2025 PT Kimia Farma (Persero) Tbk (3 Juni 2026)", "url": "https://www.kimiafarma.co.id/files/RUPS/keputusan/2026%20Risalah%203%20Juni%202026.pdf", "diakses": "2026-11-30"}]
+    },
+    {
+      "tanggal": "2026-06-03",
+      "jenis": "Pengangkatan",
+      "nama": "Bonanza Perwira Taihitu",
+      "jabatan": "Komisaris",
+      "ringkasan": "Disetujui RUPS Tahunan Tahun Buku 2025 (Mata Acara Ketujuh) menurut risalah. Surat usulan menyebut keputusan tersebut harus ditetapkan dalam RUPS sesuai Anggaran Dasar; dokumen tidak menyebut masa jabatan.",
+      "sumber": [{"judul": "Risalah RUPS Tahunan Tahun Buku 2025 PT Kimia Farma (Persero) Tbk (3 Juni 2026)", "url": "https://www.kimiafarma.co.id/files/RUPS/keputusan/2026%20Risalah%203%20Juni%202026.pdf", "diakses": "2026-11-30"}]
+    },
+    {
+      "tanggal": "2026-07-24",
+      "jenis": "Meninggal dunia",
+      "nama": "Sumarjati Arjoso",
+      "jabatan": "Komisaris",
+      "ringkasan": "Meninggal dunia pada 24 Juli 2026 (pukul 19.59 WIB). Masa jabatan sebagai anggota Dewan Komisaris berakhir sejak tanggal tersebut, sesuai Anggaran Dasar. Diumumkan lewat keterbukaan informasi 27 Juli 2026.",
+      "sumber": [{"judul": "Keterbukaan Informasi terkait Informasi Duka Cita (surat 002/PR 000/27/VII/2026)", "url": "https://www.kimiafarma.co.id/files/KI/Keterbukaan%20Informasi%20terkait%20Informasi%20Duka%20Cita.pdf", "diakses": "2026-11-30"}]
+    }
+  ]
+}

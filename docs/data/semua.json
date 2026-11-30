@@ -511,11 +511,55 @@
    "nama": "Bank Rakyat Indonesia (Persero) Tbk",
    "sektor": "Perbankan",
    "situs_resmi": "https://www.ir-bri.com/",
-   "status_data": "tidak_dapat_diakses",
-   "catatan": "Kedua domain resmi BRI menolak akses pada 23 November 2026. bri.co.id dan www.bri.co.id membalas HTTP 403 dari proteksi bot Incapsula. Situs Hubungan Investor www.ir-bri.com membalas HTTP 202 tanpa isi dengan header x-amzn-waf-action: challenge (tantangan AWS WAF). Sesuai panduan, proteksi tidak ditembus dan tidak ada data yang dicatat.",
+   "status_data": "sebagian",
+   "catatan": "Kedua domain resmi BRI menolak akses pada 23 November 2026. bri.co.id dan www.bri.co.id membalas HTTP 403 dari proteksi bot Incapsula. Situs Hubungan Investor www.ir-bri.com membalas HTTP 202 tanpa isi dengan header x-amzn-waf-action: challenge (tantangan AWS WAF). Sesuai panduan, proteksi tidak ditembus dan tidak ada data yang dicatat. Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
    "aksi_korporasi": [],
-   "laporan_keuangan": null,
+   "laporan_keuangan": {
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "juta rupiah",
+    "format": "bank",
+    "audit": "Ditelaah terbatas (limited review)",
+    "pos": {
+     "aset": [
+      2337595443,
+      2135371105
+     ],
+     "pendapatan": [
+      162794302,
+      155160406
+     ],
+     "beban_usaha": [
+      64029361,
+      64933700
+     ],
+     "laba_bersih": [
+      47688997,
+      40778810
+     ],
+     "liabilitas": [
+      1991910718,
+      1804429671
+     ]
+    },
+    "label": {
+     "pendapatan": "Pendapatan bunga",
+     "beban_usaha": "Beban operasional (umum dan administrasi + beban operasional lainnya)",
+     "laba_bersih": "Laba yang dapat diatribusikan ke entitas induk",
+     "liabilitas": "Total liabilitas"
+    },
+    "catatan": "Format bank: pendapatan memakai pendapatan bunga dan beban usaha memakai beban operasional, tidak termasuk beban bunga. Beban operasional lainnya cukup besar dan mencakup pos di luar umum dan administrasi; angka dijumlahkan sesuai laporan.",
+    "sumber": [
+     {
+      "judul": "FinancialStatement-2026-III-BBRI.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
+      "diakses": "2026-11-30"
+     }
+    ]
+   },
    "perubahan_manajemen": [],
+   "situs_diblokir": true,
    "no": 4
   },
   {
@@ -2604,11 +2648,55 @@
    "nama": "Bank Negara Indonesia (Persero) Tbk",
    "sektor": "Perbankan",
    "situs_resmi": "https://www.bni.co.id/id-id/perusahaan/hubunganinvestor",
-   "status_data": "tidak_dapat_diakses",
-   "catatan": "Situs resmi www.bni.co.id (dan bni.co.id) membalas HTTP 403 dari proteksi Incapsula pada semua percobaan dengan user-agent jujur. Sesuai aturan, proteksi tidak ditembus dan tidak ada data yang dikumpulkan.",
+   "status_data": "sebagian",
+   "catatan": "Situs resmi www.bni.co.id (dan bni.co.id) membalas HTTP 403 dari proteksi Incapsula pada semua percobaan dengan user-agent jujur. Sesuai aturan, proteksi tidak ditembus dan tidak ada data yang dikumpulkan. Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
    "aksi_korporasi": [],
-   "laporan_keuangan": null,
+   "laporan_keuangan": {
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "juta rupiah",
+    "format": "bank",
+    "audit": "Tidak diaudit (konsolidasian interim)",
+    "pos": {
+     "aset": [
+      1481829614,
+      1362054731
+     ],
+     "pendapatan": [
+      60007091,
+      51166706
+     ],
+     "beban_usaha": [
+      22515820,
+      20080274
+     ],
+     "laba_bersih": [
+      16116089,
+      15115133
+     ],
+     "liabilitas": [
+      1307573134,
+      1185715363
+     ]
+    },
+    "label": {
+     "pendapatan": "Pendapatan bunga",
+     "beban_usaha": "Beban operasional (umum dan administrasi + beban operasional lainnya)",
+     "laba_bersih": "Laba yang dapat diatribusikan ke entitas induk",
+     "liabilitas": "Total liabilitas"
+    },
+    "catatan": "Format bank: pendapatan memakai pendapatan bunga dan beban usaha memakai beban operasional, tidak termasuk beban bunga. ",
+    "sumber": [
+     {
+      "judul": "FinancialStatement-2026-III-BBNI.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
+      "diakses": "2026-11-30"
+     }
+    ]
+   },
    "perubahan_manajemen": [],
+   "situs_diblokir": true,
    "no": 21
   },
   {
@@ -6219,11 +6307,55 @@
    "nama": "Indofood CBP Sukses Makmur Tbk",
    "sektor": "Makanan & minuman",
    "situs_resmi": "https://www.indofoodcbp.com/",
-   "status_data": "tidak_dapat_diakses",
-   "catatan": "Situs resmi www.indofoodcbp.com tidak dapat diakses dari lingkungan riset pada 23 November 2026: curl gagal verifikasi sertifikat TLS (verifikasi tidak dimatikan sesuai aturan proxy), dan WebFetch gagal resolve nama host (kemungkinan host tidak diizinkan oleh pengaturan jaringan sesi). Tidak ada data yang dicatat. Situs induk indofood.com tidak memuat dokumen RUPS/laporan keuangan ICBP.",
+   "status_data": "sebagian",
+   "catatan": "Situs resmi www.indofoodcbp.com tidak dapat diakses dari lingkungan riset pada 23 November 2026: curl gagal verifikasi sertifikat TLS (verifikasi tidak dimatikan sesuai aturan proxy), dan WebFetch gagal resolve nama host (kemungkinan host tidak diizinkan oleh pengaturan jaringan sesi). Tidak ada data yang dicatat. Situs induk indofood.com tidak memuat dokumen RUPS/laporan keuangan ICBP. Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
    "aksi_korporasi": [],
-   "laporan_keuangan": null,
+   "laporan_keuangan": {
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "juta rupiah",
+    "format": "umum",
+    "audit": "Tidak diaudit (konsolidasian)",
+    "pos": {
+     "aset": [
+      143525285,
+      135544351
+     ],
+     "pendapatan": [
+      64445695,
+      56266782
+     ],
+     "beban_usaha": [
+      9324271,
+      7961664
+     ],
+     "laba_bersih": [
+      6165858,
+      7108249
+     ],
+     "liabilitas": [
+      65723846,
+      61861347
+     ]
+    },
+    "label": {
+     "pendapatan": "Penjualan dan pendapatan usaha",
+     "beban_usaha": "Beban usaha (penjualan + umum dan administrasi)",
+     "laba_bersih": "Laba yang dapat diatribusikan ke entitas induk",
+     "liabilitas": "Total liabilitas"
+    },
+    "catatan": "Beban bunga dan keuangan (Rp5,02 triliun) tidak termasuk beban usaha. Laba periode berjalan total Rp7,51 triliun, termasuk kepentingan non-pengendali.",
+    "sumber": [
+     {
+      "judul": "FinancialStatement-2026-III-ICBP.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
+      "diakses": "2026-11-30"
+     }
+    ]
+   },
    "perubahan_manajemen": [],
+   "situs_diblokir": true,
    "no": 46
   },
   {
@@ -7742,11 +7874,55 @@
    "nama": "AKR Corporindo Tbk",
    "sektor": "Energi",
    "situs_resmi": "https://www.akr.co.id/",
-   "status_data": "tidak_dapat_diakses",
-   "catatan": "Situs www.akr.co.id dan akr.co.id membalas HTTP 403 dari Cloudflare (\"Sorry, you have been blocked\"). Sesuai panduan, akses dihentikan tanpa mencoba menembus proteksi. Tidak ada data yang dapat diverifikasi dari situs resmi.",
+   "status_data": "sebagian",
+   "catatan": "Situs www.akr.co.id dan akr.co.id membalas HTTP 403 dari Cloudflare (\"Sorry, you have been blocked\"). Sesuai panduan, akses dihentikan tanpa mencoba menembus proteksi. Tidak ada data yang dapat diverifikasi dari situs resmi. Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
    "aksi_korporasi": [],
-   "laporan_keuangan": null,
+   "laporan_keuangan": {
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "ribu rupiah",
+    "format": "umum",
+    "audit": "Tidak diaudit (konsolidasian)",
+    "pos": {
+     "aset": [
+      38630838453,
+      36562281257
+     ],
+     "pendapatan": [
+      46531376099,
+      32395709550
+     ],
+     "beban_usaha": [
+      966324767,
+      739188976
+     ],
+     "laba_bersih": [
+      2211203456,
+      1650140165
+     ],
+     "liabilitas": [
+      22383235029,
+      20952331788
+     ]
+    },
+    "label": {
+     "pendapatan": "Penjualan dan pendapatan usaha",
+     "beban_usaha": "Beban usaha (penjualan + umum dan administrasi)",
+     "laba_bersih": "Laba yang dapat diatribusikan ke entitas induk",
+     "liabilitas": "Total liabilitas"
+    },
+    "catatan": "Laporan disajikan dalam ribuan rupiah. Beban pokok penjualan Rp42,92 T tidak termasuk beban usaha.",
+    "sumber": [
+     {
+      "judul": "FinancialStatement-2026-III-AKRA.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
+      "diakses": "2026-11-30"
+     }
+    ]
+   },
    "perubahan_manajemen": [],
+   "situs_diblokir": true,
    "no": 63
   },
   {
@@ -8025,7 +8201,50 @@
    "status_data": "sebagian",
    "catatan": "Halaman HTML situs dapat dibaca, tetapi unduhan PDF laporan keuangan 30 September 2026 (hrum_consolidated_30sept26-blurred.pdf) dan ringkasan risalah RUPSLB 18 September 2026 membalas halaman tantangan bot ('One moment, please...') sehingga tidak dibuka dan laporan_keuangan dikosongkan. Hanya ringkasan risalah RUPS Tahunan 3 Juni 2026 yang berhasil diunduh. RUPST 3 Juni 2026 memutuskan TIDAK membagikan dividen tahun buku 2025 (sisa laba USD37.326.878 dijadikan saldo laba, USD100.000 sebagai dana cadangan) dan tidak memuat mata acara perubahan pengurus. Isi keputusan RUPSLB 18 September 2026 tidak diketahui.",
    "aksi_korporasi": [],
-   "laporan_keuangan": null,
+   "laporan_keuangan": {
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "dolar AS",
+    "format": "umum",
+    "audit": "Tidak diaudit (konsolidasian)",
+    "pos": {
+     "aset": [
+      3793721041,
+      3437267772
+     ],
+     "pendapatan": [
+      1824965213,
+      1023816659
+     ],
+     "beban_usaha": [
+      148720184,
+      66298774
+     ],
+     "laba_bersih": [
+      70744925,
+      37307855
+     ],
+     "liabilitas": [
+      1808384945,
+      1617777800
+     ]
+    },
+    "label": {
+     "pendapatan": "Penjualan dan pendapatan usaha",
+     "beban_usaha": "Beban usaha (penjualan + umum dan administrasi)",
+     "laba_bersih": "Laba yang dapat diatribusikan ke entitas induk",
+     "liabilitas": "Total liabilitas"
+    },
+    "catatan": "Angka dalam dolar AS penuh. Laba total US$167,4 juta; sebagian besar dialokasikan ke kepentingan non-pengendali (US$96,6 juta), sehingga laba yang dapat diatribusikan ke entitas induk US$70,7 juta.",
+    "sumber": [
+     {
+      "judul": "FinancialStatement-2026-III-HRUM.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
+      "diakses": "2026-11-30"
+     }
+    ]
+   },
    "perubahan_manajemen": [],
    "no": 68
   },
@@ -9477,11 +9696,55 @@
    "nama": "Aspirasi Hidup Indonesia Tbk",
    "sektor": "Ritel",
    "situs_resmi": "https://ahi.id/id/investor-relation",
-   "status_data": "tidak_dapat_diakses",
-   "catatan": "Situs Hubungan Investor resmi (ahi.id, ditemukan lewat pencarian web) gagal diakses pada 23 November 2026: curl menolak sertifikat TLS situs (unable to get local issuer certificate) walau sudah memakai CA bundle proxy, dan WebFetch gagal me-resolve host ahi.id dari sesi ini. Verifikasi TLS tidak dimatikan sesuai aturan. Situs merek acehardware.co.id dapat dibuka tetapi tidak memuat tautan Hubungan Investor. Tidak ada data yang dicantumkan.",
+   "status_data": "sebagian",
+   "catatan": "Situs Hubungan Investor resmi (ahi.id, ditemukan lewat pencarian web) gagal diakses pada 23 November 2026: curl menolak sertifikat TLS situs (unable to get local issuer certificate) walau sudah memakai CA bundle proxy, dan WebFetch gagal me-resolve host ahi.id dari sesi ini. Verifikasi TLS tidak dimatikan sesuai aturan. Situs merek acehardware.co.id dapat dibuka tetapi tidak memuat tautan Hubungan Investor. Tidak ada data yang dicantumkan. Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
    "aksi_korporasi": [],
-   "laporan_keuangan": null,
+   "laporan_keuangan": {
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "rupiah",
+    "format": "umum",
+    "audit": "Tidak diaudit (konsolidasian)",
+    "pos": {
+     "aset": [
+      8414112137136,
+      8521586931225
+     ],
+     "pendapatan": [
+      6857278660169,
+      6333867633117
+     ],
+     "beban_usaha": [
+      2779957528804,
+      2590736975947
+     ],
+     "laba_bersih": [
+      604716240453,
+      481098441171
+     ],
+     "liabilitas": [
+      1746290137936,
+      1924323507638
+     ]
+    },
+    "label": {
+     "pendapatan": "Penjualan dan pendapatan usaha",
+     "beban_usaha": "Beban usaha (penjualan + umum dan administrasi)",
+     "laba_bersih": "Laba yang dapat diatribusikan ke entitas induk",
+     "liabilitas": "Total liabilitas"
+    },
+    "catatan": "Beban pokok penjualan Rp3,58 T tidak termasuk beban usaha.",
+    "sumber": [
+     {
+      "judul": "FinancialStatement-2026-III-ACES.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
+      "diakses": "2026-11-30"
+     }
+    ]
+   },
    "perubahan_manajemen": [],
+   "situs_diblokir": true,
    "no": 88
   },
   {
@@ -9892,11 +10155,55 @@
    "nama": "Bank Tabungan Negara (Persero) Tbk",
    "sektor": "Perbankan",
    "situs_resmi": "https://www.btn.co.id/",
-   "status_data": "tidak_dapat_diakses",
-   "catatan": "Situs resmi www.btn.co.id membalas HTTP 403 dengan halaman blokir Incapsula (Imperva) pada 23 November 2026. Sesuai panduan, akses dihentikan dan proteksi tidak ditembus. Tidak ada data yang dicantumkan.",
+   "status_data": "sebagian",
+   "catatan": "Situs resmi www.btn.co.id membalas HTTP 403 dengan halaman blokir Incapsula (Imperva) pada 23 November 2026. Sesuai panduan, akses dihentikan dan proteksi tidak ditembus. Tidak ada data yang dicantumkan. Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
    "aksi_korporasi": [],
-   "laporan_keuangan": null,
+   "laporan_keuangan": {
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "juta rupiah",
+    "format": "bank",
+    "audit": "Ditelaah terbatas (limited review)",
+    "pos": {
+     "aset": [
+      566623300,
+      527793420
+     ],
+     "pendapatan": [
+      22041181,
+      23273535
+     ],
+     "beban_usaha": [
+      7696489,
+      6980344
+     ],
+     "laba_bersih": [
+      2822352,
+      2302680
+     ],
+     "liabilitas": [
+      495055884,
+      459700649
+     ]
+    },
+    "label": {
+     "pendapatan": "Pendapatan bunga",
+     "beban_usaha": "Beban operasional (umum dan administrasi + beban operasional lainnya)",
+     "laba_bersih": "Laba yang dapat diatribusikan ke entitas induk",
+     "liabilitas": "Total liabilitas"
+    },
+    "catatan": "Format bank: pendapatan memakai pendapatan bunga dan beban usaha memakai beban operasional, tidak termasuk beban bunga. ",
+    "sumber": [
+     {
+      "judul": "FinancialStatement-2026-III-BBTN.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
+      "diakses": "2026-11-30"
+     }
+    ]
+   },
    "perubahan_manajemen": [],
+   "situs_diblokir": true,
    "no": 96
   },
   {
@@ -10133,6 +10440,748 @@
    "laporan_keuangan": null,
    "perubahan_manajemen": [],
    "no": 100
+  },
+  {
+   "kode": "KRAS",
+   "nama": "Krakatau Steel (Persero) Tbk",
+   "sektor": "Logam & mineral",
+   "situs_resmi": "https://www.krakatausteel.com/investor-relations",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Situs resmi (krakatausteel.com) membalas HTTP 403 pada beranda dan halaman Hubungan Investor (diakses 2026-11-30 dengan user-agent jujur). Sesuai panduan, pengambilan dihentikan untuk situs ini dan tidak ada data yang diambil dari sumber lain. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 101
+  },
+  {
+   "kode": "ADHI",
+   "nama": "Adhi Karya (Persero) Tbk",
+   "sektor": "Konstruksi",
+   "situs_resmi": "https://www.adhi.co.id/investor-relations",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Koneksi ke situs resmi (adhi.co.id) ditutup oleh peer (connection reset) pada dua percobaan pada 2026-11-30 di beranda dan halaman Hubungan Investor; proxy mencatat tunnel ditutup sebelum pertukaran selesai, bukan penolakan kebijakan. Pengambilan dihentikan untuk situs ini dan tidak ada data dari sumber lain yang dipakai. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 102
+  },
+  {
+   "kode": "PTPP",
+   "nama": "PP (Persero) Tbk",
+   "sektor": "Konstruksi",
+   "situs_resmi": "https://www.ptpp.co.id/id/investor/laporan-perusahaan",
+   "status_data": "sebagian",
+   "catatan": "Sumber utama: halaman Hubungan Investor ptpp.co.id (RUPS, Informasi Dividen, Laporan Keuangan) dan dokumen di homepage.ptpp.co.id. Laporan keuangan yang dipakai adalah interim 30 Juni 2026 (tidak diaudit, konsolidasian) karena belum ada laporan 30 September 2026 di halaman laporan keuangan saat diakses 2026-11-30; pembanding laba adalah 30 Juni 2025 dan pembanding neraca diasumsikan 31 Desember 2025 sesuai urutan kolom (header kolom belum diverifikasi secara terpisah). Ringkasan risalah RUPSLB 2026 tidak merinci metode restrukturisasi maupun nilai pinjaman. Ringkasan RUPST tahun buku 2025 tidak memuat keputusan dividen, sehingga tidak ada entri dividen. Status BUMN (Persero) sesuai nama resmi dan daftar_emiten.csv; penegasan status BUMN dari situs resmi belum dicek terpisah.",
+   "aksi_korporasi": [
+    {
+     "tanggal": "2026-09-15",
+     "jenis": "Lainnya",
+     "judul": "Persetujuan usulan restrukturisasi dalam rangka penyehatan Perseroan",
+     "ringkasan": "RUPSLB 15 September 2026 menyetujui usulan restrukturisasi untuk penyehatan Perseroan, dengan total suara setuju 98,628095 persen sesuai perhitungan risalah. Keputusan juga memberi kuasa kepada pemegang saham Seri B terbanyak untuk menyetujui perubahan metode restrukturisasi.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPSLB 2026 PT PP (Persero) Tbk",
+       "url": "https://homepage.ptpp.co.id/storage/9403/FINAL.-Ringkasan-Risalah-RUPSLB-2026.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-09-15",
+     "jenis": "Lainnya",
+     "judul": "Persetujuan penerimaan pinjaman bank dan/atau non-bank jangka menengah/panjang",
+     "ringkasan": "RUPSLB 15 September 2026 menyetujui penerimaan pinjaman bank dan/atau non-bank jangka menengah/panjang sebagai salah satu upaya restrukturisasi dalam rangka penyehatan Perseroan, dengan total suara setuju 98,628095 persen sesuai perhitungan risalah. Nilai dan pemberi pinjaman tidak tercantum dalam ringkasan risalah.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPSLB 2026 PT PP (Persero) Tbk",
+       "url": "https://homepage.ptpp.co.id/storage/9403/FINAL.-Ringkasan-Risalah-RUPSLB-2026.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    }
+   ],
+   "laporan_keuangan": {
+    "periode": "30 Juni 2026 (6 bulan)",
+    "pembanding_lr": "30 Juni 2025 (6 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "rupiah",
+    "format": "umum",
+    "audit": "Tidak diaudit (konsolidasian interim)",
+    "pos": {
+     "aset": [
+      43360056845017,
+      42984452327034
+     ],
+     "pendapatan": [
+      5957765356503,
+      6709176639027
+     ],
+     "beban_usaha": [
+      368857573408,
+      409674092580
+     ],
+     "laba_bersih": [
+      193467754683,
+      65249279718
+     ],
+     "liabilitas": [
+      38986169503062,
+      38679035984611
+     ]
+    },
+    "label": {
+     "pendapatan": "Pendapatan usaha",
+     "beban_usaha": "Beban usaha",
+     "laba_bersih": "Laba tahun berjalan yang dapat diatribusikan kepada pemilik entitas induk",
+     "liabilitas": "Jumlah liabilitas"
+    },
+    "catatan": "Pendapatan usaha dan beban usaha diambil dari laporan laba rugi konsolidasian interim (beban pokok pendapatan tidak termasuk). Laba bersih tahun berjalan konsolidasian sebesar Rp17.367.800.778 (2025: Rp51.265.754.322), dengan porsi kepentingan non-pengendali sebesar minus Rp176.099.953.905 sehingga porsi pemilik entitas induk Rp193.467.754.683. Sumber pdf tidak diberi nilai pembanding Q3 2026 karena belum tersedia di halaman laporan keuangan.",
+    "sumber": [
+     {
+      "judul": "Laporan Keuangan Konsolidasian PTPP 30 Juni 2026 (tidak diaudit)",
+      "url": "https://homepage.ptpp.co.id/storage/8682/LK-PTPP-Konsol-Juni-2026---Tidak-Diaudit-(W).pdf",
+      "diakses": "2026-11-30"
+     }
+    ]
+   },
+   "perubahan_manajemen": [
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pemberhentian",
+     "nama": "Agus Purbianto",
+     "jabatan": "Direktur Keuangan",
+     "ringkasan": "RUPST tahun buku 2025 mengukuhkan pemberhentian dengan hormat, efektif sejak penutupan RUPS.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pemberhentian",
+     "nama": "Hedy Rahadian",
+     "jabatan": "Komisaris",
+     "ringkasan": "RUPST tahun buku 2025 memberhentikan dengan hormat (Mata Acara Ke-7).",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pemberhentian",
+     "nama": "Ernadhi Sudarmanto",
+     "jabatan": "Komisaris",
+     "ringkasan": "RUPST tahun buku 2025 memberhentikan dengan hormat (Mata Acara Ke-7).",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pemberhentian",
+     "nama": "Jaya Kesuma",
+     "jabatan": "Komisaris Independen",
+     "ringkasan": "RUPST tahun buku 2025 memberhentikan dengan hormat (Mata Acara Ke-7).",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pemberhentian",
+     "nama": "Pundjung Setya Brata",
+     "jabatan": "Komisaris Independen",
+     "ringkasan": "RUPST tahun buku 2025 memberhentikan dengan hormat (Mata Acara Ke-7).",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pemberhentian",
+     "nama": "Istiono",
+     "jabatan": "Komisaris Independen",
+     "ringkasan": "RUPST tahun buku 2025 memberhentikan dengan hormat (Mata Acara Ke-7).",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pengangkatan",
+     "nama": "Faizal Rahmad",
+     "jabatan": "Direktur Keuangan",
+     "ringkasan": "Diangkat RUPST tahun buku 2025 (Mata Acara Ke-7). Masa jabatan paling lama sampai penutupan RUPS Tahunan ke-5 sejak keputusan.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pengangkatan",
+     "nama": "Aisyah Zakiyyah",
+     "jabatan": "Komisaris",
+     "ringkasan": "Diangkat RUPST tahun buku 2025 (Mata Acara Ke-7). Masa jabatan paling lama sampai penutupan RUPS Tahunan ke-5 sejak keputusan.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pengangkatan",
+     "nama": "Setya Nugraha",
+     "jabatan": "Komisaris",
+     "ringkasan": "Diangkat RUPST tahun buku 2025 (Mata Acara Ke-7). Masa jabatan paling lama sampai penutupan RUPS Tahunan ke-5 sejak keputusan.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pengangkatan",
+     "nama": "Ain Rika Armina",
+     "jabatan": "Komisaris Independen",
+     "ringkasan": "Diangkat RUPST tahun buku 2025 (Mata Acara Ke-7). Masa jabatan paling lama sampai penutupan RUPS Tahunan ke-5 sejak keputusan.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pengangkatan",
+     "nama": "Tjia Marwan",
+     "jabatan": "Komisaris Independen",
+     "ringkasan": "Diangkat RUPST tahun buku 2025 (Mata Acara Ke-7). Masa jabatan paling lama sampai penutupan RUPS Tahunan ke-5 sejak keputusan.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pengangkatan",
+     "nama": "Giri Suprapdiono",
+     "jabatan": "Komisaris",
+     "ringkasan": "Diangkat RUPST tahun buku 2025 (Mata Acara Ke-7). Masa jabatan paling lama sampai penutupan RUPS Tahunan ke-5 sejak keputusan.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Susunan baru",
+     "nama": "Direksi dan Dewan Komisaris",
+     "jabatan": "Seluruh pengurus",
+     "ringkasan": "Susunan setelah RUPST 19 Mei 2026: Direktur Utama Novel Arsyad; Komisaris Utama merangkap Komisaris Independen Dhony Rahajoe. Direksi lain: Faizal Rahmad (Keuangan), Tommy Wiranata Anwar (Manajemen Risiko dan Legal), I Gede Upeksa Negara (Strategi Korporasi dan HCM), Yuyus Juarsa (Operasi Bidang Gedung), Yul Ari Pramuraharjo (Operasi Bidang Infrastruktur). Dewan Komisaris lain: Giri Suprapdiono, Ain Rika Armina, Tjia Marwan, Setya Nugraha, Aisyah Zakiyyah.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    }
+   ],
+   "no": 103
+  },
+  {
+   "kode": "WSKT",
+   "nama": "Waskita Karya (Persero) Tbk",
+   "sektor": "Konstruksi",
+   "situs_resmi": "https://www.waskita.co.id/",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Situs resmi (waskita.co.id) membalas koneksi ditutup (connection reset) pada tiga percobaan, termasuk satu percobaan ulang setelah jeda, dan di kedua alamat www maupun non-www, pada 2026-11-30. Tidak ada halaman Hubungan Investor yang dapat dibuka, sehingga pengambilan dihentikan untuk situs ini dan tidak ada data dari sumber lain yang dipakai. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 104
+  },
+  {
+   "kode": "WIKA",
+   "nama": "Wijaya Karya (Persero) Tbk",
+   "sektor": "Konstruksi",
+   "situs_resmi": "https://www.wika.co.id/",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Situs resmi (wika.co.id) membalas koneksi ditutup (connection reset) pada tiga percobaan, termasuk satu percobaan ulang setelah jeda, di beranda dan halaman Hubungan Investor, pada 2026-11-30. Pengambilan dihentikan untuk situs ini dan tidak ada data dari sumber lain yang dipakai. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 105
+  },
+  {
+   "kode": "JSMR",
+   "nama": "Jasa Marga (Persero) Tbk",
+   "sektor": "Infrastruktur",
+   "situs_resmi": "https://www.jasamarga.com/id/investor-relations",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Situs resmi (jasamarga.com) membalas koneksi ditutup (connection reset) pada beberapa percobaan pada 2026-11-30, termasuk percobaan ulang dengan CA bundle proxy (verifikasi TLS tetap aktif; sebelumnya muncul kesalahan sertifikat lokal pada satu alamat). Pengambilan dihentikan untuk situs ini dan tidak ada data dari sumber lain yang dipakai. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 106
+  },
+  {
+   "kode": "KAEF",
+   "nama": "Kimia Farma (Persero) Tbk",
+   "sektor": "Kesehatan",
+   "situs_resmi": "https://www.kimiafarma.co.id/id/keterbukaan-informasi-yang-perlu-diketahui-publik",
+   "status_data": "sebagian",
+   "catatan": "Sumber utama: halaman Keterbukaan Informasi, Laporan Keuangan Triwulan, dan Keputusan RUPS di kimiafarma.co.id (diakses 2026-11-30). Laporan keuangan yang dipakai adalah laporan triwulan III 2026 (30 September 2026, 9 bulan), tidak diaudit, konsolidasian; satuan di laporan tertulis ribuan rupiah. Pendapatan memakai penjualan neto dan beban usaha memakai beban usaha (penjualan, umum, dan administrasi), tidak termasuk beban pokok penjualan. Laba bersih memakai laba (rugi) tahun berjalan yang diatribusikan kepada pemilik entitas induk. Status BUMN (Persero) sesuai nama resmi dan keterangan di dokumen keterbukaan informasi. Tidak ditemukan keputusan dividen pada RUPS 3 Juni 2026 (ringkasan mata acara: laporan tahunan, pengawasan, remunerasi, dan perubahan pengurus). Judul dan tanggal dokumen 28 Juni 2026 dan 27 Juli 2026 dibaca dari isi dokumen; uraian keputusan arbitrase dan dampak finansialnya belum dinilai.",
+   "aksi_korporasi": [
+    {
+     "tanggal": "2026-01-05",
+     "jenis": "Lainnya",
+     "judul": "Rencana pinjaman pemegang saham (SHL) Rp846 miliar dari PT Bio Farma (Persero)",
+     "ringkasan": "Keterbukaan informasi menyebut bagian dari Rencana Restrukturisasi Perusahaan: pinjaman pemegang saham atau SHL sebesar Rp846 miliar dari PT Bio Farma (Persero), dengan jaminan maksimal Rp775,2 miliar berupa aset tanah, bangunan, piutang, dan persediaan. Dokumen juga menyebut penilaian kewajaran atas rencana tersebut.",
+     "sumber": [
+      {
+       "judul": "Keterbukaan Informasi sehubungan dengan Pinjaman Pemegang Saham Perseroan",
+       "url": "https://www.kimiafarma.co.id/files/KI/Pinjaman%20Pemegang%20Saham.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-02-19",
+     "jenis": "Lainnya",
+     "judul": "Perubahan nama perusahaan menjadi PT Kimia Farma (Persero) Tbk",
+     "ringkasan": "Keterbukaan informasi OJK tanggal 19 Februari 2026 menyebut penyesuaian nama perusahaan mengikuti UU BUMN (UU 16/2025); tanggal kejadian 6 Februari 2026.",
+     "sumber": [
+      {
+       "judul": "Keterbukaan Informasi terkait Perubahan Nama Perusahaan (surat 005/PR 000/19/II/2026)",
+       "url": "https://www.kimiafarma.co.id/files/KI/005_PR%20000_19_II_2026%20-%20OJK%20-%20Keterbukaan%20Informasi%20terkait%20Perubahan%20Nama%20Perusahaan.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-06-28",
+     "jenis": "Lainnya",
+     "judul": "Keputusan arbitrase internasional terkait transaksi investasi dan kepemilikan saham",
+     "ringkasan": "Perseroan menyampaikan telah menerima keputusan arbitrase internasional, sebagai salah satu pihak, terkait perkara transaksi investasi dan kepemilikan saham pada Perseroan dan anak usaha. Perseroan sedang mengkaji putusan tersebut; dokumen tidak memuat nilai ganti rugi.",
+     "sumber": [
+      {
+       "judul": "Laporan Informasi atau Fakta Material (surat 009/PR 000/28/VI/2026)",
+       "url": "https://www.kimiafarma.co.id/files/KI/KI%20KAEF%2028%20Jun.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    }
+   ],
+   "laporan_keuangan": {
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "ribu rupiah",
+    "format": "umum",
+    "audit": "Tidak diaudit (konsolidasian)",
+    "pos": {
+     "aset": [
+      14632869746,
+      14183178390
+     ],
+     "pendapatan": [
+      7075624039,
+      7008211313
+     ],
+     "beban_usaha": [
+      2339817897,
+      2407118425
+     ],
+     "laba_bersih": [
+      -62009710,
+      -179731982
+     ],
+     "liabilitas": [
+      11901466396,
+      11447529116
+     ]
+    },
+    "label": {
+     "pendapatan": "Penjualan neto",
+     "beban_usaha": "Beban usaha",
+     "laba_bersih": "Laba (rugi) tahun berjalan yang dapat diatribusikan kepada pemilik entitas induk",
+     "liabilitas": "Jumlah liabilitas"
+    },
+    "catatan": "Laba (rugi) usaha periode berjalan Rp227.353.430 ribu rupiah (2025: Rp99.147.520 ribu), sedangkan laba (rugi) tahun berjalan konsolidasian sebesar minus Rp12.907.871 ribu rupiah (2025: minus Rp234.113.628 ribu). Angka negatif berarti rugi.",
+    "sumber": [
+     {
+      "judul": "Laporan Keuangan Triwulan III 2026 PT Kimia Farma (Persero) Tbk (tidak diaudit)",
+      "url": "https://www.kimiafarma.co.id/files/Lap_Keu/2026_LK_TW3.pdf",
+      "diakses": "2026-11-30"
+     }
+    ]
+   },
+   "perubahan_manajemen": [
+    {
+     "tanggal": "2026-01-02",
+     "jenis": "Pengangkatan",
+     "nama": "Ida Rasita",
+     "jabatan": "Sekretaris Perusahaan (Corporate Secretary)",
+     "ringkasan": "Pemberitahuan Direksi tanggal 6 Januari 2026 menyebut pengangkatan sebagai Sekretaris Perusahaan terhitung sejak 2 Januari 2026. Tanggal yang dipakai adalah tanggal berlaku, bukan tanggal pemberitahuan; jabatan ini bukan anggota Direksi atau Dewan Komisaris.",
+     "sumber": [
+      {
+       "judul": "Pemberitahuan Perubahan Sekretaris Perusahaan (6 Januari 2026)",
+       "url": "https://www.kimiafarma.co.id/files/KI/Januari%202026-Pemberitahuan%20Perubahan%20Sekper.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-06-03",
+     "jenis": "Pemberhentian",
+     "nama": "Jasmine Kamiasti Karsono",
+     "jabatan": "Direktur Portofolio, Produk, & Layanan",
+     "ringkasan": "RUPS Tahunan Tahun Buku 2025 (3 Juni 2026, Mata Acara Ketujuh) menyetujui pemberhentian dengan hormat. Risalah juga menyetujui perubahan nomenklatur jabatan Direksi dan pengangkatan Bonanza Perwira Taihitu sebagai Komisaris.",
+     "sumber": [
+      {
+       "judul": "Risalah RUPS Tahunan Tahun Buku 2025 PT Kimia Farma (Persero) Tbk (3 Juni 2026)",
+       "url": "https://www.kimiafarma.co.id/files/RUPS/keputusan/2026%20Risalah%203%20Juni%202026.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-06-03",
+     "jenis": "Pengangkatan",
+     "nama": "Bonanza Perwira Taihitu",
+     "jabatan": "Komisaris",
+     "ringkasan": "Disetujui RUPS Tahunan Tahun Buku 2025 (Mata Acara Ketujuh) menurut risalah. Surat usulan menyebut keputusan tersebut harus ditetapkan dalam RUPS sesuai Anggaran Dasar; dokumen tidak menyebut masa jabatan.",
+     "sumber": [
+      {
+       "judul": "Risalah RUPS Tahunan Tahun Buku 2025 PT Kimia Farma (Persero) Tbk (3 Juni 2026)",
+       "url": "https://www.kimiafarma.co.id/files/RUPS/keputusan/2026%20Risalah%203%20Juni%202026.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-07-24",
+     "jenis": "Meninggal dunia",
+     "nama": "Sumarjati Arjoso",
+     "jabatan": "Komisaris",
+     "ringkasan": "Meninggal dunia pada 24 Juli 2026 (pukul 19.59 WIB). Masa jabatan sebagai anggota Dewan Komisaris berakhir sejak tanggal tersebut, sesuai Anggaran Dasar. Diumumkan lewat keterbukaan informasi 27 Juli 2026.",
+     "sumber": [
+      {
+       "judul": "Keterbukaan Informasi terkait Informasi Duka Cita (surat 002/PR 000/27/VII/2026)",
+       "url": "https://www.kimiafarma.co.id/files/KI/Keterbukaan%20Informasi%20terkait%20Informasi%20Duka%20Cita.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    }
+   ],
+   "no": 107
+  },
+  {
+   "kode": "INAF",
+   "nama": "Indofarma (Persero) Tbk",
+   "sektor": "Kesehatan",
+   "situs_resmi": "https://www.indofarma.co.id/investor-relations",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Situs resmi (indofarma.co.id) membalas koneksi ditutup (connection reset) pada dua kali percobaan, termasuk percobaan ulang setelah jeda, di beranda dan halaman Hubungan Investor, pada 2026-11-30. Pengambilan dihentikan untuk situs ini dan tidak ada data dari sumber lain yang dipakai. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 108
+  },
+  {
+   "kode": "GIAA",
+   "nama": "Garuda Indonesia (Persero) Tbk",
+   "sektor": "Transportasi",
+   "situs_resmi": "https://www.garuda-indonesia.com",
+   "status_data": "sebagian",
+   "catatan": "Situs resmi garuda-indonesia.com menolak akses (403) saat pengumpulan data, sehingga belum ada dokumen yang bisa dibaca. Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": {
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "juta dolar AS",
+    "format": "umum",
+    "audit": "Tidak diaudit (konsolidasian)",
+    "pos": {
+     "aset": [
+      7281,
+      7623
+     ],
+     "pendapatan": [
+      2707,
+      2390
+     ],
+     "beban_usaha": [
+      231,
+      277
+     ],
+     "laba_bersih": [
+      -195,
+      -183
+     ],
+     "liabilitas": [
+      7401,
+      7579
+     ]
+    },
+    "label": {
+     "pendapatan": "Penjualan dan pendapatan usaha",
+     "beban_usaha": "Beban usaha (penjualan + umum dan administrasi)",
+     "laba_bersih": "Laba (rugi) yang dapat diatribusikan ke entitas induk",
+     "liabilitas": "Total liabilitas"
+    },
+    "catatan": "Angka dalam juta dolar AS. Laba bersih negatif berarti rugi. Beban lainnya (termasuk beban bunga dan keuangan) tidak termasuk beban usaha.",
+    "sumber": [
+     {
+      "judul": "FinancialStatement-2026-III-GIAA.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
+      "diakses": "2026-11-30"
+     }
+    ]
+   },
+   "perubahan_manajemen": [],
+   "situs_diblokir": true,
+   "no": 109
+  },
+  {
+   "kode": "GMFI",
+   "nama": "Garuda Maintenance Facility Aero Asia Tbk",
+   "sektor": "Transportasi",
+   "situs_resmi": "https://www.gmf-aeroasia.co.id/investor-relations",
+   "status_data": "sebagian",
+   "catatan": "Laporan 30 September 2026 belum ditemukan di situs resmi yang bisa dibaca; laporan terbaru yang dipakai adalah kuartal I 2026 (tidak diaudit). Sumber resmi ini ditemukan lewat pencarian, bukan dari halaman investor yang dimuat penuh.",
+   "aksi_korporasi": [
+    {
+     "tanggal": "2026-05-25",
+     "jenis": "Lainnya",
+     "judul": "Rencana kuasi reorganisasi dan pengurangan modal dasar (RUPSLB 2026)",
+     "ringkasan": "Keterbukaan informasi 25 Mei 2026, diperbarui 12 dan 19 Juni 2026, mengenai kuasi reorganisasi dan pengurangan modal dasar, modal ditempatkan, dan modal disetor. Perubahan anggaran dasar disahkan dalam Akta No. 9 tanggal 18 Juni 2026.",
+     "sumber": [
+      {
+       "judul": "Keterbukaan informasi tambahan GMFI 2026 (RUPS)",
+       "url": "https://gmf-aeroasia.co.id/cfind/source/files/rups/2026/gmfi%20-%20tambahan%20keterbukaan%20informasi%201.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-25",
+     "jenis": "Rights issue",
+     "judul": "Penambahan modal dengan memberikan HMETD (PMHMETD) sebagai aksi korporasi pendahuluan",
+     "ringkasan": "Aksi korporasi pendahuluan berupa penambahan modal dengan memberikan hak memesan efek terlebih dahulu (PMHMETD) menjadi dasar pertimbangan laporan posisi 31 Januari 2026, dengan daftar pemegang saham per 31 Januari 2026.",
+     "sumber": [
+      {
+       "judul": "Keterbukaan informasi tambahan GMFI 2026 (RUPS)",
+       "url": "https://gmf-aeroasia.co.id/cfind/source/files/rups/2026/gmfi%20-%20tambahan%20keterbukaan%20informasi%201.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    }
+   ],
+   "laporan_keuangan": {
+    "periode": "31 Maret 2026 (3 bulan)",
+    "pembanding_lr": "31 Maret 2025 (3 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "dolar AS",
+    "format": "umum",
+    "audit": "Tidak diaudit (konsolidasian)",
+    "pos": {
+     "aset": [
+      910188798,
+      812980121
+     ],
+     "pendapatan": [
+      114939368,
+      95361672
+     ],
+     "beban_usaha": [
+      5203132,
+      6039134
+     ],
+     "laba_bersih": [
+      6752726,
+      3796485
+     ],
+     "liabilitas": [
+      769612273,
+      698413061
+     ]
+    },
+    "label": {
+     "pendapatan": "Pendapatan",
+     "beban_usaha": "Beban operasional",
+     "laba_bersih": "Laba tahun berjalan yang diatribusikan ke pemilik entitas induk",
+     "liabilitas": "Total liabilitas"
+    },
+    "catatan": "Angka dalam dolar AS penuh. Laporan 31 Desember 2025 (diaudit) menunjukkan pendapatan US$491,9 juta untuk 2025; laba tahun berjalan yang diatribusikan ke pemilik entitas induk US$33,9 juta.",
+    "sumber": [
+     {
+      "judul": "Laporan keuangan konsolidasian interim 31 Maret 2026 (tidak diaudit)",
+      "url": "https://www.gmf-aeroasia.co.id/cfind/source/files/investor-relations/laporan-keuangan/2026/surat%20pernyataan%20direksi%20-%20fs%20gmfi%20q1%20mar%2026.pdf",
+      "diakses": "2026-11-30"
+     }
+    ]
+   },
+   "perubahan_manajemen": [],
+   "no": 110
+  },
+  {
+   "kode": "ADCP",
+   "nama": "Adhi Commuter Properti Tbk",
+   "sektor": "Properti",
+   "situs_resmi": "https://www.adhicommuter.co.id",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Situs resmi adhicommuter.co.id tidak dapat dijangkau (502) saat pengumpulan data.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 111
+  },
+  {
+   "kode": "SMCB",
+   "nama": "Solusi Bangun Indonesia Tbk",
+   "sektor": "Material dasar",
+   "situs_resmi": "https://solusibangunindonesia.com",
+   "status_data": "sebagian",
+   "catatan": "Laporan 30 September 2026 belum ditemukan di situs resmi yang bisa diakses. Yang dipakai adalah laporan resmi 30 September 2025 (periode sebelumnya). Keputusan RUPS dan aksi korporasi 2026 belum tercatat.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": {
+    "periode": "30 September 2025 (9 bulan)",
+    "pembanding_lr": "30 September 2024 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2024",
+    "satuan": "juta rupiah",
+    "format": "umum",
+    "audit": "Tidak diaudit (konsolidasian interim)",
+    "pos": {
+     "aset": [
+      20362362,
+      21046352
+     ],
+     "pendapatan": [
+      7878869,
+      8744663
+     ],
+     "beban_usaha": [
+      956737,
+      933871
+     ],
+     "laba_bersih": [
+      474524,
+      422535
+     ],
+     "liabilitas": [
+      7342040,
+      8132242
+     ]
+    },
+    "label": {
+     "pendapatan": "Pendapatan",
+     "beban_usaha": "Beban usaha (distribusi dan penjualan + umum dan administrasi)",
+     "laba_bersih": "Laba periode berjalan (belum dipisahkan ke pemilik entitas induk)",
+     "liabilitas": "Total liabilitas"
+    },
+    "catatan": "Angka sesuai laporan resmi 30 September 2025 dan periode pembanding.",
+    "sumber": [
+     {
+      "judul": "Laporan keuangan konsolidasian interim 30 September 2025 (resmi)",
+      "url": "https://solusibangunindonesia.com/wp-content/uploads/2025/11/PT-Solusi-Bangun-Indonesia-Tbk-dan-Entitas-Anak-30-September-2025.pdf",
+      "diakses": "2026-11-30"
+     }
+    ]
+   },
+   "perubahan_manajemen": [],
+   "no": 112
+  },
+  {
+   "kode": "WTON",
+   "nama": "Wijaya Karya Beton Tbk",
+   "sektor": "Material dasar",
+   "situs_resmi": "https://investor.wika-beton.co.id",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Situs investor WIKA Beton (investor.wika-beton.co.id) tidak menampilkan laporan 2026 yang bisa diakses saat pengumpulan data. Berita pihak ketiga tidak dipakai sebagai sumber utama.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 113
+  },
+  {
+   "kode": "PPRO",
+   "nama": "PP Properti Tbk",
+   "sektor": "Properti",
+   "situs_resmi": "https://www.pp-properti.com",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Halaman investor pp-properti.com tidak tersedia (404) saat pengumpulan data.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 114
+  },
+  {
+   "kode": "WSBP",
+   "nama": "Waskita Beton Precast Tbk",
+   "sektor": "Material dasar",
+   "situs_resmi": "https://www.waskitabetonprecast.com",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Situs resmi waskitabetonprecast.com tidak dapat dijangkau (502) saat pengumpulan data.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 115
+  },
+  {
+   "kode": "WEGE",
+   "nama": "Wijaya Karya Bangunan Gedung Tbk",
+   "sektor": "Konstruksi",
+   "situs_resmi": "https://www.wika-gedung.co.id",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Situs resmi wika-gedung.co.id tidak dapat dijangkau (502) saat pengumpulan data.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 116
   }
  ]
 }
