@@ -10133,6 +10133,299 @@
    "laporan_keuangan": null,
    "perubahan_manajemen": [],
    "no": 100
+  },
+  {
+   "kode": "KRAS",
+   "nama": "Krakatau Steel (Persero) Tbk",
+   "sektor": "Logam & mineral",
+   "situs_resmi": "https://www.krakatausteel.com/investor-relations",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Situs resmi (krakatausteel.com) membalas HTTP 403 pada beranda dan halaman Hubungan Investor (diakses 2026-11-30 dengan user-agent jujur). Sesuai panduan, pengambilan dihentikan untuk situs ini dan tidak ada data yang diambil dari sumber lain. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 101
+  },
+  {
+   "kode": "ADHI",
+   "nama": "Adhi Karya (Persero) Tbk",
+   "sektor": "Konstruksi",
+   "situs_resmi": "https://www.adhi.co.id/investor-relations",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Koneksi ke situs resmi (adhi.co.id) ditutup oleh peer (connection reset) pada dua percobaan pada 2026-11-30 di beranda dan halaman Hubungan Investor; proxy mencatat tunnel ditutup sebelum pertukaran selesai, bukan penolakan kebijakan. Pengambilan dihentikan untuk situs ini dan tidak ada data dari sumber lain yang dipakai. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 102
+  },
+  {
+   "status_data": "belum_dikumpulkan",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 103,
+   "kode": "PTPP",
+   "nama": "PP (Persero) Tbk",
+   "sektor": "Konstruksi"
+  },
+  {
+   "status_data": "belum_dikumpulkan",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 104,
+   "kode": "WSKT",
+   "nama": "Waskita Karya (Persero) Tbk",
+   "sektor": "Konstruksi"
+  },
+  {
+   "status_data": "belum_dikumpulkan",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 105,
+   "kode": "WIKA",
+   "nama": "Wijaya Karya (Persero) Tbk",
+   "sektor": "Konstruksi"
+  },
+  {
+   "status_data": "belum_dikumpulkan",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 106,
+   "kode": "JSMR",
+   "nama": "Jasa Marga (Persero) Tbk",
+   "sektor": "Infrastruktur"
+  },
+  {
+   "status_data": "belum_dikumpulkan",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 107,
+   "kode": "KAEF",
+   "nama": "Kimia Farma (Persero) Tbk",
+   "sektor": "Kesehatan"
+  },
+  {
+   "status_data": "belum_dikumpulkan",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 108,
+   "kode": "INAF",
+   "nama": "Indofarma (Persero) Tbk",
+   "sektor": "Kesehatan"
+  },
+  {
+   "kode": "GIAA",
+   "nama": "Garuda Indonesia (Persero) Tbk",
+   "sektor": "Transportasi",
+   "situs_resmi": "https://www.garuda-indonesia.com",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Situs resmi garuda-indonesia.com menolak akses (403) saat pengumpulan data, sehingga belum ada dokumen yang bisa dibaca.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 109
+  },
+  {
+   "kode": "GMFI",
+   "nama": "Garuda Maintenance Facility Aero Asia Tbk",
+   "sektor": "Transportasi",
+   "situs_resmi": "https://www.gmf-aeroasia.co.id/investor-relations",
+   "status_data": "sebagian",
+   "catatan": "Laporan 30 September 2026 belum ditemukan di situs resmi yang bisa dibaca; laporan terbaru yang dipakai adalah kuartal I 2026 (tidak diaudit). Sumber resmi ini ditemukan lewat pencarian, bukan dari halaman investor yang dimuat penuh.",
+   "aksi_korporasi": [
+    {
+     "tanggal": "2026-05-25",
+     "jenis": "Lainnya",
+     "judul": "Rencana kuasi reorganisasi dan pengurangan modal dasar (RUPSLB 2026)",
+     "ringkasan": "Keterbukaan informasi 25 Mei 2026, diperbarui 12 dan 19 Juni 2026, mengenai kuasi reorganisasi dan pengurangan modal dasar, modal ditempatkan, dan modal disetor. Perubahan anggaran dasar disahkan dalam Akta No. 9 tanggal 18 Juni 2026.",
+     "sumber": [
+      {
+       "judul": "Keterbukaan informasi tambahan GMFI 2026 (RUPS)",
+       "url": "https://gmf-aeroasia.co.id/cfind/source/files/rups/2026/gmfi%20-%20tambahan%20keterbukaan%20informasi%201.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-25",
+     "jenis": "Rights issue",
+     "judul": "Penambahan modal dengan memberikan HMETD (PMHMETD) sebagai aksi korporasi pendahuluan",
+     "ringkasan": "Aksi korporasi pendahuluan berupa penambahan modal dengan memberikan hak memesan efek terlebih dahulu (PMHMETD) menjadi dasar pertimbangan laporan posisi 31 Januari 2026, dengan daftar pemegang saham per 31 Januari 2026.",
+     "sumber": [
+      {
+       "judul": "Keterbukaan informasi tambahan GMFI 2026 (RUPS)",
+       "url": "https://gmf-aeroasia.co.id/cfind/source/files/rups/2026/gmfi%20-%20tambahan%20keterbukaan%20informasi%201.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    }
+   ],
+   "laporan_keuangan": {
+    "periode": "31 Maret 2026 (3 bulan)",
+    "pembanding_lr": "31 Maret 2025 (3 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "dolar AS",
+    "format": "umum",
+    "audit": "Tidak diaudit (konsolidasian)",
+    "pos": {
+     "aset": [
+      910188798,
+      812980121
+     ],
+     "pendapatan": [
+      114939368,
+      95361672
+     ],
+     "beban_usaha": [
+      5203132,
+      6039134
+     ],
+     "laba_bersih": [
+      6752726,
+      3796485
+     ],
+     "liabilitas": [
+      769612273,
+      698413061
+     ]
+    },
+    "label": {
+     "pendapatan": "Pendapatan",
+     "beban_usaha": "Beban operasional",
+     "laba_bersih": "Laba tahun berjalan yang diatribusikan ke pemilik entitas induk",
+     "liabilitas": "Total liabilitas"
+    },
+    "catatan": "Angka dalam dolar AS penuh. Laporan 31 Desember 2025 (diaudit) menunjukkan pendapatan US$491,9 juta untuk 2025; laba tahun berjalan yang diatribusikan ke pemilik entitas induk US$33,9 juta.",
+    "sumber": [
+     {
+      "judul": "Laporan keuangan konsolidasian interim 31 Maret 2026 (tidak diaudit)",
+      "url": "https://www.gmf-aeroasia.co.id/cfind/source/files/investor-relations/laporan-keuangan/2026/surat%20pernyataan%20direksi%20-%20fs%20gmfi%20q1%20mar%2026.pdf",
+      "diakses": "2026-11-30"
+     }
+    ]
+   },
+   "perubahan_manajemen": [],
+   "no": 110
+  },
+  {
+   "kode": "ADCP",
+   "nama": "Adhi Commuter Properti Tbk",
+   "sektor": "Properti",
+   "situs_resmi": "https://www.adhicommuter.co.id",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Situs resmi adhicommuter.co.id tidak dapat dijangkau (502) saat pengumpulan data.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 111
+  },
+  {
+   "kode": "SMCB",
+   "nama": "Solusi Bangun Indonesia Tbk",
+   "sektor": "Material dasar",
+   "situs_resmi": "https://solusibangunindonesia.com",
+   "status_data": "sebagian",
+   "catatan": "Laporan 30 September 2026 belum ditemukan di situs resmi yang bisa diakses. Yang dipakai adalah laporan resmi 30 September 2025 (periode sebelumnya). Keputusan RUPS dan aksi korporasi 2026 belum tercatat.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": {
+    "periode": "30 September 2025 (9 bulan)",
+    "pembanding_lr": "30 September 2024 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2024",
+    "satuan": "juta rupiah",
+    "format": "umum",
+    "audit": "Tidak diaudit (konsolidasian interim)",
+    "pos": {
+     "aset": [
+      20362362,
+      21046352
+     ],
+     "pendapatan": [
+      7878869,
+      8744663
+     ],
+     "beban_usaha": [
+      956737,
+      933871
+     ],
+     "laba_bersih": [
+      474524,
+      422535
+     ],
+     "liabilitas": [
+      7342040,
+      8132242
+     ]
+    },
+    "label": {
+     "pendapatan": "Pendapatan",
+     "beban_usaha": "Beban usaha (distribusi dan penjualan + umum dan administrasi)",
+     "laba_bersih": "Laba periode berjalan (belum dipisahkan ke pemilik entitas induk)",
+     "liabilitas": "Total liabilitas"
+    },
+    "catatan": "Angka sesuai laporan resmi 30 September 2025 dan periode pembanding.",
+    "sumber": [
+     {
+      "judul": "Laporan keuangan konsolidasian interim 30 September 2025 (resmi)",
+      "url": "https://solusibangunindonesia.com/wp-content/uploads/2025/11/PT-Solusi-Bangun-Indonesia-Tbk-dan-Entitas-Anak-30-September-2025.pdf",
+      "diakses": "2026-11-30"
+     }
+    ]
+   },
+   "perubahan_manajemen": [],
+   "no": 112
+  },
+  {
+   "kode": "WTON",
+   "nama": "Wijaya Karya Beton Tbk",
+   "sektor": "Material dasar",
+   "situs_resmi": "https://investor.wika-beton.co.id",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Situs investor WIKA Beton (investor.wika-beton.co.id) tidak menampilkan laporan 2026 yang bisa diakses saat pengumpulan data. Berita pihak ketiga tidak dipakai sebagai sumber utama.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 113
+  },
+  {
+   "kode": "PPRO",
+   "nama": "PP Properti Tbk",
+   "sektor": "Properti",
+   "situs_resmi": "https://www.pp-properti.com",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Halaman investor pp-properti.com tidak tersedia (404) saat pengumpulan data.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 114
+  },
+  {
+   "kode": "WSBP",
+   "nama": "Waskita Beton Precast Tbk",
+   "sektor": "Material dasar",
+   "situs_resmi": "https://www.waskitabetonprecast.com",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Situs resmi waskitabetonprecast.com tidak dapat dijangkau (502) saat pengumpulan data.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 115
+  },
+  {
+   "kode": "WEGE",
+   "nama": "Wijaya Karya Bangunan Gedung Tbk",
+   "sektor": "Konstruksi",
+   "situs_resmi": "https://www.wika-gedung.co.id",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Situs resmi wika-gedung.co.id tidak dapat dijangkau (502) saat pengumpulan data.",
+   "aksi_korporasi": [],
+   "laporan_keuangan": null,
+   "perubahan_manajemen": [],
+   "no": 116
   }
  ]
 }
