@@ -11164,80 +11164,96 @@
    "sektor": "Material dasar",
    "situs_resmi": "https://solusibangunindonesia.com",
    "status_data": "sebagian",
-   "catatan": "Pembaruan 2026-11-30: RUPSLB 27 November 2026 sudah diverifikasi dari siaran pers resmi di solusibangunindonesia.com (tanggal 27 November 2026) dan dicatat sebagai dua entri aksi korporasi. Laporan keuangan diganti dari 30 September 2025 ke 30 Juni 2026 (interim, tidak diaudit) karena lebih baru; laporan 30 September 2026 belum ditemukan di halaman laporan keuangan konsolidasi situs resmi. Catatan perlu keputusan pemilik proyek: RUPSLB 25 September 2026 (pemberhentian Fadlansyah Lubis, pengangkatan Daniel Tumpal Sumurung Simanjuntak sebagai Komisaris Utama, susunan Dewan Direksi, dan penyesuaian Pasal 3 Anggaran Dasar) tercantum di siaran pers resmi 25 September 2026, tetapi di luar rentang pengumpulan minggu ini sehingga belum ditulis.",
-   "aksi_korporasi": [
-    {
-     "tanggal": "2026-11-27",
-     "jenis": "Lainnya",
-     "judul": "RUPSLB 27 November 2026: persetujuan studi kelayakan pengaktifan kegiatan usaha perdagangan besar bahan konstruksi (KBLI 46733)",
-     "ringkasan": "Berdasarkan siaran pers resmi perseroan tanggal 27 November 2026. RUPSLB Jumat 27 November 2026 menyetujui studi kelayakan pengaktifan kegiatan usaha perdagangan besar bahan konstruksi dari tanah liat, kapur, semen, atau kaca (KBLI 46733). Persetujuan ini bagian dari pemenuhan POJK No. 17/POJK.04/2020 tentang Transaksi Material dan Perubahan Kegiatan Usaha. Rencana tersebut tercantum dalam keterbukaan informasi 21 Oktober 2026 dan perubahan/tambahan keterbukaan 25 November 2026 (kedua dokumen itu belum dibuka dan belum dikutip).",
-     "sumber": [
-      {
-       "judul": "Siaran pers: Solusi Bangun Indonesia Optimalkan Model Bisnis, Perluas Peluang Pasar Bahan Konstruksi (27 November 2026)",
-       "url": "https://solusibangunindonesia.com/solusi-bangun-indonesia-optimalkan-model-bisnis-perluas-peluang-pasar-bahan-konstruksi/",
-       "diakses": "2026-11-30"
-      }
-     ]
-    },
-    {
-     "tanggal": "2026-11-27",
-     "jenis": "Lainnya",
-     "judul": "RUPSLB 27 November 2026: pendelegasian persetujuan RKAP 2027 kepada Dewan Komisaris",
-     "ringkasan": "Berdasarkan siaran pers resmi perseroan tanggal 27 November 2026. RUPSLB 27 November 2026 menyetujui pendelegasian kewenangan persetujuan RKAP 2027, termasuk perubahannya, kepada Dewan Komisaris dengan terlebih dahulu memperoleh persetujuan Pemegang Saham Mayoritas.",
-     "sumber": [
-      {
-       "judul": "Siaran pers: Solusi Bangun Indonesia Optimalkan Model Bisnis, Perluas Peluang Pasar Bahan Konstruksi (27 November 2026)",
-       "url": "https://solusibangunindonesia.com/solusi-bangun-indonesia-optimalkan-model-bisnis-perluas-peluang-pasar-bahan-konstruksi/",
-       "diakses": "2026-11-30"
-      }
-     ]
-    }
-   ],
+   "catatan": "Laporan 30 September 2026 belum ditemukan di situs resmi yang bisa diakses. Yang dipakai adalah laporan resmi 30 September 2025 (periode sebelumnya). Keputusan RUPS dan aksi korporasi 2026 belum tercatat. RUPSLB 25 September 2026 sudah dicatat dari siaran pers resmi. Dividen 2026 belum diverifikasi dari dokumen keputusan RUPS.",
+   "aksi_korporasi": [],
    "laporan_keuangan": {
-    "periode": "30 Juni 2026 (6 bulan)",
-    "pembanding_lr": "30 Juni 2025 (6 bulan)",
-    "pembanding_neraca": "31 Desember 2025",
+    "periode": "30 September 2025 (9 bulan)",
+    "pembanding_lr": "30 September 2024 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2024",
     "satuan": "juta rupiah",
     "format": "umum",
     "audit": "Tidak diaudit (konsolidasian interim)",
     "pos": {
      "aset": [
-      20420307,
-      20379501
+      20362362,
+      21046352
      ],
      "pendapatan": [
-      5502337,
-      4973697
+      7878869,
+      8744663
      ],
      "beban_usaha": [
-      765264,
-      574043
+      956737,
+      933871
      ],
      "laba_bersih": [
-      278007,
-      266527
+      474524,
+      422535
      ],
      "liabilitas": [
-      7251164,
-      7174882
+      7342040,
+      8132242
      ]
     },
     "label": {
      "pendapatan": "Pendapatan",
-     "beban_usaha": "Beban usaha (distribusi dan penjualan 619.846 + umum dan administrasi 145.418; pembanding 430.204 + 143.839)",
-     "laba_bersih": "Laba periode berjalan yang dapat diatribusikan kepada pemilik entitas induk",
-     "liabilitas": "Jumlah liabilitas"
+     "beban_usaha": "Beban usaha (distribusi dan penjualan + umum dan administrasi)",
+     "laba_bersih": "Laba periode berjalan (belum dipisahkan ke pemilik entitas induk)",
+     "liabilitas": "Total liabilitas"
     },
-    "catatan": "Angka dicek ulang dari PDF laporan interim resmi (pdftotext -layout). Beban usaha = distribusi dan penjualan + umum dan administrasi, tidak termasuk beban pokok pendapatan. Laba periode berjalan sama dengan laba yang diatribusikan kepada pemilik entitas induk (tidak ada kepentingan non-pengendali pada laba). Menggantikan laporan 30 September 2025 karena periode 30 Juni 2026 lebih baru.",
+    "catatan": "Angka sesuai laporan resmi 30 September 2025 dan periode pembanding.",
     "sumber": [
      {
-      "judul": "Laporan keuangan konsolidasian interim 30 Juni 2026 (tidak diaudit, resmi)",
-      "url": "https://solusibangunindonesia.com/media/2026/09/PT-Solusi-Bangun-Indonesia-Tbk-dan-Entitas-Anak-30-Jun-2026-.pdf",
+      "judul": "Laporan keuangan konsolidasian interim 30 September 2025 (resmi)",
+      "url": "https://solusibangunindonesia.com/wp-content/uploads/2025/11/PT-Solusi-Bangun-Indonesia-Tbk-dan-Entitas-Anak-30-September-2025.pdf",
       "diakses": "2026-11-30"
      }
     ]
    },
-   "perubahan_manajemen": [],
+   "perubahan_manajemen": [
+    {
+     "tanggal": "2026-09-25",
+     "jenis": "Pemberhentian",
+     "nama": "Fadlansyah Lubis",
+     "jabatan": "Komisaris Utama",
+     "ringkasan": "RUPSLB menyetujui dan mengukuhkan pemberhentian dengan hormat Fadlansyah Lubis.",
+     "sumber": [
+      {
+       "judul": "Siaran pers: RUPSLB Solusi Bangun Indonesia perkuat manajemen (25 September 2026)",
+       "url": "https://solusibangunindonesia.com/rupslb-solusi-bangun-indonesia-perkuat-manajemen-bidik-pertumbuhan-dari-pasar-domestik-dan-ekspor/",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-09-25",
+     "jenis": "Pengangkatan",
+     "nama": "Daniel Tumpal Sumurung Simanjuntak",
+     "jabatan": "Komisaris Utama",
+     "ringkasan": "RUPSLB mengangkatnya sebagai Komisaris Utama.",
+     "sumber": [
+      {
+       "judul": "Siaran pers: RUPSLB Solusi Bangun Indonesia perkuat manajemen (25 September 2026)",
+       "url": "https://solusibangunindonesia.com/rupslb-solusi-bangun-indonesia-perkuat-manajemen-bidik-pertumbuhan-dari-pasar-domestik-dan-ekspor/",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-09-25",
+     "jenis": "Susunan baru",
+     "nama": "Dewan Komisaris dan Direksi",
+     "jabatan": "Seluruh pengurus",
+     "ringkasan": "Susunan setelah RUPSLB: Komisaris Utama Daniel Tumpal Sumurung Simanjuntak; Komisaris Prasetyo Suharto dan Shinji Fukami; Komisaris Independen Agnes Marcellina Tjhin dan Husnedi. Direksi: Direktur Utama Rizki Kresno Edhie Hambali; Direktur Asruddin, Edi Sarwono, dan Yasuhide Abe.",
+     "sumber": [
+      {
+       "judul": "Siaran pers: RUPSLB Solusi Bangun Indonesia perkuat manajemen (25 September 2026)",
+       "url": "https://solusibangunindonesia.com/rupslb-solusi-bangun-indonesia-perkuat-manajemen-bidik-pertumbuhan-dari-pasar-domestik-dan-ekspor/",
+       "diakses": "2026-11-30"
+      }
+     ]
+    }
+   ],
    "no": 112
   },
   {
@@ -11256,12 +11272,32 @@
    "kode": "PPRO",
    "nama": "PP Properti Tbk",
    "sektor": "Properti",
-   "situs_resmi": "https://pp-properti.com/informasi-investor",
-   "status_data": "sebagian",
-   "catatan": "Pembaruan 2026-11-30: situs pp-properti.com kini dapat diakses (sebelumnya 404 pada alamat www). Halaman RUPS dan berita perusahaan memuat dokumen RUPSLB 2026 (pemanggilan 30 September 2026, pengumuman 15 September, tata tertib 15 Oktober, ringkasan risalah 23 Oktober, dan berita 26 Oktober tentang melengkapi susunan direksi), tetapi tidak ada dokumen yang terbit 23-30 November 2026, sehingga tidak ada entri baru. Dokumen Oktober tersebut di luar rentang minggu ini; belum ditulis di file ini dan perlu keputusan pemilik proyek. Laporan keuangan dan aksi korporasi lain belum dikumpulkan.",
+   "situs_resmi": "https://www.pp-properti.com",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Halaman investor pp-properti.com tidak tersedia (404) saat pengumpulan data.",
    "aksi_korporasi": [],
    "laporan_keuangan": null,
-   "perubahan_manajemen": [],
+   "perubahan_manajemen": [
+    {
+     "tanggal": "2026-10-22",
+     "jenis": "Pengangkatan",
+     "nama": "Adi Suryolaksono",
+     "jabatan": "Direktur Pengelolaan Bisnis dan HCM",
+     "ringkasan": "RUPSLB 22 Oktober 2026 menyetujui pengangkatannya terhitung sejak penutupan rapat, dan perubahan nomenklatur jabatan direksi menjadi Direktur Keuangan serta Direktur Pengelolaan Bisnis dan HCM.",
+     "sumber": [
+      {
+       "judul": "Siaran pers: Gelar RUPSLB, PPRO lengkapi susunan direksi (26 Oktober 2026)",
+       "url": "https://pp-properti.com/pers/gelar-rupslb-ppro-lengkapi-susunan-direksi",
+       "diakses": "2026-11-30"
+      },
+      {
+       "judul": "Ringkasan Risalah RUPSLB Tahun 2026 PPRO (23 Oktober 2026)",
+       "url": "https://pp-properti.com/pers/ringkasan-risalah-rupslb-2026-ppro",
+       "diakses": "2026-11-30"
+      }
+     ]
+    }
+   ],
    "no": 114
   },
   {
