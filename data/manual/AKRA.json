@@ -1,0 +1,46 @@
+{
+  "laporan_keuangan": {
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "ribu rupiah",
+    "format": "umum",
+    "audit": "Tidak diaudit (konsolidasian)",
+    "pos": {
+      "aset": [
+        38630838453,
+        36562281257
+      ],
+      "pendapatan": [
+        46531376099,
+        32395709550
+      ],
+      "beban_usaha": [
+        966324767,
+        739188976
+      ],
+      "laba_bersih": [
+        2211203456,
+        1650140165
+      ],
+      "liabilitas": [
+        22383235029,
+        20952331788
+      ]
+    },
+    "label": {
+      "pendapatan": "Penjualan dan pendapatan usaha",
+      "beban_usaha": "Beban usaha (penjualan + umum dan administrasi)",
+      "laba_bersih": "Laba yang dapat diatribusikan ke entitas induk",
+      "liabilitas": "Total liabilitas"
+    },
+    "catatan": "Laporan disajikan dalam ribuan rupiah. Beban pokok penjualan Rp42,92 T tidak termasuk beban usaha.",
+    "sumber": [
+      {
+        "judul": "FinancialStatement-2026-III-AKRA.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+        "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
+        "diakses": "2026-11-30"
+      }
+    ]
+  }
+}
