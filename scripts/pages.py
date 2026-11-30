@@ -269,7 +269,7 @@ def emiten_page(d, semua=()):
 
 TENTANG = f"""<div class="prose">
 <h1>Tentang Cek Saham</h1>
-<p>Cek Saham merangkum keterbukaan informasi emiten Bursa Efek Indonesia ke dalam tiga bagian: aksi korporasi (dividen, pembelian kembali saham, akuisisi, penambahan modal, dan lainnya), laporan keuangan (aset, pendapatan, beban usaha, laba atau rugi, dan utang), serta perubahan direksi dan komisaris. Cakupan saat ini adalah 100 emiten sejak 1 Januari 2026.</p>
+<p>Cek Saham merangkum keterbukaan informasi emiten Bursa Efek Indonesia ke dalam tiga bagian: aksi korporasi (dividen, pembelian kembali saham, akuisisi, penambahan modal, dan lainnya), laporan keuangan (aset, pendapatan, beban usaha, laba atau rugi, dan utang), serta perubahan direksi dan komisaris. Cakupan saat ini adalah 116 emiten sejak 1 Januari 2026.</p>
 <h2>Dari mana datanya</h2>
 <ul>
 <li>Sumber utama adalah situs resmi masing-masing emiten, misalnya halaman hubungan investor, laporan keuangan, dan ringkasan risalah RUPS.</li>
@@ -320,7 +320,7 @@ def patch_index():
     p = DOCS / "index.html"
     s = p.read_text(encoding="utf-8")
     meta = ("<title>Cek Saham: keterbukaan informasi emiten BEI</title>\n"
-            "<meta name=\"description\" content=\"Ringkasan aksi korporasi, laporan keuangan, dan perubahan manajemen 100 emiten "
+            "<meta name=\"description\" content=\"Ringkasan aksi korporasi, laporan keuangan, dan perubahan manajemen 116 emiten "
             "Bursa Efek Indonesia sejak Januari 2026, diambil dari situs resmi emiten beserta sumbernya.\">\n"
             f"<link rel=\"canonical\" href=\"{SITE}/\">")
     s = re.sub(r"<head>.*?</head>", lambda m: f"<head>\n{HEAD}\n{meta}\n</head>", s, count=1, flags=re.S)
