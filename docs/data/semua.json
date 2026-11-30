@@ -10159,24 +10159,281 @@
    "no": 102
   },
   {
-   "status_data": "belum_dikumpulkan",
-   "aksi_korporasi": [],
-   "laporan_keuangan": null,
-   "perubahan_manajemen": [],
-   "no": 103,
    "kode": "PTPP",
    "nama": "PP (Persero) Tbk",
-   "sektor": "Konstruksi"
+   "sektor": "Konstruksi",
+   "situs_resmi": "https://www.ptpp.co.id/id/investor/laporan-perusahaan",
+   "status_data": "sebagian",
+   "catatan": "Sumber utama: halaman Hubungan Investor ptpp.co.id (RUPS, Informasi Dividen, Laporan Keuangan) dan dokumen di homepage.ptpp.co.id. Laporan keuangan yang dipakai adalah interim 30 Juni 2026 (tidak diaudit, konsolidasian) karena belum ada laporan 30 September 2026 di halaman laporan keuangan saat diakses 2026-11-30; pembanding laba adalah 30 Juni 2025 dan pembanding neraca diasumsikan 31 Desember 2025 sesuai urutan kolom (header kolom belum diverifikasi secara terpisah). Ringkasan risalah RUPSLB 2026 tidak merinci metode restrukturisasi maupun nilai pinjaman. Ringkasan RUPST tahun buku 2025 tidak memuat keputusan dividen, sehingga tidak ada entri dividen. Status BUMN (Persero) sesuai nama resmi dan daftar_emiten.csv; penegasan status BUMN dari situs resmi belum dicek terpisah.",
+   "aksi_korporasi": [
+    {
+     "tanggal": "2026-09-15",
+     "jenis": "Lainnya",
+     "judul": "Persetujuan usulan restrukturisasi dalam rangka penyehatan Perseroan",
+     "ringkasan": "RUPSLB 15 September 2026 menyetujui usulan restrukturisasi untuk penyehatan Perseroan, dengan total suara setuju 98,628095 persen sesuai perhitungan risalah. Keputusan juga memberi kuasa kepada pemegang saham Seri B terbanyak untuk menyetujui perubahan metode restrukturisasi.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPSLB 2026 PT PP (Persero) Tbk",
+       "url": "https://homepage.ptpp.co.id/storage/9403/FINAL.-Ringkasan-Risalah-RUPSLB-2026.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-09-15",
+     "jenis": "Lainnya",
+     "judul": "Persetujuan penerimaan pinjaman bank dan/atau non-bank jangka menengah/panjang",
+     "ringkasan": "RUPSLB 15 September 2026 menyetujui penerimaan pinjaman bank dan/atau non-bank jangka menengah/panjang sebagai salah satu upaya restrukturisasi dalam rangka penyehatan Perseroan, dengan total suara setuju 98,628095 persen sesuai perhitungan risalah. Nilai dan pemberi pinjaman tidak tercantum dalam ringkasan risalah.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPSLB 2026 PT PP (Persero) Tbk",
+       "url": "https://homepage.ptpp.co.id/storage/9403/FINAL.-Ringkasan-Risalah-RUPSLB-2026.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    }
+   ],
+   "laporan_keuangan": {
+    "periode": "30 Juni 2026 (6 bulan)",
+    "pembanding_lr": "30 Juni 2025 (6 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "rupiah",
+    "format": "umum",
+    "audit": "Tidak diaudit (konsolidasian interim)",
+    "pos": {
+     "aset": [
+      43360056845017,
+      42984452327034
+     ],
+     "pendapatan": [
+      5957765356503,
+      6709176639027
+     ],
+     "beban_usaha": [
+      368857573408,
+      409674092580
+     ],
+     "laba_bersih": [
+      193467754683,
+      65249279718
+     ],
+     "liabilitas": [
+      38986169503062,
+      38679035984611
+     ]
+    },
+    "label": {
+     "pendapatan": "Pendapatan usaha",
+     "beban_usaha": "Beban usaha",
+     "laba_bersih": "Laba tahun berjalan yang dapat diatribusikan kepada pemilik entitas induk",
+     "liabilitas": "Jumlah liabilitas"
+    },
+    "catatan": "Pendapatan usaha dan beban usaha diambil dari laporan laba rugi konsolidasian interim (beban pokok pendapatan tidak termasuk). Laba bersih tahun berjalan konsolidasian sebesar Rp17.367.800.778 (2025: Rp51.265.754.322), dengan porsi kepentingan non-pengendali sebesar minus Rp176.099.953.905 sehingga porsi pemilik entitas induk Rp193.467.754.683. Sumber pdf tidak diberi nilai pembanding Q3 2026 karena belum tersedia di halaman laporan keuangan.",
+    "sumber": [
+     {
+      "judul": "Laporan Keuangan Konsolidasian PTPP 30 Juni 2026 (tidak diaudit)",
+      "url": "https://homepage.ptpp.co.id/storage/8682/LK-PTPP-Konsol-Juni-2026---Tidak-Diaudit-(W).pdf",
+      "diakses": "2026-11-30"
+     }
+    ]
+   },
+   "perubahan_manajemen": [
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pemberhentian",
+     "nama": "Agus Purbianto",
+     "jabatan": "Direktur Keuangan",
+     "ringkasan": "RUPST tahun buku 2025 mengukuhkan pemberhentian dengan hormat, efektif sejak penutupan RUPS.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pemberhentian",
+     "nama": "Hedy Rahadian",
+     "jabatan": "Komisaris",
+     "ringkasan": "RUPST tahun buku 2025 memberhentikan dengan hormat (Mata Acara Ke-7).",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pemberhentian",
+     "nama": "Ernadhi Sudarmanto",
+     "jabatan": "Komisaris",
+     "ringkasan": "RUPST tahun buku 2025 memberhentikan dengan hormat (Mata Acara Ke-7).",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pemberhentian",
+     "nama": "Jaya Kesuma",
+     "jabatan": "Komisaris Independen",
+     "ringkasan": "RUPST tahun buku 2025 memberhentikan dengan hormat (Mata Acara Ke-7).",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pemberhentian",
+     "nama": "Pundjung Setya Brata",
+     "jabatan": "Komisaris Independen",
+     "ringkasan": "RUPST tahun buku 2025 memberhentikan dengan hormat (Mata Acara Ke-7).",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pemberhentian",
+     "nama": "Istiono",
+     "jabatan": "Komisaris Independen",
+     "ringkasan": "RUPST tahun buku 2025 memberhentikan dengan hormat (Mata Acara Ke-7).",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pengangkatan",
+     "nama": "Faizal Rahmad",
+     "jabatan": "Direktur Keuangan",
+     "ringkasan": "Diangkat RUPST tahun buku 2025 (Mata Acara Ke-7). Masa jabatan paling lama sampai penutupan RUPS Tahunan ke-5 sejak keputusan.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pengangkatan",
+     "nama": "Aisyah Zakiyyah",
+     "jabatan": "Komisaris",
+     "ringkasan": "Diangkat RUPST tahun buku 2025 (Mata Acara Ke-7). Masa jabatan paling lama sampai penutupan RUPS Tahunan ke-5 sejak keputusan.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pengangkatan",
+     "nama": "Setya Nugraha",
+     "jabatan": "Komisaris",
+     "ringkasan": "Diangkat RUPST tahun buku 2025 (Mata Acara Ke-7). Masa jabatan paling lama sampai penutupan RUPS Tahunan ke-5 sejak keputusan.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pengangkatan",
+     "nama": "Ain Rika Armina",
+     "jabatan": "Komisaris Independen",
+     "ringkasan": "Diangkat RUPST tahun buku 2025 (Mata Acara Ke-7). Masa jabatan paling lama sampai penutupan RUPS Tahunan ke-5 sejak keputusan.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pengangkatan",
+     "nama": "Tjia Marwan",
+     "jabatan": "Komisaris Independen",
+     "ringkasan": "Diangkat RUPST tahun buku 2025 (Mata Acara Ke-7). Masa jabatan paling lama sampai penutupan RUPS Tahunan ke-5 sejak keputusan.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Pengangkatan",
+     "nama": "Giri Suprapdiono",
+     "jabatan": "Komisaris",
+     "ringkasan": "Diangkat RUPST tahun buku 2025 (Mata Acara Ke-7). Masa jabatan paling lama sampai penutupan RUPS Tahunan ke-5 sejak keputusan.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-05-19",
+     "jenis": "Susunan baru",
+     "nama": "Direksi dan Dewan Komisaris",
+     "jabatan": "Seluruh pengurus",
+     "ringkasan": "Susunan setelah RUPST 19 Mei 2026: Direktur Utama Novel Arsyad; Komisaris Utama merangkap Komisaris Independen Dhony Rahajoe. Direksi lain: Faizal Rahmad (Keuangan), Tommy Wiranata Anwar (Manajemen Risiko dan Legal), I Gede Upeksa Negara (Strategi Korporasi dan HCM), Yuyus Juarsa (Operasi Bidang Gedung), Yul Ari Pramuraharjo (Operasi Bidang Infrastruktur). Dewan Komisaris lain: Giri Suprapdiono, Ain Rika Armina, Tjia Marwan, Setya Nugraha, Aisyah Zakiyyah.",
+     "sumber": [
+      {
+       "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 PT PP (Persero) Tbk (Mata Acara Ke-7)",
+       "url": "https://homepage.ptpp.co.id/storage/9395/Ringkasan-Risalah-RUPSTB-2025-PTPP.pdf",
+       "diakses": "2026-11-30"
+      }
+     ]
+    }
+   ],
+   "no": 103
   },
   {
-   "status_data": "belum_dikumpulkan",
+   "kode": "WSKT",
+   "nama": "Waskita Karya (Persero) Tbk",
+   "sektor": "Konstruksi",
+   "situs_resmi": "https://www.waskita.co.id/",
+   "status_data": "tidak_dapat_diakses",
+   "catatan": "Situs resmi (waskita.co.id) membalas koneksi ditutup (connection reset) pada tiga percobaan, termasuk satu percobaan ulang setelah jeda, dan di kedua alamat www maupun non-www, pada 2026-11-30. Tidak ada halaman Hubungan Investor yang dapat dibuka, sehingga pengambilan dihentikan untuk situs ini dan tidak ada data dari sumber lain yang dipakai. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan.",
    "aksi_korporasi": [],
    "laporan_keuangan": null,
    "perubahan_manajemen": [],
-   "no": 104,
-   "kode": "WSKT",
-   "nama": "Waskita Karya (Persero) Tbk",
-   "sektor": "Konstruksi"
+   "no": 104
   },
   {
    "status_data": "belum_dikumpulkan",
@@ -10223,11 +10480,55 @@
    "nama": "Garuda Indonesia (Persero) Tbk",
    "sektor": "Transportasi",
    "situs_resmi": "https://www.garuda-indonesia.com",
-   "status_data": "tidak_dapat_diakses",
-   "catatan": "Situs resmi garuda-indonesia.com menolak akses (403) saat pengumpulan data, sehingga belum ada dokumen yang bisa dibaca.",
+   "status_data": "sebagian",
+   "catatan": "Situs resmi garuda-indonesia.com menolak akses (403) saat pengumpulan data, sehingga belum ada dokumen yang bisa dibaca. Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
    "aksi_korporasi": [],
-   "laporan_keuangan": null,
+   "laporan_keuangan": {
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "juta dolar AS",
+    "format": "umum",
+    "audit": "Tidak diaudit (konsolidasian)",
+    "pos": {
+     "aset": [
+      7281,
+      7623
+     ],
+     "pendapatan": [
+      2707,
+      2390
+     ],
+     "beban_usaha": [
+      231,
+      277
+     ],
+     "laba_bersih": [
+      -195,
+      -183
+     ],
+     "liabilitas": [
+      7401,
+      7579
+     ]
+    },
+    "label": {
+     "pendapatan": "Penjualan dan pendapatan usaha",
+     "beban_usaha": "Beban usaha (penjualan + umum dan administrasi)",
+     "laba_bersih": "Laba (rugi) yang dapat diatribusikan ke entitas induk",
+     "liabilitas": "Total liabilitas"
+    },
+    "catatan": "Angka dalam juta dolar AS. Laba bersih negatif berarti rugi. Beban lainnya (termasuk beban bunga dan keuangan) tidak termasuk beban usaha.",
+    "sumber": [
+     {
+      "judul": "FinancialStatement-2026-III-GIAA.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
+      "diakses": "2026-11-30"
+     }
+    ]
+   },
    "perubahan_manajemen": [],
+   "situs_diblokir": true,
    "no": 109
   },
   {
