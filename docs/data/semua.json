@@ -511,11 +511,55 @@
    "nama": "Bank Rakyat Indonesia (Persero) Tbk",
    "sektor": "Perbankan",
    "situs_resmi": "https://www.ir-bri.com/",
-   "status_data": "tidak_dapat_diakses",
-   "catatan": "Kedua domain resmi BRI menolak akses pada 23 November 2026. bri.co.id dan www.bri.co.id membalas HTTP 403 dari proteksi bot Incapsula. Situs Hubungan Investor www.ir-bri.com membalas HTTP 202 tanpa isi dengan header x-amzn-waf-action: challenge (tantangan AWS WAF). Sesuai panduan, proteksi tidak ditembus dan tidak ada data yang dicatat.",
+   "status_data": "sebagian",
+   "catatan": "Kedua domain resmi BRI menolak akses pada 23 November 2026. bri.co.id dan www.bri.co.id membalas HTTP 403 dari proteksi bot Incapsula. Situs Hubungan Investor www.ir-bri.com membalas HTTP 202 tanpa isi dengan header x-amzn-waf-action: challenge (tantangan AWS WAF). Sesuai panduan, proteksi tidak ditembus dan tidak ada data yang dicatat. Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
    "aksi_korporasi": [],
-   "laporan_keuangan": null,
+   "laporan_keuangan": {
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "juta rupiah",
+    "format": "bank",
+    "audit": "Ditelaah terbatas (limited review)",
+    "pos": {
+     "aset": [
+      2337595443,
+      2135371105
+     ],
+     "pendapatan": [
+      162794302,
+      155160406
+     ],
+     "beban_usaha": [
+      64029361,
+      64933700
+     ],
+     "laba_bersih": [
+      47688997,
+      40778810
+     ],
+     "liabilitas": [
+      1991910718,
+      1804429671
+     ]
+    },
+    "label": {
+     "pendapatan": "Pendapatan bunga",
+     "beban_usaha": "Beban operasional (umum dan administrasi + beban operasional lainnya)",
+     "laba_bersih": "Laba yang dapat diatribusikan ke entitas induk",
+     "liabilitas": "Total liabilitas"
+    },
+    "catatan": "Format bank: pendapatan memakai pendapatan bunga dan beban usaha memakai beban operasional, tidak termasuk beban bunga. Beban operasional lainnya cukup besar dan mencakup pos di luar umum dan administrasi; angka dijumlahkan sesuai laporan.",
+    "sumber": [
+     {
+      "judul": "FinancialStatement-2026-III-BBRI.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
+      "diakses": "2026-11-30"
+     }
+    ]
+   },
    "perubahan_manajemen": [],
+   "situs_diblokir": true,
    "no": 4
   },
   {
@@ -2604,11 +2648,55 @@
    "nama": "Bank Negara Indonesia (Persero) Tbk",
    "sektor": "Perbankan",
    "situs_resmi": "https://www.bni.co.id/id-id/perusahaan/hubunganinvestor",
-   "status_data": "tidak_dapat_diakses",
-   "catatan": "Situs resmi www.bni.co.id (dan bni.co.id) membalas HTTP 403 dari proteksi Incapsula pada semua percobaan dengan user-agent jujur. Sesuai aturan, proteksi tidak ditembus dan tidak ada data yang dikumpulkan.",
+   "status_data": "sebagian",
+   "catatan": "Situs resmi www.bni.co.id (dan bni.co.id) membalas HTTP 403 dari proteksi Incapsula pada semua percobaan dengan user-agent jujur. Sesuai aturan, proteksi tidak ditembus dan tidak ada data yang dikumpulkan. Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
    "aksi_korporasi": [],
-   "laporan_keuangan": null,
+   "laporan_keuangan": {
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "juta rupiah",
+    "format": "bank",
+    "audit": "Tidak diaudit (konsolidasian interim)",
+    "pos": {
+     "aset": [
+      1481829614,
+      1362054731
+     ],
+     "pendapatan": [
+      60007091,
+      51166706
+     ],
+     "beban_usaha": [
+      22515820,
+      20080274
+     ],
+     "laba_bersih": [
+      16116089,
+      15115133
+     ],
+     "liabilitas": [
+      1307573134,
+      1185715363
+     ]
+    },
+    "label": {
+     "pendapatan": "Pendapatan bunga",
+     "beban_usaha": "Beban operasional (umum dan administrasi + beban operasional lainnya)",
+     "laba_bersih": "Laba yang dapat diatribusikan ke entitas induk",
+     "liabilitas": "Total liabilitas"
+    },
+    "catatan": "Format bank: pendapatan memakai pendapatan bunga dan beban usaha memakai beban operasional, tidak termasuk beban bunga. ",
+    "sumber": [
+     {
+      "judul": "FinancialStatement-2026-III-BBNI.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
+      "diakses": "2026-11-30"
+     }
+    ]
+   },
    "perubahan_manajemen": [],
+   "situs_diblokir": true,
    "no": 21
   },
   {
@@ -10067,11 +10155,55 @@
    "nama": "Bank Tabungan Negara (Persero) Tbk",
    "sektor": "Perbankan",
    "situs_resmi": "https://www.btn.co.id/",
-   "status_data": "tidak_dapat_diakses",
-   "catatan": "Situs resmi www.btn.co.id membalas HTTP 403 dengan halaman blokir Incapsula (Imperva) pada 23 November 2026. Sesuai panduan, akses dihentikan dan proteksi tidak ditembus. Tidak ada data yang dicantumkan.",
+   "status_data": "sebagian",
+   "catatan": "Situs resmi www.btn.co.id membalas HTTP 403 dengan halaman blokir Incapsula (Imperva) pada 23 November 2026. Sesuai panduan, akses dihentikan dan proteksi tidak ditembus. Tidak ada data yang dicantumkan. Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
    "aksi_korporasi": [],
-   "laporan_keuangan": null,
+   "laporan_keuangan": {
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "juta rupiah",
+    "format": "bank",
+    "audit": "Ditelaah terbatas (limited review)",
+    "pos": {
+     "aset": [
+      566623300,
+      527793420
+     ],
+     "pendapatan": [
+      22041181,
+      23273535
+     ],
+     "beban_usaha": [
+      7696489,
+      6980344
+     ],
+     "laba_bersih": [
+      2822352,
+      2302680
+     ],
+     "liabilitas": [
+      495055884,
+      459700649
+     ]
+    },
+    "label": {
+     "pendapatan": "Pendapatan bunga",
+     "beban_usaha": "Beban operasional (umum dan administrasi + beban operasional lainnya)",
+     "laba_bersih": "Laba yang dapat diatribusikan ke entitas induk",
+     "liabilitas": "Total liabilitas"
+    },
+    "catatan": "Format bank: pendapatan memakai pendapatan bunga dan beban usaha memakai beban operasional, tidak termasuk beban bunga. ",
+    "sumber": [
+     {
+      "judul": "FinancialStatement-2026-III-BBTN.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
+      "diakses": "2026-11-30"
+     }
+    ]
+   },
    "perubahan_manajemen": [],
+   "situs_diblokir": true,
    "no": 96
   },
   {
