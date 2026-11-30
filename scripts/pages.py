@@ -137,6 +137,37 @@ def entries(items, key, cls):
     return f'<ol class="entries">{"".join(out)}</ol>'
 
 
+def slug_sektor(nama):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", nama).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+
+
+def sektor_page(sektor, emiten_sektor):
+    n = len(emiten_sektor)
+    lengkap = sum(1 for x in emiten_sektor if x.get("status_data") == "lengkap")
+    sebagian = sum(1 for x in emiten_sektor if x.get("status_data") == "sebagian")
+    blok = sum(1 for x in emiten_sektor if x.get("status_data") == "tidak_dapat_diakses")
+    ringkas = (f"{n} emiten sektor {sektor} dipantau di Cek Saham. "
+               f"{lengkap} lengkap, {sebagian} sebagian, dan {blok} situs resminya tidak dapat dibaca otomatis.")
+    baris = []
+    for x in sorted(emiten_sektor, key=lambda x: x["kode"]):
+        ak = len(x.get("aksi_korporasi") or [])
+        mn = len(x.get("perubahan_manajemen") or [])
+        st = STATUS.get(x.get("status_data"), x.get("status_data"))
+        baris.append(f'<tr><td><a class="ticker" href="/emiten/{x["kode"].lower()}/">{e(x["kode"])}</a><span class="co">{e(x.get("nama"))}</span></td>'
+                     f'<td class="num">{ak}</td><td class="num">{mn}</td><td>{e(st)}</td></tr>')
+    body = f"""<p class="crumb"><a href="/">Ringkasan</a> / Sektor {e(sektor)}</p>
+<h1>Emiten sektor {e(sektor)}</h1>
+<p class="intro">{e(ringkas)}</p>
+<div class="table-wrap"><table class="board"><thead><tr>
+  <th scope="col">Emiten</th><th scope="col" class="num">Aksi korporasi</th><th scope="col" class="num">Perubahan manajemen</th><th scope="col">Status data</th>
+</tr></thead><tbody>{''.join(baris)}</tbody></table></div>"""
+    return page(f"Emiten sektor {sektor} | Cek Saham",
+                f"Daftar {n} emiten sektor {sektor} di Bursa Efek Indonesia beserta jumlah aksi korporasi dan perubahan manajemen sejak Januari 2026.",
+                f"/sektor/{slug_sektor(sektor)}/", body)
+
+
 def ringkasan_emiten(d):
     """Paragraf ringkasan yang disusun dari data emiten itu sendiri (bukan teks umum)."""
     kode, nama, sektor = d["kode"], d.get("nama"), d.get("sektor")
@@ -178,7 +209,7 @@ def terkait(d, semua):
     if not lain:
         return ""
     links = " · ".join(f'<a href="/emiten/{x["kode"].lower()}/">{e(x["kode"])}</a>' for x in lain[:8])
-    return f'<section class="related"><h2>Emiten lain di sektor {e(d["sektor"])}</h2><p>{links}</p></section>'
+    return f'<section class="related"><h2>Emiten lain di sektor {e(d["sektor"])}</h2><p>{links}</p><p><a href="/sektor/{slug_sektor(d["sektor"])}/">Lihat semua emiten sektor {e(d["sektor"])}</a></p></section>'
 
 
 def emiten_page(d, semua=()):
@@ -314,6 +345,12 @@ def main():
         out = DOCS / slug / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(page(title, desc, f"/{slug}/", body), encoding="utf-8")
+    sektor_set = sorted({x["sektor"] for x in data["emiten"] if x.get("sektor")})
+    for sek in sektor_set:
+        out = DOCS / "sektor" / slug_sektor(sek) / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(sektor_page(sek, [x for x in data["emiten"] if x.get("sektor") == sek]), encoding="utf-8")
+        urls.append(f"{SITE}/sektor/{slug_sektor(sek)}/")
     lastmod = data["dibangun"]
     (DOCS / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
