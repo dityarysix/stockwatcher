@@ -1,0 +1,11 @@
+{
+  "kode": "WIKA",
+  "nama": "Wijaya Karya (Persero) Tbk",
+  "sektor": "Konstruksi",
+  "situs_resmi": "https://www.wika.co.id/",
+  "status_data": "tidak_dapat_diakses",
+  "catatan": "Situs resmi (wika.co.id) membalas koneksi ditutup (connection reset) pada tiga percobaan, termasuk satu percobaan ulang setelah jeda, di beranda dan halaman Hubungan Investor, pada 2026-11-30. Pengambilan dihentikan untuk situs ini dan tidak ada data dari sumber lain yang dipakai. Status BUMN hanya tercantum sebagai '(Persero)' di data/daftar_emiten.csv; belum dikonfirmasi dari sumber resmi perusahaan. Aksi korporasi, laporan keuangan, dan perubahan manajemen belum dapat dikumpulkan.",
+  "aksi_korporasi": [],
+  "laporan_keuangan": null,
+  "perubahan_manajemen": []
+}
