@@ -7,5 +7,25 @@
   "catatan": "Halaman investor pp-properti.com tidak tersedia (404) saat pengumpulan data.",
   "aksi_korporasi": [],
   "laporan_keuangan": null,
-  "perubahan_manajemen": []
+  "perubahan_manajemen": [
+    {
+      "tanggal": "2026-10-22",
+      "jenis": "Pengangkatan",
+      "nama": "Adi Suryolaksono",
+      "jabatan": "Direktur Pengelolaan Bisnis dan HCM",
+      "ringkasan": "RUPSLB 22 Oktober 2026 menyetujui pengangkatannya terhitung sejak penutupan rapat, dan perubahan nomenklatur jabatan direksi menjadi Direktur Keuangan serta Direktur Pengelolaan Bisnis dan HCM.",
+      "sumber": [
+        {
+          "judul": "Siaran pers: Gelar RUPSLB, PPRO lengkapi susunan direksi (26 Oktober 2026)",
+          "url": "https://pp-properti.com/pers/gelar-rupslb-ppro-lengkapi-susunan-direksi",
+          "diakses": "2026-11-30"
+        },
+        {
+          "judul": "Ringkasan Risalah RUPSLB Tahun 2026 PPRO (23 Oktober 2026)",
+          "url": "https://pp-properti.com/pers/ringkasan-risalah-rupslb-2026-ppro",
+          "diakses": "2026-11-30"
+        }
+      ]
+    }
+  ]
 }

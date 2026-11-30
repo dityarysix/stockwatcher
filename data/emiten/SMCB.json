@@ -4,7 +4,7 @@
   "sektor": "Material dasar",
   "situs_resmi": "https://solusibangunindonesia.com",
   "status_data": "sebagian",
-  "catatan": "Laporan 30 September 2026 belum ditemukan di situs resmi yang bisa diakses. Yang dipakai adalah laporan resmi 30 September 2025 (periode sebelumnya). Keputusan RUPS dan aksi korporasi 2026 belum tercatat.",
+  "catatan": "Laporan 30 September 2026 belum ditemukan di situs resmi yang bisa diakses. Yang dipakai adalah laporan resmi 30 September 2025 (periode sebelumnya). Keputusan RUPS dan aksi korporasi 2026 belum tercatat. RUPSLB 25 September 2026 sudah dicatat dari siaran pers resmi. Dividen 2026 belum diverifikasi dari dokumen keputusan RUPS.",
   "aksi_korporasi": [],
   "laporan_keuangan": {
     "periode": "30 September 2025 (9 bulan)",
@@ -50,5 +50,48 @@
       }
     ]
   },
-  "perubahan_manajemen": []
+  "perubahan_manajemen": [
+    {
+      "tanggal": "2026-09-25",
+      "jenis": "Pemberhentian",
+      "nama": "Fadlansyah Lubis",
+      "jabatan": "Komisaris Utama",
+      "ringkasan": "RUPSLB menyetujui dan mengukuhkan pemberhentian dengan hormat Fadlansyah Lubis.",
+      "sumber": [
+        {
+          "judul": "Siaran pers: RUPSLB Solusi Bangun Indonesia perkuat manajemen (25 September 2026)",
+          "url": "https://solusibangunindonesia.com/rupslb-solusi-bangun-indonesia-perkuat-manajemen-bidik-pertumbuhan-dari-pasar-domestik-dan-ekspor/",
+          "diakses": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-09-25",
+      "jenis": "Pengangkatan",
+      "nama": "Daniel Tumpal Sumurung Simanjuntak",
+      "jabatan": "Komisaris Utama",
+      "ringkasan": "RUPSLB mengangkatnya sebagai Komisaris Utama.",
+      "sumber": [
+        {
+          "judul": "Siaran pers: RUPSLB Solusi Bangun Indonesia perkuat manajemen (25 September 2026)",
+          "url": "https://solusibangunindonesia.com/rupslb-solusi-bangun-indonesia-perkuat-manajemen-bidik-pertumbuhan-dari-pasar-domestik-dan-ekspor/",
+          "diakses": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-09-25",
+      "jenis": "Susunan baru",
+      "nama": "Dewan Komisaris dan Direksi",
+      "jabatan": "Seluruh pengurus",
+      "ringkasan": "Susunan setelah RUPSLB: Komisaris Utama Daniel Tumpal Sumurung Simanjuntak; Komisaris Prasetyo Suharto dan Shinji Fukami; Komisaris Independen Agnes Marcellina Tjhin dan Husnedi. Direksi: Direktur Utama Rizki Kresno Edhie Hambali; Direktur Asruddin, Edi Sarwono, dan Yasuhide Abe.",
+      "sumber": [
+        {
+          "judul": "Siaran pers: RUPSLB Solusi Bangun Indonesia perkuat manajemen (25 September 2026)",
+          "url": "https://solusibangunindonesia.com/rupslb-solusi-bangun-indonesia-perkuat-manajemen-bidik-pertumbuhan-dari-pasar-domestik-dan-ekspor/",
+          "diakses": "2026-11-30"
+        }
+      ]
+    }
+  ]
 }
