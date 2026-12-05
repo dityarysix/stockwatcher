@@ -185,9 +185,9 @@ function viewRingkasan() {
       const blocked = e.status_data === "tidak_dapat_diakses" || e.situs_diblokir;
       return `<tr>
         <td><a class="ticker" href="${linkEmiten(e.kode)}">${e.kode}</a><span class="co">${esc(e.nama)}</span></td>
-        <td data-l="Aksi korporasi">${blocked && !ak.length ? `<span class="pending">Situs resmi tidak dapat diakses</span>` : `<span class="cell-count">${ak.length} entri</span>`}${last ? `<span class="cell-sub">Terbaru: ${esc(last.judul)} (${tgl(last.tanggal)})</span>` : ""}</td>
+        <td data-l="Aksi korporasi">${blocked && !ak.length ? `<span class="pending">Tidak dapat diakses</span>` : `<span class="cell-count">${ak.length} entri</span>`}${last ? `<span class="cell-sub">Terbaru: ${esc(last.judul)} (${tgl(last.tanggal)})</span>` : ""}</td>
         <td data-l="Laba bersih (YoY)">${lb ? `<span class="cell-count">${money(lb[0], lk.satuan)}</span> ${change(lb[0], lb[1])}<span class="cell-sub">${esc(lk.periode)}</span>` : `<span class="pending">Tidak tersedia</span>`}</td>
-        <td data-l="Perubahan manajemen">${blocked && !mn.length ? `<span class="pending">Situs resmi tidak dapat diakses</span>` : `<span class="cell-count">${mn.length} entri</span>`}${mn[0] ? `<span class="cell-sub">${esc(mn[0].nama)}: ${esc(mn[0].jenis.toLowerCase())}</span>` : ""}</td>
+        <td data-l="Perubahan manajemen">${blocked && !mn.length ? `<span class="pending">Tidak dapat diakses</span>` : `<span class="cell-count">${mn.length} entri</span>`}${mn[0] ? `<span class="cell-sub">${esc(mn[0].nama)}: ${esc(mn[0].jenis.toLowerCase())}</span>` : ""}</td>
       </tr>`;
     }).join("") || `<tr><td colspan="4" class="pending">Tidak ada emiten yang cocok dengan filter.</td></tr>`;
     document.querySelectorAll("th[data-sort]").forEach((th) => {

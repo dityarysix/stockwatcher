@@ -84,8 +84,10 @@ FOOT_NAV = """<ul class="foot-nav">
     <li><a href="mailto:""" + EMAIL + """">""" + EMAIL + """</a></li>
   </ul>"""
 
-FOOT_TEXT = """<p>Sumber: situs resmi masing-masing emiten. Beberapa laporan keuangan diambil dari file laporan keuangan di situs IDX yang diunduh manual. Setiap entri menautkan dokumen aslinya beserta tanggal akses. Angka laporan keuangan disalin dari laporan publikasi perusahaan; periksa dokumen aslinya sebelum mengambil keputusan.</p>
+FOOT_TEXT = """<details class="foot-more"><summary>Sumber dan disclaimer</summary>
+  <p>Sumber: situs resmi masing-masing emiten. Beberapa laporan keuangan diambil dari file laporan keuangan di situs IDX yang diunduh manual. Setiap entri menautkan dokumen aslinya beserta tanggal akses. Angka laporan keuangan disalin dari laporan publikasi perusahaan; periksa dokumen aslinya sebelum mengambil keputusan.</p>
   <p>Menemukan data yang keliru atau kurang lengkap? Kirim koreksi beserta tautan sumbernya ke <a href="mailto:""" + EMAIL + """">""" + EMAIL + """</a>.</p>
+  <p>Bukan saran investasi. Cek Saham dikelola secara independen, dapat menampilkan iklan, dan tidak berafiliasi dengan PT Bursa Efek Indonesia maupun emiten mana pun.</p></details>""" + EMAIL + """">""" + EMAIL + """</a>.</p>
   <p>Bukan saran investasi. Cek Saham dikelola secara independen, dapat menampilkan iklan, dan tidak berafiliasi dengan PT Bursa Efek Indonesia maupun emiten mana pun.</p>"""
 
 
@@ -224,7 +226,7 @@ def emiten_page(d, semua=()):
 
     def sec(key, cls, title, empty):
         arr = d.get(key) or []
-        inner = entries(arr, key, cls) if arr else f'<p class="empty">{"Situs resmi tidak dapat diakses." if blocked else empty}</p>'
+        inner = entries(arr, key, cls) if arr else f'<p class="empty">{"Tidak dapat diakses." if blocked else empty}</p>'
         return f'<section class="section s-{cls.split("-")[1]}"><h2>{title}</h2>{inner}</section>'
 
     if lk:
