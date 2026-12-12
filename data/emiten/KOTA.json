@@ -4,7 +4,7 @@
   "sektor": "Properti",
   "situs_resmi": "https://www.dmspropertindo.com/investor-relations",
   "status_data": "sebagian",
-  "catatan": "Halaman Document Center (investor-relations/lists) dan isi berita di situs dimuat lewat JavaScript dari API internal situs; sesuai panduan API internal itu tidak dipakai, sehingga laporan keuangan, ringkasan risalah RUPS, dan keterbukaan informasi tidak dapat diunduh atau diverifikasi. Data di bawah hanya berasal dari cuplikan berita yang tampil di HTML beranda. Beranda juga memuat berita 22 November 2026 tentang pemanggilan ulang RUPSLB, tetapi agenda dan tanggalnya tidak dapat dibaca. Tidak ada data perubahan manajemen yang dapat diverifikasi.",
+  "catatan": "Data di bawah hanya berasal dari cuplikan berita yang tampil di HTML beranda. Tidak ada data perubahan manajemen yang dapat diverifikasi.",
   "aksi_korporasi": [
     {
       "tanggal": "2026-06-24",

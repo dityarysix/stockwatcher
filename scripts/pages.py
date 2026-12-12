@@ -240,6 +240,17 @@ PANDUAN_INDEX = f"""<div class="prose">
 <li><a href="/panduan/glosarium/">Glosarium istilah</a></li>
 <li><a href="/panduan/metode-data/">Dari mana data berasal</a></li>
 </ul>
+<h2>Cara memakai Cek Saham</h2>
+<ol>
+<li>Cari emiten lewat kolom pencarian, atau pilih dari tabel di beranda.</li>
+<li>Baca ringkasan singkat di halaman emiten, serta bagian "Yang perlu diketahui" bila tersedia.</li>
+<li>Periksa setiap entri dan klik tautan sumbernya untuk membaca dokumen aslinya.</li>
+<li>Bandingkan dengan emiten lain di sektor yang sama lewat tautan di bagian bawah halaman.</li>
+</ol>
+<h2>Pertanyaan umum</h2>
+<p><strong>Apakah Cek Saham memberi rekomendasi beli atau jual?</strong> Tidak. Cek Saham hanya merangkum keterbukaan informasi. Keputusan investasi tetap di tangan Anda.</p>
+<p><strong>Mengapa ada emiten dengan data kosong?</strong> Sebagian situs resmi emiten tidak dapat dibaca otomatis. Emiten itu ditandai, dan datanya belum lengkap.</p>
+<p><strong>Seberapa sering data diperbarui?</strong> Secara berkala. Tanggal pembaruan terakhir tampil di beranda.</p>
 </div>"""
 
 PANDUAN_LAPORAN = """<div class="prose">
@@ -254,6 +265,8 @@ PANDUAN_LAPORAN = """<div class="prose">
 </ul>
 <h2>Cara membandingkan</h2>
 <p>Angka di Cek Saham umumnya dibandingkan dengan periode yang sama tahun lalu, atau dengan akhir tahun buku sebelumnya untuk neraca. Perubahan persentase membantu melihat arah, tetapi tidak cukup untuk menilai kesehatan perusahaan. Lihat juga satuan yang tertulis di laporan, karena ada yang dalam juta rupiah, ribuan, atau dolar AS.</p>
+<h2>Contoh membaca</h2>
+<p>Misalnya sebuah emiten mencatat laba bersih naik dibanding tahun lalu, tetapi pendapatannya turun. Itu bisa berarti beban berhasil ditekan atau ada pendapatan dari pos lain. Untuk memastikannya, buka catatan atas laporan keuangan di dokumen asli lewat tautan sumber.</p>
 <h2>Yang perlu diingat</h2>
 <ul>
 <li>Laporan kuartal belum tentu sudah diaudit. Lihat keterangan audit di setiap halaman emiten.</li>
@@ -288,8 +301,11 @@ PANDUAN_METODE = f"""<div class="prose">
 <ul>
 <li>Angka laporan keuangan dicocokkan dengan teks dokumen sumbernya sebelum ditayangkan, bila file sumbernya tersedia.</li>
 <li>Entri yang hanya berupa simpulan ditandai di ringkasannya.</li>
-<li>Data diperbarui setiap minggu. Kalau ada dokumen baru, kami tinjau sebelum tayang.</li>
+<li>Data diperbarui secara berkala. Kalau ada dokumen baru, kami tinjau sebelum tayang.</li>
 </ul>
+<h2>Pertanyaan umum</h2>
+<p><strong>Kenapa ada emiten yang datanya belum lengkap?</strong> Karena situs resminya tidak dapat dibaca otomatis saat pengumpulan.</p>
+<p><strong>Apakah data bisa dipakai ulang?</strong> Ringkasan dan tautan di Cek Saham ditulis ulang dengan kata-kata sendiri. Dokumen aslinya tetap milik perusahaan dan penerbitnya.</p>
 <h2>Yang tidak kami lakukan</h2>
 <ul>
 <li>Tidak menembus pemblokiran situs. Ketika situs sebuah perusahaan tidak dapat dibaca, emitennya ditandai dan datanya belum tersedia.</li>
@@ -368,7 +384,7 @@ TENTANG = f"""<div class="prose">
 <h2>Batasan</h2>
 <ul>
 <li>Sebagian situs emiten tidak dapat dibaca secara otomatis. Emiten tersebut ditandai dan datanya bisa belum lengkap.</li>
-<li>Data diperbarui secara berkala setiap akhir bulan, sehingga informasi terbaru bisa belum tercantum.</li>
+<li>Data diperbarui secara berkala, sehingga informasi terbaru bisa belum tercantum.</li>
 <li>Cek Saham bukan saran investasi. Selalu periksa dokumen asli sebelum mengambil keputusan.</li>
 </ul>
 <h2>Kontak dan koreksi</h2>

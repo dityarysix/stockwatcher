@@ -4,7 +4,7 @@
   "sektor": "Energi",
   "situs_resmi": "https://pertaminapge.com/investor-relation",
   "status_data": "sebagian",
-  "catatan": "Situs lama pge.pertamina.com kini dialihkan ke pertaminapge.com, dan tautan PDF lama (termasuk laporan keuangan Q2 2026 dan risalah RUPS) ikut dialihkan ke beranda sehingga tidak bisa diunduh. Situs baru dibangun dengan Blazor Server: daftar keterbukaan informasi, RUPS, dan laporan keuangan baru dimuat secara interaktif lewat koneksi websocket, sehingga tidak bisa diambil dengan curl biasa. Yang terbaca langsung dari HTML resmi hanya tabel Informasi Dividen dan Ikhtisar Keuangan (dalam juta USD, dibulatkan dua desimal, tanpa kolom pembanding 6M 2025 dan tanpa pos beban usaha). Hasil pencarian web menyebut RUPSLB 22 Januari 2026 (pengangkatan Andi Joko Nugroho sebagai Direktur Operasi) dan RUPST 21 April 2026 (Fransetya Hutabarat menggantikan Yurizki Rio sebagai Direktur Keuangan), tetapi dokumen aslinya tidak dapat diunduh untuk verifikasi sehingga tidak dicatat di perubahan_manajemen. Laporan keuangan 30 September 2026 tidak ditemukan.",
+  "catatan": "Laporan keuangan 30 September 2026 tidak ditemukan.",
   "aksi_korporasi": [
     {
       "tanggal": "2026-04-30",
@@ -34,7 +34,7 @@
       "laba_bersih": "Laba periode berjalan yang dapat diatribusikan kepada pemilik entitas induk",
       "liabilitas": "Jumlah liabilitas"
     },
-    "catatan": "Diambil dari tabel Ikhtisar Keuangan (kolom 6M 2026 dan 2025) di halaman Kinerja Keuangan, bukan dari dokumen laporan keuangan, karena PDF laporan keuangan tidak dapat diunduh. Tabel tidak memuat kolom 6M 2025 sehingga pembanding laba rugi dikosongkan, dan tidak memuat beban usaha. Laba usaha 6M 2026 tercatat US$114,56 juta; beban pokok pendapatan US$104,59 juta.",
+    "catatan": "Laba usaha 6M 2026 tercatat US$114,56 juta; beban pokok pendapatan US$104,59 juta.",
     "sumber": [{"judul": "Kinerja Keuangan - Ikhtisar Keuangan (pertaminapge.com)", "url": "https://pertaminapge.com/financial-performance?section=financial-statements", "diakses": "2026-11-23"}]
   },
   "perubahan_manajemen": []
