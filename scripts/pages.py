@@ -85,8 +85,10 @@ FOOT_NAV = """<ul class="foot-nav">
     <li><a href="mailto:""" + EMAIL + """">""" + EMAIL + """</a></li>
   </ul>"""
 
-FOOT_TEXT = """<p>Sumber: situs resmi masing-masing emiten. Beberapa laporan keuangan diambil dari file laporan keuangan di situs IDX yang diunduh manual. Setiap entri menautkan dokumen aslinya beserta tanggal akses. Angka laporan keuangan disalin dari laporan publikasi perusahaan; periksa dokumen aslinya sebelum mengambil keputusan.</p>
-  <p>Menemukan data yang keliru atau kurang lengkap? Kirim koreksi beserta tautan sumbernya ke <a href="mailto:""" + EMAIL + """">""" + EMAIL + """</a>.</p>
+FOOT_TEXT = """<details class="foot-more"><summary>Sumber dan disclaimer</summary>
+  <p>Sumber: situs resmi masing-masing emiten. Beberapa laporan keuangan diambil dari file laporan keuangan di situs IDX yang diunduh manual. Setiap entri menautkan dokumen aslinya beserta tanggal akses. Angka laporan keuangan disalin dari laporan publikasi perusahaan; periksa dokumen aslinya sebelum mengambil keputusan.</p>
+  <p>Menemukan data yang keliru atau kurang lengkap? Kirim koreksi beserta tautan sumbernya ke <a href="mailto:' + EMAIL + '">' + EMAIL + '</a>.</p>
+  <p>Bukan saran investasi. Cek Saham dikelola secara independen, dapat menampilkan iklan, dan tidak berafiliasi dengan PT Bursa Efek Indonesia maupun emiten mana pun.</p></details>""" + EMAIL + """">""" + EMAIL + """</a>.</p>
   <p>Bukan saran investasi. Cek Saham dikelola secara independen, dapat menampilkan iklan, dan tidak berafiliasi dengan PT Bursa Efek Indonesia maupun emiten mana pun.</p>"""
 
 
@@ -155,8 +157,13 @@ def sektor_page(sektor, emiten_sektor):
     from collections import Counter
     jenis = Counter(a.get("jenis") for x in emiten_sektor for a in (x.get("aksi_korporasi") or []) if a.get("jenis"))
     top = ", ".join(f"{j.lower()} ({n})" for j, n in jenis.most_common(3))
-    konteks = (f"Jenis aksi korporasi yang paling sering tercatat di sektor ini: {top}. " if top else
-               "Belum ada aksi korporasi yang tercatat di sektor ini sejak 1 Januari 2026. ")
+    blok_semua = all(x.get("status_data") == "tidak_dapat_diakses" for x in emiten_sektor)
+    if top:
+        konteks = f"Jenis aksi korporasi yang paling sering tercatat di sektor ini: {top}. "
+    elif blok_semua:
+        konteks = "Data aksi korporasi di sektor ini belum tersedia, karena situs resmi emitennya tidak dapat dibaca otomatis. "
+    else:
+        konteks = "Belum ada aksi korporasi yang tercatat di sektor ini sejak 1 Januari 2026. "
     konteks += ("Setiap emiten di bawah menautkan ke halaman detailnya, yang memuat sumber dan tanggal akses untuk setiap entri. "
                 "Panduan membaca laporan ada di halaman Panduan.")
     baris = []
@@ -238,16 +245,16 @@ PANDUAN_INDEX = f"""<div class="prose">
 
 PANDUAN_LAPORAN = """<div class="prose">
 <h1>Cara membaca laporan keuangan</h1>
-<p>Laporan keuangan perusahaan terbuka dibuat setiap kuartal dan memuat tiga hal utama. Neraca menunjukkan apa yang dimiliki perusahaan (aset) dan apa yang harus dibayar (liabilitas). Laporan laba rugi menunjukkan pendapatan, beban, dan laba atau rugi. Laporan arus kas menunjukkan uang yang masuk dan keluar.</p>
+<p>Laporan keuangan perusahaan terbuka dibuat setiap kuartal dan memuat tiga hal utama. Neraca menunjukkan aset, liabilitas, dan ekuitas: aset sama dengan liabilitas ditambah ekuitas. Laporan laba rugi menunjukkan pendapatan, beban, dan laba atau rugi. Laporan arus kas menunjukkan uang yang masuk dan keluar, dan laporan perubahan ekuitas menunjukkan pergerakan modal. Catatan atas laporan keuangan menjelaskan angka-angka tersebut.</p>
 <h2>Angka yang paling sering dibahas</h2>
 <ul>
-<li><strong>Pendapatan:</strong> penjualan atau pendapatan usaha selama periode itu. Bank menyebutnya pendapatan bunga.</li>
-<li><strong>Beban usaha:</strong> biaya untuk menjalankan usaha, seperti gaji, pemasaran, dan administrasi. Beban pokok penjualan tidak termasuk di sini.</li>
-<li><strong>Laba bersih:</strong> sisa pendapatan setelah semua beban dan pajak. Cek Saham menampilkan bagian yang menjadi milik pemilik perusahaan induk.</li>
+<li><strong>Pendapatan:</strong> penjualan atau pendapatan usaha selama periode itu. Untuk bank, yang ditampilkan adalah pendapatan bunga bruto, sebelum beban bunga. Angkanya tidak sebanding langsung dengan penjualan perusahaan nonbank.</li>
+<li><strong>Beban usaha:</strong> biaya untuk menjalankan usaha, umumnya seperti gaji, pemasaran, dan administrasi. Beban pokok penjualan umumnya tidak termasuk. Komposisinya tertulis di catatan tiap halaman emiten.</li>
+<li><strong>Laba bersih:</strong> sisa pendapatan setelah semua beban dan pajak. Label angka di tiap halaman emiten menyebut angka yang dipakai, dan umumnya itu laba yang dapat diatribusikan ke pemilik entitas induk.</li>
 <li><strong>Total aset dan liabilitas:</strong> ukuran besarnya perusahaan dan seberapa banyak utangnya.</li>
 </ul>
 <h2>Cara membandingkan</h2>
-<p>Angka di Cek Saham selalu dibandingkan dengan periode yang sama tahun lalu, atau dengan akhir tahun buku sebelumnya untuk neraca. Perubahan persentase membantu melihat arah, tetapi tidak cukup untuk menilai kesehatan perusahaan. Lihat juga satuan yang tertulis di laporan, karena ada yang dalam juta rupiah, ribuan, atau dolar AS.</p>
+<p>Angka di Cek Saham umumnya dibandingkan dengan periode yang sama tahun lalu, atau dengan akhir tahun buku sebelumnya untuk neraca. Perubahan persentase membantu melihat arah, tetapi tidak cukup untuk menilai kesehatan perusahaan. Lihat juga satuan yang tertulis di laporan, karena ada yang dalam juta rupiah, ribuan, atau dolar AS.</p>
 <h2>Yang perlu diingat</h2>
 <ul>
 <li>Laporan kuartal belum tentu sudah diaudit. Lihat keterangan audit di setiap halaman emiten.</li>
@@ -259,28 +266,28 @@ PANDUAN_LAPORAN = """<div class="prose">
 PANDUAN_GLOSARIUM = """<div class="prose">
 <h1>Glosarium istilah</h1>
 <dl>
-<dt><strong>Aksi korporasi</strong></dt><dd>Keputusan perusahaan yang berdampak pada pemegangnya saham, misalnya dividen, buyback, akuisisi, atau penambahan modal.</dd>
-<dt><strong>Buyback</strong></dt><dd>Pembelian kembali saham sendiri oleh perusahaan, sehingga jumlah saham yang beredar berkurang.</dd>
+<dt><strong>Aksi korporasi</strong></dt><dd>Keputusan perusahaan yang berdampak pada pemegang saham, misalnya dividen, buyback, akuisisi, atau penambahan modal.</dd>
+<dt><strong>Buyback</strong></dt><dd>Pembelian kembali saham sendiri oleh perusahaan. Saham hasil buyback menjadi saham treasuri dan tidak otomatis dibatalkan.</dd>
 <dt><strong>Dividen</strong></dt><dd>Pembagian sebagian laba kepada pemegang saham, biasanya dalam rupiah per saham.</dd>
-<dt><strong>Dividen interim</strong></dt><dd>Dividen yang dibagikan di tengah tahun buku, sebelum laporan tahunan disahkan.</dd>
-<dt><strong>Right issue (PMHMETD)</strong></dt><dd>Penambahan modal dengan memberi hak kepada pemegang saham lama untuk membeli saham baru terlebih dahulu.</dd>
+<dt><strong>Dividen interim</strong></dt><dd>Dividen yang dibagikan sebelum tahun buku berakhir, atas keputusan direksi dengan persetujuan dewan komisaris, sepanjang diatur anggaran dasar.</dd>
+<dt><strong>Rights issue (PMHMETD)</strong></dt><dd>Penambahan modal dengan memberi hak kepada pemegang saham lama untuk membeli saham baru terlebih dahulu.</dd>
 <dt><strong>RUPS / RUPST / RUPSLB</strong></dt><dd>Rapat Umum Pemegang Saham. RUPST adalah rapat tahunan, RUPSLB adalah rapat luar biasa untuk keputusan khusus.</dd>
-<dt><strong>Cum date dan ex date</strong></dt><dd>Tanggal penentuan siapa yang berhak menerima dividen. Membeli saham sebelum cum date berarti berhak atas dividen.</dd>
-<dt><strong>Transaksi material</strong></dt><dd>Transaksi yang nilainya cukup besar sehingga wajib diumumkan kepada publik.</dd>
+<dt><strong>Cum date dan ex date</strong></dt><dd>Cum date adalah hari bursa terakhir pembelian saham yang masih memberi hak atas dividen. Ex date adalah hari bursa berikutnya, saat saham diperdagangkan tanpa hak dividen. Hak ditetapkan dari daftar pemegang saham pada recording date, yaitu T+2 setelah cum date.</dd>
+<dt><strong>Transaksi material</strong></dt><dd>Transaksi yang nilainya cukup besar sehingga wajib diumumkan kepada publik. Ambang umumnya 20% dari ekuitas perusahaan (POJK 17/2020).</dd>
 <dt><strong>Perubahan manajemen</strong></dt><dd>Pengangkatan, pengunduran diri, atau pemberhentian direksi dan komisaris.</dd>
 <dt><strong>Komisaris utama</strong></dt><dd>Pimpinan dewan komisaris, yang mengawasi jalannya perusahaan.</dd>
 <dt><strong>Direksi</strong></dt><dd>Pengurus yang menjalankan operasi harian perusahaan. Direktur utama adalah pimpinannya.</dd>
-<dt><strong>Laba yang dapat diatribusikan ke entitas induk</strong></dt><dd>Bagian laba yang menjadi milik pemegang saham perusahaan induk, setelah dikurangi bagian pemegang saham minoritas di anak usaha.</dd>
+<dt><strong>Laba yang dapat diatribusikan ke entitas induk</strong></dt><dd>Bagian laba yang menjadi milik pemegang saham perusahaan induk, setelah dikurangi bagian pemegang saham nonpengendali di anak usaha. Jika laporan tidak memisahkannya, label di halaman emiten menyebut laba periode berjalan.</dd>
 <dt><strong>BUMN</strong></dt><dd>Badan Usaha Milik Negara. Sebagian emiten di Cek Saham termasuk BUMN atau anak usahanya.</dd>
 </dl>
 </div>"""
 
 PANDUAN_METODE = f"""<div class="prose">
 <h1>Dari mana data berasal</h1>
-<p>Cek Saham mengambil data dari situs resmi masing-masing perusahaan, termasuk halaman hubungan investor, laporan keuangan, dan ringkasan risalah RUPS. Setiap entri menautkan dokumen aslinya beserta tanggal aksesnya.</p>
+<p>Cek Saham mengambil data dari situs resmi masing-masing perusahaan dan, untuk sebagian laporan keuangan, dari file laporan keuangan di situs IDX yang diunduh manual, termasuk halaman hubungan investor, laporan keuangan, dan ringkasan risalah RUPS. Setiap entri menautkan dokumen aslinya beserta tanggal aksesnya.</p>
 <h2>Yang kami lakukan</h2>
 <ul>
-<li>Setiap angka dicocokkan dengan teks dokumen sumbernya sebelum ditayangkan.</li>
+<li>Angka laporan keuangan dicocokkan dengan teks dokumen sumbernya sebelum ditayangkan, bila file sumbernya tersedia.</li>
 <li>Entri yang hanya berupa simpulan ditandai di ringkasannya.</li>
 <li>Data diperbarui setiap minggu. Kalau ada dokumen baru, kami tinjau sebelum tayang.</li>
 </ul>
@@ -441,8 +448,15 @@ def main():
     for sek in sektor_set:
         out = DOCS / "sektor" / slug_sektor(sek) / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(sektor_page(sek, [x for x in data["emiten"] if x.get("sektor") == sek]), encoding="utf-8")
-        urls.append(f"{SITE}/sektor/{slug_sektor(sek)}/")
+        grup = [x for x in data["emiten"] if x.get("sektor") == sek]
+        semua_kosong = all(kosong(x) for x in grup)
+        robots = '<meta name="robots" content="noindex,follow">' if semua_kosong else ""
+        html_sektor = sektor_page(sek, grup)
+        if robots:
+            html_sektor = html_sektor.replace("</head>", robots + "\n</head>", 1)
+        out.write_text(html_sektor, encoding="utf-8")
+        if not semua_kosong:
+            urls.append(f"{SITE}/sektor/{slug_sektor(sek)}/")
     lastmod = data["dibangun"]
     (DOCS / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
