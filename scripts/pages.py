@@ -163,14 +163,25 @@ def sektor_page(sektor, emiten_sektor):
         konteks = "Data aksi korporasi di sektor ini belum tersedia, karena situs resmi emitennya belum dapat diakses. "
     else:
         konteks = "Belum ada aksi korporasi yang tercatat di sektor ini sejak 1 Januari 2026. "
-    konteks += ("Setiap emiten di bawah menautkan ke halaman detailnya, yang memuat sumber dan tanggal akses untuk setiap entri. "
-                "Panduan membaca laporan ada di halaman Panduan.")
+    lk_list = [f"{x['kode']}: {x['laporan_keuangan'].get('periode')}" for x in sorted(emiten_sektor, key=lambda x: x["kode"])
+               if x.get("laporan_keuangan") and x["laporan_keuangan"].get("periode")]
+    mn_list = [f"{x['kode']}: {len(x['perubahan_manajemen'])} entri" for x in sorted(emiten_sektor, key=lambda x: x["kode"])
+               if x.get("perubahan_manajemen")]
+    if lk_list:
+        preview = "; ".join(lk_list[:6]) + (f"; dan {len(lk_list) - 6} lainnya" if len(lk_list) > 6 else "")
+        konteks += f" Laporan keuangan tersedia untuk {len(lk_list)} dari {n} emiten: {preview}."
+    if mn_list:
+        preview = "; ".join(mn_list[:6]) + (f"; dan {len(mn_list) - 6} lainnya" if len(mn_list) > 6 else "")
+        konteks += f" Perubahan manajemen tercatat di {len(mn_list)} emiten: {preview}."
+    konteks += " Setiap emiten yang punya data menautkan ke halaman detailnya, yang memuat sumber dan tanggal akses untuk setiap entri."
     baris = []
     for x in sorted(emiten_sektor, key=lambda x: x["kode"]):
         ak = len(x.get("aksi_korporasi") or [])
         mn = len(x.get("perubahan_manajemen") or [])
         st = STATUS.get(x.get("status_data"), x.get("status_data"))
-        baris.append(f'<tr><td><a class="ticker" href="/emiten/{x["kode"].lower()}/">{e(x["kode"])}</a><span class="co">{e(x.get("nama"))}</span></td>'
+        kode_html = (f'<a class="ticker" href="/emiten/{x["kode"].lower()}/">{e(x["kode"])}</a>' if not kosong(x)
+                     else f'<span class="ticker">{e(x["kode"])}</span>')
+        baris.append(f'<tr><td>{kode_html}<span class="co">{e(x.get("nama"))}</span></td>'
                      f'<td class="num">{ak}</td><td class="num">{mn}</td><td>{e(st)}</td></tr>')
     body = f"""<p class="crumb"><a href="/">Ringkasan</a> / Sektor {e(sektor)}</p>
 <h1>Emiten sektor {e(sektor)}</h1>
@@ -220,7 +231,7 @@ def highlights_static(d):
 
 def terkait(d, semua):
     """Emiten lain di sektor yang sama, sebagai tautan internal."""
-    lain = [x for x in semua if x["sektor"] == d["sektor"] and x["kode"] != d["kode"]]
+    lain = [x for x in semua if x["sektor"] == d["sektor"] and x["kode"] != d["kode"] and not kosong(x)]
     lain.sort(key=lambda x: x["kode"])
     if not lain:
         return ""
@@ -299,7 +310,7 @@ PANDUAN_METODE = f"""<div class="prose">
 <p>Cek Saham mengambil data dari situs resmi masing-masing perusahaan dan, untuk sebagian laporan keuangan, dari file laporan keuangan di situs IDX yang dikumpulkan manual, termasuk halaman hubungan investor, laporan keuangan, dan ringkasan risalah RUPS. Setiap entri menautkan dokumen aslinya beserta tanggal aksesnya.</p>
 <h2>Yang kami lakukan</h2>
 <ul>
-<li>Angka laporan keuangan dicocokkan dengan teks dokumen sumbernya sebelum ditayangkan, bila file sumbernya tersedia.</li>
+<li>Angka laporan keuangan dicocokkan dengan teks dokumen sumbernya sebelum ditayangkan, bila dokumen sumbernya tersedia dalam bentuk teks.</li>
 <li>Entri yang hanya berupa simpulan ditandai di ringkasannya.</li>
 <li>Data diperbarui secara berkala. Kalau ada dokumen baru, kami tinjau sebelum tayang.</li>
 </ul>
@@ -379,7 +390,7 @@ TENTANG = f"""<div class="prose">
 <li>Untuk sebagian emiten, laporan keuangan diambil dari file laporan keuangan di situs Bursa Efek Indonesia yang dikumpulkan secara manual.</li>
 <li>Setiap entri mencantumkan tautan ke dokumen asli dan tanggal akses. Isi ditulis ulang sebagai ringkasan; dokumen asli tidak disalin.</li>
 <li>Entri yang merupakan simpulan, misalnya pengurus yang tidak lagi tercantum dalam susunan baru, ditandai di ringkasannya.</li>
-<li>Angka laporan keuangan dicocokkan secara otomatis dengan teks dokumen sumbernya sebelum ditayangkan.</li>
+<li>Angka laporan keuangan dicocokkan dengan teks dokumen sumbernya sebelum ditayangkan, bila dokumen sumbernya tersedia dalam bentuk teks.</li>
 </ul>
 <h2>Batasan</h2>
 <ul>
@@ -430,6 +441,13 @@ def patch_index():
     s = re.sub(r'<footer class="wrap foot">.*?<p class="muted" id="built"></p>',
                lambda m: f'<footer class="wrap foot">\n  {FOOT_NAV}\n  {FOOT_TEXT}\n  <p class="muted" id="built"></p>', s, count=1, flags=re.S)
     s = s.replace('<script src="app.js"></script>', '<script src="/app.js"></script>')
+    sek = sorted({x["sektor"] for x in json.loads((DOCS / "data/semua.json").read_text(encoding="utf-8"))["emiten"] if x.get("sektor")})
+    daftar = "".join(f'<li><a href="/sektor/{slug_sektor(x)}/">{e(x)}</a></li>' for x in sek)
+    statis = ('<h1>Cek Saham: keterbukaan informasi emiten BEI</h1>'
+              '<p>Cek Saham merangkum aksi korporasi, laporan keuangan, dan perubahan manajemen 116 emiten Bursa Efek Indonesia sejak 1 Januari 2026. '
+              'Setiap entri menautkan sumber resminya. Cek Saham bukan rekomendasi jual atau beli.</p>'
+              f'<h2>Sektor</h2><ul>{daftar}</ul>')
+    s = s.replace('<p class="muted">Memuat data…</p>', statis, 1)
     p.write_text(s, encoding="utf-8")
 
 
