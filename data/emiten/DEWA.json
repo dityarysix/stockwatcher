@@ -4,7 +4,7 @@
   "sektor": "Jasa tambang",
   "situs_resmi": "https://www.ptdh.co.id/investor",
   "status_data": "sebagian",
-  "catatan": "Daftar dokumen diambil dari halaman Investor ptdh.co.id (tab dimuat dari /investor/fetch/<tab>). Sebagian keterbukaan informasi 2026 (DEWA 007, 011, 020, 042, 058, 068) berupa PDF hasil pindaian tanpa lapisan teks, jadi isinya tidak bisa diekstrak; untuk entri terkait dipakai siaran pers resmi atau hanya judul dokumen. Ringkasan risalah RUPST 29 Juni 2026 tidak tercantum di situs. Siaran pers menyebut RUPST 'menyetujui susunan Dewan Komisaris dan Direksi', tetapi tanpa rincian nama, sehingga perubahan pengurus tidak dapat dipastikan dan perubahan_manajemen dibiarkan kosong. Keterbukaan 2 Oktober 2026 menyangkut perubahan Komite Audit, bukan Direksi/Dewan Komisaris (isinya tidak terbaca).",
+  "catatan": "untuk entri terkait dipakai siaran pers resmi atau hanya judul dokumen. Ringkasan risalah RUPST 29 Juni 2026 tidak tercantum di situs.",
   "aksi_korporasi": [
     {
       "tanggal": "2026-01-19",

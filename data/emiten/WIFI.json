@@ -4,7 +4,7 @@
   "sektor": "Telekomunikasi",
   "situs_resmi": "https://surge.co.id/investor-relation",
   "status_data": "lengkap",
-  "catatan": "Semua data diambil dari surge.co.id (menu Investor Relation: Disclosure, RUPS, Financial Report). Beberapa judul di halaman Disclosure tertukar tautannya (misalnya judul 'Divestment of SISCM' menautkan ke PDF perubahan penggunaan dana dan sebaliknya); isi dicek langsung dari PDF. Keterbukaan transaksi afiliasi kecil (penjaminan SSD kepada IJE atas sewa pembiayaan KDB Tifa Rp30 miliar dan Mitsubishi HC Capital Rp20,8 miliar yang diungkap 9 Februari 2026, perjanjian pinjam pakai SSD-IJE, pembiayaan IJE dari Bank JTrust, dan addendum pinjaman pemegang saham SSD-KKD Rp8,5 miliar yang diungkap 29 Mei 2026) tidak dimasukkan sebagai aksi korporasi karena nilainya kecil atau merupakan transaksi lama. Perubahan data administrasi perusahaan (alamat, telepon) per 18 November 2026 juga tidak dimasukkan.",
+  "catatan": "Beberapa judul di halaman Disclosure tertukar tautannya (misalnya judul 'Divestment of SISCM' menautkan ke PDF perubahan penggunaan dana dan sebaliknya); isi dicek langsung dari PDF. Keterbukaan transaksi afiliasi kecil (penjaminan SSD kepada IJE atas sewa pembiayaan KDB Tifa Rp30 miliar dan Mitsubishi HC Capital Rp20,8 miliar yang diungkap 9 Februari 2026, perjanjian pinjam pakai SSD-IJE, pembiayaan IJE dari Bank JTrust, dan addendum pinjaman pemegang saham SSD-KKD Rp8,5 miliar yang diungkap 29 Mei 2026) tidak dimasukkan sebagai aksi korporasi karena nilainya kecil atau merupakan transaksi lama. Perubahan data administrasi perusahaan (alamat, telepon) per 18 November 2026 juga tidak dimasukkan.",
   "aksi_korporasi": [
     {
       "tanggal": "2026-04-08",
