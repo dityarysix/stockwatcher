@@ -22,7 +22,7 @@ for row in daftar:
             if isinstance(o, list):
                 return [_bersih(x) for x in o]
             if isinstance(o, str):
-                return o.replace("diunduh manual oleh pemilik proyek", "dikumpulkan manual dari IDX").replace("yang diunduh manual", "yang dikumpulkan manual")
+                return o.replace(", diunduh manual oleh pemilik proyek", "").replace("yang diunduh manual", "yang dikumpulkan manual")
             return o
         d = _bersih(d)
         if d.get("status_data") == "tidak_dapat_diakses":

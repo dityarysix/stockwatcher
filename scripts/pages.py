@@ -345,6 +345,8 @@ def emiten_page(d, semua=()):
         rows = []
         for k, l in POS:
             v = (lk.get("pos") or {}).get(k)
+            if not v or all(x is None for x in v):
+                continue
             lab = (lk.get("label") or {}).get(k) or l
             cmp_ = lk.get("pembanding_neraca") if k in ("aset", "liabilitas") else lk.get("pembanding_lr")
             col = k in ("laba_bersih", "pendapatan")
