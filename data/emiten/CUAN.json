@@ -12,7 +12,11 @@
       "judul": "Rencana buyback saham hingga Rp750 miliar dalam kondisi pasar berfluktuasi",
       "ringkasan": "Buyback tanpa RUPS berdasarkan POJK 13/2023 dengan dana maksimal Rp750 miliar, periode 4 Februari sampai 3 Mei 2026.",
       "sumber": [
-        {"judul": "Keterbukaan Informasi rencana buyback CUAN, 3 Februari 2026", "url": "https://petrindo.co.id/wp-content/uploads/2026/05/f-32023913-0_CUAN_Laporan_Informasi_dan_Fakta_Material_32023913_lamp3.pdf.pdf", "diakses": "2026-11-23"}
+        {
+          "judul": "Keterbukaan Informasi rencana buyback CUAN, 3 Februari 2026",
+          "url": "https://petrindo.co.id/wp-content/uploads/2026/05/f-32023913-0_CUAN_Laporan_Informasi_dan_Fakta_Material_32023913_lamp3.pdf.pdf",
+          "diakses": "2026-11-23"
+        }
       ]
     },
     {
@@ -21,7 +25,11 @@
       "judul": "Binding offer pembelian convertible note Tolu Minerals senilai A$23,75 juta",
       "ringkasan": "Perseroan bersama/atau melalui PT Petrosea Tbk mengajukan binding offer untuk membeli convertible note Tolu Minerals Limited (ASX: TOK) senilai A$23,75 juta yang dapat dikonversi menjadi sedikitnya 4,99% saham TOLU. TOLU mengembangkan tambang emas Tolukuma di Papua Nugini. Keterbukaan disampaikan 25 Maret 2026.",
       "sumber": [
-        {"judul": "Keterbukaan Informasi binding offer dengan Tolu Minerals Limited, 25 Maret 2026", "url": "https://petrindo.co.id/wp-content/uploads/2026/07/30April2026_Keterbukaan-Informasi-Tolu-Mineral_Maret-2026.pdf", "diakses": "2026-11-23"}
+        {
+          "judul": "Keterbukaan Informasi binding offer dengan Tolu Minerals Limited, 25 Maret 2026",
+          "url": "https://petrindo.co.id/wp-content/uploads/2026/07/30April2026_Keterbukaan-Informasi-Tolu-Mineral_Maret-2026.pdf",
+          "diakses": "2026-11-23"
+        }
       ]
     }
   ],
@@ -33,11 +41,26 @@
     "format": "umum",
     "audit": "Tidak diaudit (konsolidasian)",
     "pos": {
-      "aset": [2648104, 2691110],
-      "pendapatan": [736105, 462119],
-      "beban_usaha": [37341, 35081],
-      "laba_bersih": [19780, 1943],
-      "liabilitas": [2009733, 2064700]
+      "aset": [
+        2648104,
+        2691110
+      ],
+      "pendapatan": [
+        736105,
+        462119
+      ],
+      "beban_usaha": [
+        37341,
+        35081
+      ],
+      "laba_bersih": [
+        19780,
+        1943
+      ],
+      "liabilitas": [
+        2009733,
+        2064700
+      ]
     },
     "label": {
       "pendapatan": "Pendapatan",
@@ -47,7 +70,11 @@
     },
     "catatan": "Laporan Q3 2026 belum tersedia. Beban usaha = beban penjualan (5.081; 2025: 9.286) + beban umum dan administrasi (32.260; 2025: 25.795). Beban pajak final dan pendapatan operasi lainnya tidak dimasukkan.",
     "sumber": [
-      {"judul": "Laporan Keuangan Konsolidasian Interim PT Petrindo Jaya Kreasi Tbk 30 Juni 2026", "url": "https://petrindo.co.id/wp-content/uploads/2026/09/Final-Report-CUAN-30-Jun-2026.pdf", "diakses": "2026-11-23"}
+      {
+        "judul": "Laporan Keuangan Konsolidasian Interim PT Petrindo Jaya Kreasi Tbk 30 Juni 2026",
+        "url": "https://petrindo.co.id/wp-content/uploads/2026/09/Final-Report-CUAN-30-Jun-2026.pdf",
+        "diakses": "2026-11-23"
+      }
     ]
   },
   "perubahan_manajemen": []

@@ -12,7 +12,11 @@
       "judul": "MoU pengembangan Rest Area KM 63 Tol Cimanggis–Cibitung",
       "ringkasan": "Berdasarkan cuplikan berita di beranda situs saja (isi berita tidak dapat dibuka): melalui anak usaha PT DMS Laguna, perseroan menandatangani nota kesepahaman dengan PT Cimanggis Cibitung Tollways untuk mengembangkan Rest Area KM 63 Jalan Tol Cimanggis–Cibitung. Nilai transaksi tidak disebutkan.",
       "sumber": [
-        {"judul": "Berita: MOU PT. DMS Propertindo Tbk dengan PT. Cimanggis Cibitung Tollways (24 Juni 2026)", "url": "https://www.dmspropertindo.com/news/mou-pt-dms-propertindo-tbk-dengan-pt-cimanggis-cibitung-tollways", "diakses": "2026-11-23"}
+        {
+          "judul": "Berita: MOU PT. DMS Propertindo Tbk dengan PT. Cimanggis Cibitung Tollways (24 Juni 2026)",
+          "url": "https://www.dmspropertindo.com/news/mou-pt-dms-propertindo-tbk-dengan-pt-cimanggis-cibitung-tollways",
+          "diakses": "2026-11-23"
+        }
       ]
     },
     {
@@ -21,8 +25,16 @@
       "judul": "Nota kesepahaman proyek URBANOVA EDUHUB dengan CLIEC",
       "ringkasan": "Berdasarkan cuplikan berita di beranda situs saja: perseroan menandatangani nota kesepahaman dengan China Light Industry International Engineering Co., Ltd. (CLIEC) untuk proyek URBANOVA Design & Build; groundbreaking infrastruktur proyek diberitakan pada 30 September 2026. Nilai proyek tidak disebutkan.",
       "sumber": [
-        {"judul": "Berita: Signing Ceremony URBANOVA EDUHUB (10 Agustus 2026)", "url": "https://www.dmspropertindo.com/news/signing-ceremony-urbanova-eduhub", "diakses": "2026-11-23"},
-        {"judul": "Berita: Ground Breaking URBANOVA EDUHUB (30 September 2026)", "url": "https://www.dmspropertindo.com/news/ground-breaking-urbanova-eduhub", "diakses": "2026-11-23"}
+        {
+          "judul": "Berita: Signing Ceremony URBANOVA EDUHUB (10 Agustus 2026)",
+          "url": "https://www.dmspropertindo.com/news/signing-ceremony-urbanova-eduhub",
+          "diakses": "2026-11-23"
+        },
+        {
+          "judul": "Berita: Ground Breaking URBANOVA EDUHUB (30 September 2026)",
+          "url": "https://www.dmspropertindo.com/news/ground-breaking-urbanova-eduhub",
+          "diakses": "2026-11-23"
+        }
       ]
     }
   ],

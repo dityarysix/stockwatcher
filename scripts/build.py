@@ -12,14 +12,24 @@ for row in daftar:
         d = {"status_data": "belum_dikumpulkan", "aksi_korporasi": [], "laporan_keuangan": None, "perubahan_manajemen": []}
     m = ROOT / "data/manual" / f"{row['kode']}.json"
     if m.exists():
-        # Data dari file yang diunduh manual oleh pemilik proyek (misalnya laporan keuangan IDX) menimpa bagian yang sama.
+        # Data dari file laporan keuangan IDX yang dikumpulkan manual (misalnya laporan keuangan IDX) menimpa bagian yang sama.
         manual = json.loads(m.read_text(encoding="utf-8"))
         d.update(manual)
+        # Judul sumber dari berkas manual ditulis ulang saat dibangun, agar tidak memuat catatan proses.
+        def _bersih(o):
+            if isinstance(o, dict):
+                return {k: _bersih(v) for k, v in o.items()}
+            if isinstance(o, list):
+                return [_bersih(x) for x in o]
+            if isinstance(o, str):
+                return o.replace("diunduh manual oleh pemilik proyek", "dikumpulkan manual dari IDX").replace("yang diunduh manual", "yang dikumpulkan manual")
+            return o
+        d = _bersih(d)
         if d.get("status_data") == "tidak_dapat_diakses":
             d["situs_diblokir"] = True
         if d.get("status_data") in (None, "belum_dikumpulkan", "tidak_dapat_diakses"):
             d["status_data"] = "sebagian"
-            d["catatan"] = ((d.get("catatan") or "") + " Laporan keuangan diambil dari file yang diunduh manual dari IDX.").strip()
+            d["catatan"] = ((d.get("catatan") or "") + " Laporan keuangan bersumber dari file laporan keuangan IDX.").strip()
     d.update({"no": int(row["no"]), "kode": row["kode"], "nama": row["nama"], "sektor": d.get("sektor") or row["sektor"]})
     out.append(d)
 (ROOT / "docs/data").mkdir(parents=True, exist_ok=True)

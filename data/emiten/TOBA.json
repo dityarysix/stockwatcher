@@ -4,7 +4,7 @@
   "sektor": "Energi",
   "situs_resmi": "https://www.thisistbs.com/id/investor-tbs",
   "status_data": "sebagian",
-  "catatan": "Siaran pers 30 Oktober 2026 (9M2026) hanya menyebut angka ringkas: pendapatan konsolidasian US$257,3 juta (turun 11%), rugi bersih konsolidasian US$35,4 juta (9M2025: rugi US$127,9 juta), tanpa total aset/liabilitas dan tanpa rincian beban usaha. Nilai dividen per saham tahun buku 2025 tidak disebut dalam ringkasan risalah RUPST, dan pengumuman jadwal dividen 2026 tidak ditemukan di situs. RUPSLB 16 April 2026 hanya menyetujui perubahan Pasal 3 Anggaran Dasar (penyesuaian KBLI). Hasil RUPSLB 27 November 2026 belum ada.",
+  "catatan": "Domain tbsenergi.com dialihkan ke thisistbs.com. Siaran pers 30 Oktober 2026 (9M2026) hanya menyebut angka ringkas: pendapatan konsolidasian US$257,3 juta (turun 11%), rugi bersih konsolidasian US$35,4 juta (9M2025: rugi US$127,9 juta), tanpa total aset/liabilitas dan tanpa rincian beban usaha. Nilai dividen per saham tahun buku 2025 tidak disebut dalam ringkasan risalah RUPST, dan pengumuman jadwal dividen 2026 tidak ditemukan di situs. RUPSLB 16 April 2026 hanya menyetujui perubahan Pasal 3 Anggaran Dasar (penyesuaian KBLI). Hasil RUPSLB 27 November 2026 belum ada.",
   "aksi_korporasi": [
     {
       "tanggal": "2026-04-16",
@@ -12,7 +12,11 @@
       "judul": "Dividen tunai final tahun buku 2025: total USD8.888.000",
       "ringkasan": "RUPS Tahunan 16 April 2026 menyetujui pembagian dividen tunai USD8.888.000 dari saldo laba ditahan (saldo laba tahun buku 2025 USD107.532.896) serta penyisihan cadangan wajib USD1.611.237. Jadwal cum/recording/pembayaran dan nilai per saham diserahkan kepada Direksi dan tidak tercantum dalam ringkasan risalah.",
       "sumber": [
-        {"judul": "Pengumuman Ringkasan Risalah RUPS Tahunan PT TBS Energi Utama Tbk 16 April 2026 (Mata Acara Kedua)", "url": "https://assets.thisistbs.com/TBS%20-%20%20Pengumuman%20Ringkasan%20Risalah%20RUPST.pdf", "diakses": "2026-11-23"}
+        {
+          "judul": "Pengumuman Ringkasan Risalah RUPS Tahunan PT TBS Energi Utama Tbk 16 April 2026 (Mata Acara Kedua)",
+          "url": "https://assets.thisistbs.com/TBS%20-%20%20Pengumuman%20Ringkasan%20Risalah%20RUPST.pdf",
+          "diakses": "2026-11-23"
+        }
       ]
     },
     {
@@ -21,8 +25,16 @@
       "judul": "Rencana investasi hingga SGD555 juta ke anak usaha pengelolaan limbah SBTH Asia Holdings",
       "ringkasan": "SBTH Asia Holdings Pte. Ltd., perusahaan terkendali perseroan di bisnis pengelolaan limbah, akan menerbitkan saham preferen tebus (RPS) tanpa hak suara dan synthetic warrants kepada investor institusi global dengan total komitmen maksimal SGD555 juta (SGD125 juta subscription, primary tranche hingga SGD130 juta, incremental tranche hingga SGD300 juta). Nilainya setara 227,06% ekuitas perseroan per 30 Juni 2026 (US$188,9 juta), sehingga menjadi transaksi material yang dimintakan persetujuan RUPSLB 27 November 2026. Perseroan tetap memiliki seluruh saham biasa SBTH.",
       "sumber": [
-        {"judul": "Keterbukaan Informasi terkait Transaksi Material (21 Oktober 2026)", "url": "https://assets.thisistbs.com/TBS%20-%20Keterbukaan%20Informasi%2021%20Oktober%202026.pdf", "diakses": "2026-11-23"},
-        {"judul": "Pemanggilan RUPS Luar Biasa 27 November 2026 (5 November 2026)", "url": "https://assets.thisistbs.com/TBS%20-%20Pemanggilan%20RUPSLB.pdf", "diakses": "2026-11-23"}
+        {
+          "judul": "Keterbukaan Informasi terkait Transaksi Material (21 Oktober 2026)",
+          "url": "https://assets.thisistbs.com/TBS%20-%20Keterbukaan%20Informasi%2021%20Oktober%202026.pdf",
+          "diakses": "2026-11-23"
+        },
+        {
+          "judul": "Pemanggilan RUPS Luar Biasa 27 November 2026 (5 November 2026)",
+          "url": "https://assets.thisistbs.com/TBS%20-%20Pemanggilan%20RUPSLB.pdf",
+          "diakses": "2026-11-23"
+        }
       ]
     },
     {
@@ -31,7 +43,11 @@
       "judul": "RUPSLB menyetujui transaksi material investasi HPS hingga S$555 juta",
       "ringkasan": "Pada RUPSLB 27 November 2026, pemegang saham menyetujui satu-satunya agenda, yaitu transaksi material investasi dari dana dan akun kelolaan HPS Investment Partners di SBTH Asia Holdings, dengan rencana maksimal S$555 juta dalam beberapa tahap. Persetujuan diperlukan karena nilainya melampaui 50% ekuitas perseroan. Sebelumnya ada keterbukaan 21 Oktober 2026 dan perubahan/tambahan keterbukaan 25 November 2026 (dokumen 25 November belum dibaca isinya). Sumber utama adalah siaran pers, bukan risalah RUPSLB.",
       "sumber": [
-        {"judul": "Siaran Pers: RUPSLB TBS Menyetujui Transaksi Material Investasi dari Dana dan Akun Kelolaan HPS Investment Partners (27 November 2026)", "url": "https://assets.thisistbs.com/20261127%20Siaran%20Pers%20RUPSLB%20TBS%20Energi%20Utama.pdf", "diakses": "2026-11-30"}
+        {
+          "judul": "Siaran Pers: RUPSLB TBS Menyetujui Transaksi Material Investasi dari Dana dan Akun Kelolaan HPS Investment Partners (27 November 2026)",
+          "url": "https://assets.thisistbs.com/20261127%20Siaran%20Pers%20RUPSLB%20TBS%20Energi%20Utama.pdf",
+          "diakses": "2026-11-30"
+        }
       ]
     }
   ],
@@ -43,7 +59,13 @@
       "nama": "Bacelius Ruru",
       "jabatan": "Komisaris Utama merangkap Komisaris Independen",
       "ringkasan": "RUPS Tahunan menerima pengunduran dirinya, yang sebelumnya diumumkan lewat keterbukaan informasi, efektif sejak penutupan Rapat, dan memberikan acquit et de charge.",
-      "sumber": [{"judul": "Pengumuman Ringkasan Risalah RUPS Tahunan 16 April 2026 (Mata Acara Kelima)", "url": "https://assets.thisistbs.com/TBS%20-%20%20Pengumuman%20Ringkasan%20Risalah%20RUPST.pdf", "diakses": "2026-11-23"}]
+      "sumber": [
+        {
+          "judul": "Pengumuman Ringkasan Risalah RUPS Tahunan 16 April 2026 (Mata Acara Kelima)",
+          "url": "https://assets.thisistbs.com/TBS%20-%20%20Pengumuman%20Ringkasan%20Risalah%20RUPST.pdf",
+          "diakses": "2026-11-23"
+        }
+      ]
     },
     {
       "tanggal": "2026-04-16",
@@ -51,7 +73,13 @@
       "nama": "Dr. Ahmad Fuad Rahmany",
       "jabatan": "Komisaris Utama merangkap Komisaris Independen",
       "ringkasan": "Sebelumnya Komisaris Independen, diangkat RUPS Tahunan menjadi Komisaris Utama merangkap Komisaris Independen dengan masa jabatan sampai RUPS Tahunan 2028.",
-      "sumber": [{"judul": "Pengumuman Ringkasan Risalah RUPS Tahunan 16 April 2026 (Mata Acara Kelima)", "url": "https://assets.thisistbs.com/TBS%20-%20%20Pengumuman%20Ringkasan%20Risalah%20RUPST.pdf", "diakses": "2026-11-23"}]
+      "sumber": [
+        {
+          "judul": "Pengumuman Ringkasan Risalah RUPS Tahunan 16 April 2026 (Mata Acara Kelima)",
+          "url": "https://assets.thisistbs.com/TBS%20-%20%20Pengumuman%20Ringkasan%20Risalah%20RUPST.pdf",
+          "diakses": "2026-11-23"
+        }
+      ]
     },
     {
       "tanggal": "2026-04-16",
@@ -59,7 +87,13 @@
       "nama": "Judy Lee",
       "jabatan": "Komisaris Independen",
       "ringkasan": "Diangkat RUPS Tahunan sebagai Komisaris Independen, efektif sejak penutupan Rapat sampai RUPS Tahunan 2030.",
-      "sumber": [{"judul": "Pengumuman Ringkasan Risalah RUPS Tahunan 16 April 2026 (Mata Acara Kelima)", "url": "https://assets.thisistbs.com/TBS%20-%20%20Pengumuman%20Ringkasan%20Risalah%20RUPST.pdf", "diakses": "2026-11-23"}]
+      "sumber": [
+        {
+          "judul": "Pengumuman Ringkasan Risalah RUPS Tahunan 16 April 2026 (Mata Acara Kelima)",
+          "url": "https://assets.thisistbs.com/TBS%20-%20%20Pengumuman%20Ringkasan%20Risalah%20RUPST.pdf",
+          "diakses": "2026-11-23"
+        }
+      ]
     },
     {
       "tanggal": "2026-04-16",
@@ -67,7 +101,13 @@
       "nama": "Dewan Komisaris dan Direksi",
       "jabatan": "Seluruh pengurus",
       "ringkasan": "Seluruh direksi (Dicky Yordan, Alvin Firman Sunanda, Juli Oktarina, Mufti Utomo, Sudharmono Saragih) diangkat kembali sampai RUPS Tahunan 2031. Komisaris Utama: Dr. Ahmad Fuad Rahmany; Komisaris Independen: Yasmin S. Wirjawan, Frances Kang (Kang Tzu Ping), Judy Lee. Direktur Utama: Dicky Yordan.",
-      "sumber": [{"judul": "Pengumuman Ringkasan Risalah RUPS Tahunan 16 April 2026 (Mata Acara Kelima)", "url": "https://assets.thisistbs.com/TBS%20-%20%20Pengumuman%20Ringkasan%20Risalah%20RUPST.pdf", "diakses": "2026-11-23"}]
+      "sumber": [
+        {
+          "judul": "Pengumuman Ringkasan Risalah RUPS Tahunan 16 April 2026 (Mata Acara Kelima)",
+          "url": "https://assets.thisistbs.com/TBS%20-%20%20Pengumuman%20Ringkasan%20Risalah%20RUPST.pdf",
+          "diakses": "2026-11-23"
+        }
+      ]
     }
   ]
 }
