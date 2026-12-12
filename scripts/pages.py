@@ -152,7 +152,7 @@ def sektor_page(sektor, emiten_sektor):
     sebagian = sum(1 for x in emiten_sektor if x.get("status_data") == "sebagian")
     blok = sum(1 for x in emiten_sektor if x.get("status_data") == "tidak_dapat_diakses")
     ringkas = (f"{n} emiten sektor {sektor} dipantau di Cek Saham. "
-               f"{lengkap} lengkap, {sebagian} sebagian, dan {blok} situs resminya belum dapat diakses.")
+               f"{lengkap} lengkap, {sebagian} sebagian, dan {blok} emiten belum dapat dirangkum dari situs resminya.")
     from collections import Counter
     jenis = Counter(a.get("jenis") for x in emiten_sektor for a in (x.get("aksi_korporasi") or []) if a.get("jenis") and a.get("jenis").lower() != "lainnya")
     top = ", ".join(f"{j.lower()} ({n})" for j, n in jenis.most_common(3))
@@ -160,7 +160,7 @@ def sektor_page(sektor, emiten_sektor):
     if top:
         konteks = f"Jenis aksi korporasi yang paling sering tercatat di sektor ini: {top}. "
     elif blok_semua:
-        konteks = "Data aksi korporasi di sektor ini belum tersedia, karena situs resmi emitennya belum dapat diakses. "
+        konteks = "Data aksi korporasi di sektor ini belum tersedia, karena dokumen di situs resmi emitennya belum dapat dirangkum. "
     else:
         konteks = "Belum ada aksi korporasi yang tercatat di sektor ini sejak 1 Januari 2026. "
     konteks = konteks.rstrip()
@@ -207,7 +207,7 @@ def ringkasan_emiten(d):
         jenis = sorted({x.get("jenis") for x in ak if x.get("jenis")})
         kalimat.append(f"Sejak 1 Januari 2026 tercatat {len(ak)} aksi korporasi di situs resminya, meliputi {', '.join(j.lower() for j in jenis)}.")
     elif d.get("status_data") == "tidak_dapat_diakses" or d.get("situs_diblokir"):
-        kalimat.append("Situs resminya belum dapat diakses, sehingga aksi korporasinya belum tercatat.")
+        kalimat.append("Dokumen di situs resminya belum dapat dirangkum, sehingga aksi korporasinya belum tercatat.")
     else:
         kalimat.append("Belum ditemukan aksi korporasi di situs resminya sejak 1 Januari 2026.")
     if mn:
@@ -261,7 +261,7 @@ PANDUAN_INDEX = f"""<div class="prose">
 </ol>
 <h2>Pertanyaan umum</h2>
 <p><strong>Apakah Cek Saham memberi rekomendasi beli atau jual?</strong> Tidak. Cek Saham hanya merangkum keterbukaan informasi. Keputusan investasi tetap di tangan Anda.</p>
-<p><strong>Mengapa ada emiten dengan data kosong?</strong> Sebagian situs resmi emiten belum dapat diakses. Emiten itu ditandai, dan datanya belum lengkap.</p>
+<p><strong>Mengapa ada emiten dengan data kosong?</strong> Dokumen di sebagian situs resmi emiten belum dapat kami rangkum. Emiten itu ditandai, dan datanya belum lengkap.</p>
 <p><strong>Seberapa sering data diperbarui?</strong> Secara berkala. Tanggal pembaruan terakhir tampil di beranda.</p>
 </div>"""
 
@@ -316,11 +316,11 @@ PANDUAN_METODE = f"""<div class="prose">
 <li>Data diperbarui secara berkala. Kalau ada dokumen baru, kami tinjau sebelum tayang.</li>
 </ul>
 <h2>Pertanyaan umum</h2>
-<p><strong>Kenapa ada emiten yang datanya belum lengkap?</strong> Karena situs resminya belum dapat diakses saat pengumpulan.</p>
+<p><strong>Kenapa ada emiten yang datanya belum lengkap?</strong> Karena dokumen di situs resminya belum dapat kami rangkum saat pengumpulan.</p>
 <p><strong>Apakah data bisa dipakai ulang?</strong> Ringkasan dan tautan di Cek Saham ditulis ulang dengan kata-kata sendiri. Dokumen aslinya tetap milik perusahaan dan penerbitnya.</p>
 <h2>Yang tidak kami lakukan</h2>
 <ul>
-<li>Tidak menembus pemblokiran situs. Ketika situs sebuah perusahaan tidak dapat dibaca, emitennya ditandai dan datanya belum tersedia.</li>
+<li>Tidak menembus pemblokiran situs. Ketika dokumen di situs sebuah perusahaan belum dapat kami rangkum, emitennya ditandai dan datanya belum tersedia.</li>
 <li>Tidak mengambil data harga saham, karena itu memerlukan lisensi terpisah.</li>
 </ul>
 <p>Menemukan kesalahan? Kirim koreksi ke <a href="mailto:info@ceksaham.live">info@ceksaham.live</a>.</p>
@@ -331,8 +331,8 @@ def emiten_page(d, semua=()):
     blocked = d.get("status_data") == "tidak_dapat_diakses" or d.get("situs_diblokir")
     note = ""
     if d.get("status_data") != "lengkap":
-        msg = {"sebagian": "Situs resmi emiten ini belum dapat diakses, jadi aksi korporasi dan perubahan manajemen belum tersedia." if d.get("situs_diblokir") else "Data emiten ini belum lengkap.",
-               "tidak_dapat_diakses": "Situs resmi emiten ini belum dapat diakses saat data dikumpulkan.",
+        msg = {"sebagian": "Dokumen di situs resmi emiten ini belum dapat kami rangkum, jadi aksi korporasi dan perubahan manajemen belum tersedia." if d.get("situs_diblokir") else "Data emiten ini belum lengkap.",
+               "tidak_dapat_diakses": "Dokumen di situs resmi emiten ini belum dapat kami rangkum.",
                "belum_dikumpulkan": "Data emiten ini belum dikumpulkan."}.get(d.get("status_data"), "")
         note = f'<p class="notice">{e(msg)} {e(d.get("catatan"))}</p>'
 
@@ -395,7 +395,7 @@ TENTANG = f"""<div class="prose">
 </ul>
 <h2>Batasan</h2>
 <ul>
-<li>Sebagian situs emiten belum dapat diakses. Emiten tersebut ditandai dan datanya bisa belum lengkap.</li>
+<li>Dokumen di sebagian situs emiten belum dapat kami rangkum. Emiten tersebut ditandai dan datanya bisa belum lengkap.</li>
 <li>Data diperbarui secara berkala, sehingga informasi terbaru bisa belum tercantum.</li>
 <li>Cek Saham bukan saran investasi. Selalu periksa dokumen asli sebelum mengambil keputusan.</li>
 </ul>
