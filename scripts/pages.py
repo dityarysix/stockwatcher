@@ -85,11 +85,10 @@ FOOT_NAV = """<ul class="foot-nav">
     <li><a href="mailto:""" + EMAIL + """">""" + EMAIL + """</a></li>
   </ul>"""
 
-FOOT_TEXT = """<details class="foot-more"><summary>Sumber dan disclaimer</summary>
+FOOT_TEXT = f"""<details class="foot-more"><summary>Sumber dan disclaimer</summary>
   <p>Sumber: situs resmi masing-masing emiten. Beberapa laporan keuangan diambil dari file laporan keuangan di situs IDX yang diunduh manual. Setiap entri menautkan dokumen aslinya beserta tanggal akses. Angka laporan keuangan disalin dari laporan publikasi perusahaan; periksa dokumen aslinya sebelum mengambil keputusan.</p>
-  <p>Menemukan data yang keliru atau kurang lengkap? Kirim koreksi beserta tautan sumbernya ke <a href="mailto:' + EMAIL + '">' + EMAIL + '</a>.</p>
-  <p>Bukan saran investasi. Cek Saham dikelola secara independen, dapat menampilkan iklan, dan tidak berafiliasi dengan PT Bursa Efek Indonesia maupun emiten mana pun.</p></details>""" + EMAIL + """">""" + EMAIL + """</a>.</p>
-  <p>Bukan saran investasi. Cek Saham dikelola secara independen, dapat menampilkan iklan, dan tidak berafiliasi dengan PT Bursa Efek Indonesia maupun emiten mana pun.</p>"""
+  <p>Menemukan data yang keliru atau kurang lengkap? Kirim koreksi beserta tautan sumbernya ke <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+  <p>Bukan saran investasi. Cek Saham dikelola secara independen, dapat menampilkan iklan, dan tidak berafiliasi dengan PT Bursa Efek Indonesia maupun emiten mana pun.</p></details>"""
 
 
 def page(title, desc, path, body, current="", robots=""):
