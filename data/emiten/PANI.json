@@ -4,13 +4,13 @@
   "sektor": "Properti",
   "situs_resmi": "https://www.pantaiindahkapukdua.com/informationdisclosure2026.html",
   "status_data": "lengkap",
-  "catatan": "Dokumen di situs resmi disimpan di storage.googleapis.com/panifiles (tautan dipasang langsung dari situs resmi). Keterbukaan informasi penambahan modal entitas anak (13 Maret, 1 Juli, dan 3 Juli 2026) berupa pindaian tanpa teks sehingga hanya judulnya yang dapat dibaca. Status audit laporan September 2026 tidak dinyatakan eksplisit di halaman utama laporan; diasumsikan tidak diaudit seperti laporan interim lazimnya.",
+  "catatan": "Dokumen di situs resmi disimpan di storage.googleapis.com/panifiles (tautan dipasang langsung dari situs resmi). Keterbukaan informasi penambahan modal entitas anak (13 Maret, 1 Juli, dan 3 Juli 2026) tersedia dalam bentuk gambar tanpa teks sehingga hanya judulnya yang tercatat. Status audit laporan September 2026 tidak dinyatakan eksplisit di halaman utama laporan; diasumsikan tidak diaudit seperti laporan interim lazimnya.",
   "aksi_korporasi": [
     {
       "tanggal": "2026-03-13",
       "jenis": "Lainnya",
       "judul": "Penambahan modal pada entitas anak PT PET, PT CISN, dan PT KUS",
-      "ringkasan": "Berdasarkan judul dokumen saja (isi berupa pindaian): keterbukaan informasi atau fakta material mengenai penambahan modal pada entitas anak PT PET, PT CISN, dan PT KUS tertanggal 13 Maret 2026. Nilai tidak dapat dibaca.",
+      "ringkasan": "Berdasarkan judul dokumen saja (isi tersedia dalam bentuk gambar): keterbukaan informasi atau fakta material mengenai penambahan modal pada entitas anak PT PET, PT CISN, dan PT KUS tertanggal 13 Maret 2026. Nilai tidak dapat dibaca.",
       "sumber": [
         {
           "judul": "Disclosure of Information or Material Facts regarding the Increase of Capital in the Subsidiaries (PT PET, PT CISN, and PT KUS) 13-03-26",
@@ -49,7 +49,7 @@
       "tanggal": "2026-07-01",
       "jenis": "Lainnya",
       "judul": "Penambahan modal pada entitas anak PT Cahaya Inti Sentosa, PT Panorama Eka Tunggal, dan PT Karunia Utama Selaras",
-      "ringkasan": "Berdasarkan judul dokumen saja (isi berupa pindaian): dua keterbukaan informasi bertanggal 1 dan 3 Juli 2026 mengenai penambahan modal pada entitas anak PT Cahaya Inti Sentosa, serta PT Panorama Eka Tunggal dan PT Karunia Utama Selaras. Kemungkinan terkait penyaluran dana PMTHMETD IV, tetapi nilai tidak dapat dibaca.",
+      "ringkasan": "Berdasarkan judul dokumen saja (isi tersedia dalam bentuk gambar): dua keterbukaan informasi bertanggal 1 dan 3 Juli 2026 mengenai penambahan modal pada entitas anak PT Cahaya Inti Sentosa, serta PT Panorama Eka Tunggal dan PT Karunia Utama Selaras. Kemungkinan terkait penyaluran dana PMTHMETD IV, tetapi nilai tidak dapat dibaca.",
       "sumber": [
         {
           "judul": "Laporan Informasi dan Fakta Material 1 Juli 2026 (penambahan modal PT Cahaya Inti Sentosa)",

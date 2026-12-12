@@ -154,7 +154,7 @@ def sektor_page(sektor, emiten_sektor):
     ringkas = (f"{n} emiten sektor {sektor} dipantau di Cek Saham. "
                f"{lengkap} lengkap, {sebagian} sebagian, dan {blok} situs resminya belum dapat diakses.")
     from collections import Counter
-    jenis = Counter(a.get("jenis") for x in emiten_sektor for a in (x.get("aksi_korporasi") or []) if a.get("jenis"))
+    jenis = Counter(a.get("jenis") for x in emiten_sektor for a in (x.get("aksi_korporasi") or []) if a.get("jenis") and a.get("jenis").lower() != "lainnya")
     top = ", ".join(f"{j.lower()} ({n})" for j, n in jenis.most_common(3))
     blok_semua = all(x.get("status_data") == "tidak_dapat_diakses" for x in emiten_sektor)
     if top:
@@ -163,6 +163,7 @@ def sektor_page(sektor, emiten_sektor):
         konteks = "Data aksi korporasi di sektor ini belum tersedia, karena situs resmi emitennya belum dapat diakses. "
     else:
         konteks = "Belum ada aksi korporasi yang tercatat di sektor ini sejak 1 Januari 2026. "
+    konteks = konteks.rstrip()
     lk_list = [f"{x['kode']}: {x['laporan_keuangan'].get('periode')}" for x in sorted(emiten_sektor, key=lambda x: x["kode"])
                if x.get("laporan_keuangan") and x["laporan_keuangan"].get("periode")]
     mn_list = [f"{x['kode']}: {len(x['perubahan_manajemen'])} entri" for x in sorted(emiten_sektor, key=lambda x: x["kode"])
@@ -442,12 +443,15 @@ def patch_index():
                lambda m: f'<footer class="wrap foot">\n  {FOOT_NAV}\n  {FOOT_TEXT}\n  <p class="muted" id="built"></p>', s, count=1, flags=re.S)
     s = s.replace('<script src="app.js"></script>', '<script src="/app.js"></script>')
     sek = sorted({x["sektor"] for x in json.loads((DOCS / "data/semua.json").read_text(encoding="utf-8"))["emiten"] if x.get("sektor")})
+    grup_sek = {x: [y for y in json.loads((DOCS / "data/semua.json").read_text(encoding="utf-8"))["emiten"] if y.get("sektor") == x] for x in sek}
+    sek = [x for x in sek if not all(kosong(y) for y in grup_sek[x])]
     daftar = "".join(f'<li><a href="/sektor/{slug_sektor(x)}/">{e(x)}</a></li>' for x in sek)
     statis = ('<h1>Cek Saham: keterbukaan informasi emiten BEI</h1>'
               '<p>Cek Saham merangkum aksi korporasi, laporan keuangan, dan perubahan manajemen 116 emiten Bursa Efek Indonesia sejak 1 Januari 2026. '
               'Setiap entri menautkan sumber resminya. Cek Saham bukan rekomendasi jual atau beli.</p>'
               f'<h2>Sektor</h2><ul>{daftar}</ul>')
-    s = s.replace('<p class="muted">Memuat data…</p>', statis, 1)
+    s = re.sub(r'(<main class="wrap" id="app" tabindex="-1">)(.*?)(</main>)',
+               lambda m: m.group(1) + '\n  ' + statis + '\n' + m.group(3), s, count=1, flags=re.S)
     p.write_text(s, encoding="utf-8")
 
 

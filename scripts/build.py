@@ -12,7 +12,7 @@ for row in daftar:
         d = {"status_data": "belum_dikumpulkan", "aksi_korporasi": [], "laporan_keuangan": None, "perubahan_manajemen": []}
     m = ROOT / "data/manual" / f"{row['kode']}.json"
     if m.exists():
-        # Data dari file laporan keuangan IDX yang dikumpulkan manual (misalnya laporan keuangan IDX) menimpa bagian yang sama.
+        # Data dari file laporan keuangan IDX yang dikumpulkan manual menimpa bagian yang sama.
         manual = json.loads(m.read_text(encoding="utf-8"))
         d.update(manual)
         # Judul sumber dari berkas manual ditulis ulang saat dibangun, agar tidak memuat catatan proses.
