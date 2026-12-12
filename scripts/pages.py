@@ -79,19 +79,18 @@ HEAD = """<meta charset="utf-8">
 
 FOOT_NAV = """<ul class="foot-nav">
     <li><a href="/tentang/">Tentang</a></li>
+    <li><a href="/panduan/">Panduan</a></li>
     <li><a href="/kebijakan-privasi/">Kebijakan privasi</a></li>
     <li><button type="button" onclick="window.cekSahamCookieSettings &amp;&amp; window.cekSahamCookieSettings()">Pengaturan cookie</button></li>
     <li><a href="mailto:""" + EMAIL + """">""" + EMAIL + """</a></li>
   </ul>"""
 
-FOOT_TEXT = """<details class="foot-more"><summary>Sumber dan disclaimer</summary>
-  <p>Sumber: situs resmi masing-masing emiten. Beberapa laporan keuangan diambil dari file laporan keuangan di situs IDX yang diunduh manual. Setiap entri menautkan dokumen aslinya beserta tanggal akses. Angka laporan keuangan disalin dari laporan publikasi perusahaan; periksa dokumen aslinya sebelum mengambil keputusan.</p>
+FOOT_TEXT = """<p>Sumber: situs resmi masing-masing emiten. Beberapa laporan keuangan diambil dari file laporan keuangan di situs IDX yang diunduh manual. Setiap entri menautkan dokumen aslinya beserta tanggal akses. Angka laporan keuangan disalin dari laporan publikasi perusahaan; periksa dokumen aslinya sebelum mengambil keputusan.</p>
   <p>Menemukan data yang keliru atau kurang lengkap? Kirim koreksi beserta tautan sumbernya ke <a href="mailto:""" + EMAIL + """">""" + EMAIL + """</a>.</p>
-  <p>Bukan saran investasi. Cek Saham dikelola secara independen, dapat menampilkan iklan, dan tidak berafiliasi dengan PT Bursa Efek Indonesia maupun emiten mana pun.</p></details>""" + EMAIL + """">""" + EMAIL + """</a>.</p>
   <p>Bukan saran investasi. Cek Saham dikelola secara independen, dapat menampilkan iklan, dan tidak berafiliasi dengan PT Bursa Efek Indonesia maupun emiten mana pun.</p>"""
 
 
-def page(title, desc, path, body, current=""):
+def page(title, desc, path, body, current="", robots=""):
     tabs = [("/", "ringkasan", "Ringkasan", ""), ("/#/aksi", "aksi", "Aksi korporasi", "c-aksi"),
             ("/#/keuangan", "keuangan", "Laporan keuangan", "c-keu"), ("/#/manajemen", "manajemen", "Perubahan manajemen", "c-man")]
     nav = "".join(f'<a href="{h}" class="{c}"{" aria-current=\"page\"" if t == current else ""}>{l}</a>' for h, t, l, c in tabs)
@@ -102,6 +101,7 @@ def page(title, desc, path, body, current=""):
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{SITE}{path}">
+{robots}
 </head>
 <body>
 <header class="site">
@@ -152,6 +152,13 @@ def sektor_page(sektor, emiten_sektor):
     blok = sum(1 for x in emiten_sektor if x.get("status_data") == "tidak_dapat_diakses")
     ringkas = (f"{n} emiten sektor {sektor} dipantau di Cek Saham. "
                f"{lengkap} lengkap, {sebagian} sebagian, dan {blok} situs resminya tidak dapat dibaca otomatis.")
+    from collections import Counter
+    jenis = Counter(a.get("jenis") for x in emiten_sektor for a in (x.get("aksi_korporasi") or []) if a.get("jenis"))
+    top = ", ".join(f"{j.lower()} ({n})" for j, n in jenis.most_common(3))
+    konteks = (f"Jenis aksi korporasi yang paling sering tercatat di sektor ini: {top}. " if top else
+               "Belum ada aksi korporasi yang tercatat di sektor ini sejak 1 Januari 2026. ")
+    konteks += ("Setiap emiten di bawah menautkan ke halaman detailnya, yang memuat sumber dan tanggal akses untuk setiap entri. "
+                "Panduan membaca laporan ada di halaman Panduan.")
     baris = []
     for x in sorted(emiten_sektor, key=lambda x: x["kode"]):
         ak = len(x.get("aksi_korporasi") or [])
@@ -162,6 +169,7 @@ def sektor_page(sektor, emiten_sektor):
     body = f"""<p class="crumb"><a href="/">Ringkasan</a> / Sektor {e(sektor)}</p>
 <h1>Emiten sektor {e(sektor)}</h1>
 <p class="intro">{e(ringkas)}</p>
+<p>{e(konteks)}</p>
 <div class="table-wrap"><table class="board"><thead><tr>
   <th scope="col">Emiten</th><th scope="col" class="num">Aksi korporasi</th><th scope="col" class="num">Perubahan manajemen</th><th scope="col">Status data</th>
 </tr></thead><tbody>{''.join(baris)}</tbody></table></div>"""
@@ -214,6 +222,76 @@ def terkait(d, semua):
     return f'<section class="related"><h2>Emiten lain di sektor {e(d["sektor"])}</h2><p>{links}</p><p><a href="/sektor/{slug_sektor(d["sektor"])}/">Lihat semua emiten sektor {e(d["sektor"])}</a></p></section>'
 
 
+def kosong(d):
+    return not (d.get("aksi_korporasi") or d.get("perubahan_manajemen") or d.get("laporan_keuangan"))
+
+
+PANDUAN_INDEX = f"""<div class="prose">
+<h1>Panduan membaca Cek Saham</h1>
+<p>Halaman ini menjelaskan cara membaca data di Cek Saham: apa arti setiap istilah, cara membaca laporan keuangan, dan dari mana data berasal.</p>
+<ul>
+<li><a href="/panduan/cara-membaca-laporan-keuangan/">Cara membaca laporan keuangan</a></li>
+<li><a href="/panduan/glosarium/">Glosarium istilah</a></li>
+<li><a href="/panduan/metode-data/">Dari mana data berasal</a></li>
+</ul>
+</div>"""
+
+PANDUAN_LAPORAN = """<div class="prose">
+<h1>Cara membaca laporan keuangan</h1>
+<p>Laporan keuangan perusahaan terbuka dibuat setiap kuartal dan memuat tiga hal utama. Neraca menunjukkan apa yang dimiliki perusahaan (aset) dan apa yang harus dibayar (liabilitas). Laporan laba rugi menunjukkan pendapatan, beban, dan laba atau rugi. Laporan arus kas menunjukkan uang yang masuk dan keluar.</p>
+<h2>Angka yang paling sering dibahas</h2>
+<ul>
+<li><strong>Pendapatan:</strong> penjualan atau pendapatan usaha selama periode itu. Bank menyebutnya pendapatan bunga.</li>
+<li><strong>Beban usaha:</strong> biaya untuk menjalankan usaha, seperti gaji, pemasaran, dan administrasi. Beban pokok penjualan tidak termasuk di sini.</li>
+<li><strong>Laba bersih:</strong> sisa pendapatan setelah semua beban dan pajak. Cek Saham menampilkan bagian yang menjadi milik pemilik perusahaan induk.</li>
+<li><strong>Total aset dan liabilitas:</strong> ukuran besarnya perusahaan dan seberapa banyak utangnya.</li>
+</ul>
+<h2>Cara membandingkan</h2>
+<p>Angka di Cek Saham selalu dibandingkan dengan periode yang sama tahun lalu, atau dengan akhir tahun buku sebelumnya untuk neraca. Perubahan persentase membantu melihat arah, tetapi tidak cukup untuk menilai kesehatan perusahaan. Lihat juga satuan yang tertulis di laporan, karena ada yang dalam juta rupiah, ribuan, atau dolar AS.</p>
+<h2>Yang perlu diingat</h2>
+<ul>
+<li>Laporan kuartal belum tentu sudah diaudit. Lihat keterangan audit di setiap halaman emiten.</li>
+<li>Satu laporan tidak menceritakan seluruh cerita. Bandingkan beberapa periode bila memungkinkan.</li>
+<li>Cek Saham tidak memberi rekomendasi beli atau jual. Keputusan tetap ada di tangan Anda.</li>
+</ul>
+</div>"""
+
+PANDUAN_GLOSARIUM = """<div class="prose">
+<h1>Glosarium istilah</h1>
+<dl>
+<dt><strong>Aksi korporasi</strong></dt><dd>Keputusan perusahaan yang berdampak pada pemegangnya saham, misalnya dividen, buyback, akuisisi, atau penambahan modal.</dd>
+<dt><strong>Buyback</strong></dt><dd>Pembelian kembali saham sendiri oleh perusahaan, sehingga jumlah saham yang beredar berkurang.</dd>
+<dt><strong>Dividen</strong></dt><dd>Pembagian sebagian laba kepada pemegang saham, biasanya dalam rupiah per saham.</dd>
+<dt><strong>Dividen interim</strong></dt><dd>Dividen yang dibagikan di tengah tahun buku, sebelum laporan tahunan disahkan.</dd>
+<dt><strong>Right issue (PMHMETD)</strong></dt><dd>Penambahan modal dengan memberi hak kepada pemegang saham lama untuk membeli saham baru terlebih dahulu.</dd>
+<dt><strong>RUPS / RUPST / RUPSLB</strong></dt><dd>Rapat Umum Pemegang Saham. RUPST adalah rapat tahunan, RUPSLB adalah rapat luar biasa untuk keputusan khusus.</dd>
+<dt><strong>Cum date dan ex date</strong></dt><dd>Tanggal penentuan siapa yang berhak menerima dividen. Membeli saham sebelum cum date berarti berhak atas dividen.</dd>
+<dt><strong>Transaksi material</strong></dt><dd>Transaksi yang nilainya cukup besar sehingga wajib diumumkan kepada publik.</dd>
+<dt><strong>Perubahan manajemen</strong></dt><dd>Pengangkatan, pengunduran diri, atau pemberhentian direksi dan komisaris.</dd>
+<dt><strong>Komisaris utama</strong></dt><dd>Pimpinan dewan komisaris, yang mengawasi jalannya perusahaan.</dd>
+<dt><strong>Direksi</strong></dt><dd>Pengurus yang menjalankan operasi harian perusahaan. Direktur utama adalah pimpinannya.</dd>
+<dt><strong>Laba yang dapat diatribusikan ke entitas induk</strong></dt><dd>Bagian laba yang menjadi milik pemegang saham perusahaan induk, setelah dikurangi bagian pemegang saham minoritas di anak usaha.</dd>
+<dt><strong>BUMN</strong></dt><dd>Badan Usaha Milik Negara. Sebagian emiten di Cek Saham termasuk BUMN atau anak usahanya.</dd>
+</dl>
+</div>"""
+
+PANDUAN_METODE = f"""<div class="prose">
+<h1>Dari mana data berasal</h1>
+<p>Cek Saham mengambil data dari situs resmi masing-masing perusahaan, termasuk halaman hubungan investor, laporan keuangan, dan ringkasan risalah RUPS. Setiap entri menautkan dokumen aslinya beserta tanggal aksesnya.</p>
+<h2>Yang kami lakukan</h2>
+<ul>
+<li>Setiap angka dicocokkan dengan teks dokumen sumbernya sebelum ditayangkan.</li>
+<li>Entri yang hanya berupa simpulan ditandai di ringkasannya.</li>
+<li>Data diperbarui setiap minggu. Kalau ada dokumen baru, kami tinjau sebelum tayang.</li>
+</ul>
+<h2>Yang tidak kami lakukan</h2>
+<ul>
+<li>Tidak menembus pemblokiran situs. Ketika situs sebuah perusahaan tidak dapat dibaca, emitennya ditandai dan datanya belum tersedia.</li>
+<li>Tidak mengambil data harga saham, karena itu memerlukan lisensi terpisah.</li>
+</ul>
+<p>Menemukan kesalahan? Kirim koreksi ke <a href="mailto:info@ceksaham.live">info@ceksaham.live</a>.</p>
+</div>"""
+
 def emiten_page(d, semua=()):
     kode, lk = d["kode"], d.get("laporan_keuangan")
     blocked = d.get("status_data") == "tidak_dapat_diakses" or d.get("situs_diblokir")
@@ -226,7 +304,7 @@ def emiten_page(d, semua=()):
 
     def sec(key, cls, title, empty):
         arr = d.get(key) or []
-        inner = entries(arr, key, cls) if arr else f'<p class="empty">{"Tidak dapat diakses." if blocked else empty}</p>'
+        inner = entries(arr, key, cls) if arr else f'<p class="empty">{"Situs resmi tidak dapat diakses." if blocked else empty}</p>'
         return f'<section class="section s-{cls.split("-")[1]}"><h2>{title}</h2>{inner}</section>'
 
     if lk:
@@ -266,7 +344,8 @@ def emiten_page(d, semua=()):
     bagian.append(f"{n_ak} aksi korporasi dan {n_mn} perubahan manajemen sejak Januari 2026")
     desc = f"{d.get('nama')} ({kode}): " + ", ".join(bagian) + ". Ringkasan dari situs resmi emiten beserta sumbernya."
     title = f"{kode} {d.get('nama')}: aksi korporasi, laporan keuangan, manajemen | Cek Saham"
-    return page(title, desc, f"/emiten/{kode.lower()}/", body)
+    robots = '<meta name="robots" content="noindex,follow">' if kosong(d) else ""
+    return page(title, desc, f"/emiten/{kode.lower()}/", body, robots=robots)
 
 
 TENTANG = f"""<div class="prose">
@@ -339,7 +418,8 @@ def main():
         out = DOCS / "emiten" / d["kode"].lower() / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(emiten_page(d, data["emiten"]), encoding="utf-8")
-        urls.append(f"{SITE}/emiten/{d['kode'].lower()}/")
+        if not kosong(d):
+            urls.append(f"{SITE}/emiten/{d['kode'].lower()}/")
     for slug, title, desc, body in (
         ("tentang", "Tentang Cek Saham", "Apa itu Cek Saham, dari mana datanya, dan bagaimana mengirim koreksi.", TENTANG),
         ("kebijakan-privasi", "Kebijakan privasi | Cek Saham", "Data yang dikumpulkan ceksaham.live, penggunaan cookie Google Analytics dan iklan, serta hak Anda.", PRIVASI),
@@ -347,6 +427,16 @@ def main():
         out = DOCS / slug / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(page(title, desc, f"/{slug}/", body), encoding="utf-8")
+    for slug, title, desc, body in (
+        ("panduan", "Panduan membaca Cek Saham", "Cara membaca laporan keuangan, glosarium istilah pasar modal, dan dari mana data Cek Saham berasal.", PANDUAN_INDEX),
+        ("panduan/cara-membaca-laporan-keuangan", "Cara membaca laporan keuangan | Cek Saham", "Panduan singkat membaca neraca, laba rugi, dan angka yang paling sering dibahas.", PANDUAN_LAPORAN),
+        ("panduan/glosarium", "Glosarium istilah pasar modal | Cek Saham", "Arti istilah seperti aksi korporasi, buyback, dividen, dan RUPS.", PANDUAN_GLOSARIUM),
+        ("panduan/metode-data", "Dari mana data Cek Saham berasal", "Sumber data, cara pencocokan, dan batasan data di Cek Saham.", PANDUAN_METODE),
+    ):
+        out = DOCS / slug / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(page(title, desc, f"/{slug}/", body), encoding="utf-8")
+        urls.append(f"{SITE}/{slug}/")
     sektor_set = sorted({x["sektor"] for x in data["emiten"] if x.get("sektor")})
     for sek in sektor_set:
         out = DOCS / "sektor" / slug_sektor(sek) / "index.html"
