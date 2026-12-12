@@ -68,8 +68,8 @@ const sources = (arr) => !arr || !arr.length ? "" :
 function statusNote(e) {
   if (e.status_data === "lengkap") return "";
   const msg = {
-    sebagian: e.situs_diblokir ? "Situs resmi emiten ini tidak dapat dibaca otomatis, jadi aksi korporasi dan perubahan manajemen belum tersedia." : "Data emiten ini belum lengkap.",
-    tidak_dapat_diakses: "Situs resmi emiten ini tidak dapat dibaca otomatis saat pengumpulan data.",
+    sebagian: e.situs_diblokir ? "Dokumen di situs resmi emiten ini belum dapat kami rangkum, jadi aksi korporasi dan perubahan manajemen belum tersedia." : "Data emiten ini belum lengkap.",
+    tidak_dapat_diakses: "Dokumen di situs resmi emiten ini belum dapat kami rangkum.",
     belum_dikumpulkan: "Data emiten ini belum dikumpulkan.",
   }[e.status_data] || "";
   return `<p class="notice">${esc(msg)}${e.catatan ? " " + esc(e.catatan) : ""}</p>`;

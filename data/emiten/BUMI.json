@@ -4,7 +4,7 @@
   "sektor": "Batu bara",
   "situs_resmi": "https://www.bumiresources.com/en/investor-relations",
   "status_data": "sebagian",
-  "catatan": "Laporan keuangan 30 September 2026 tidak tercantum di situs. Keputusan RUPS 2026 (termasuk ada/tidaknya dividen tahun buku 2025) tidak dapat diverifikasi.",
+  "catatan": "Laporan keuangan 30 September 2026 tidak tercantum di situs. Data keuangan di bawah diambil dari ikhtisar laporan keuangan 31 Maret 2026 (tidak diaudit) yang dimuat dalam Informasi Tambahan obligasi Tahap V. Keputusan RUPS 2026 (termasuk ada/tidaknya dividen tahun buku 2025) tidak dapat diverifikasi.",
   "aksi_korporasi": [
     {
       "tanggal": "2026-01-23",
@@ -56,10 +56,10 @@
       "tanggal": "2026-06-29",
       "jenis": "Divestasi",
       "judul": "Pengalihan saham Citra Palu Mineral ke anak usaha Bumi Resources Minerals",
-      "ringkasan": "Siaran pers 29 Juni 2026 berjudul 'Bumi Resources Divests Stake in Citra Palu Mineral to Subsidiary Bumi Resources Minerals'. Isi siaran pers (nilai dan porsi saham) tidak dapat dibaca karena unduhan dilindungi reCAPTCHA; entri ini hanya berdasarkan judul yang tampil di situs.",
+      "ringkasan": "Siaran pers 29 Juni 2026 berjudul 'Bumi Resources Divests Stake in Citra Palu Mineral to Subsidiary Bumi Resources Minerals'. Isi siaran pers (nilai dan porsi saham) belum dapat diakses; entri ini hanya berdasarkan judul yang tampil di situs.",
       "sumber": [
         {
-          "judul": "Halaman Press Release BUMI (daftar judul; berkas unduhan dilindungi reCAPTCHA)",
+          "judul": "Halaman Press Release BUMI (daftar judul; berkas unduhan belum dapat diakses)",
           "url": "https://www.bumiresources.com/en/media/press-release",
           "diakses": "2026-11-23"
         }
@@ -101,7 +101,7 @@
       "laba_bersih": "Laba periode berjalan yang dapat diatribusikan kepada pemilik entitas induk",
       "liabilitas": "Jumlah liabilitas"
     },
-    "catatan": "Bukan laporan keuangan lengkap: angka diambil dari Ikhtisar Data Keuangan Penting dalam Informasi Tambahan obligasi Tahap V (perbaikan 21 Mei 2026). Laporan keuangan Juni 2026 belum dapat diakses; laporan September 2026 belum tercantum. Laba periode berjalan total (termasuk kepentingan nonpengendali) USD41.090.908 vs USD30.068.049.",
+    "catatan": "Bukan laporan keuangan lengkap: angka diambil dari Ikhtisar Data Keuangan Penting dalam Informasi Tambahan obligasi Tahap V (perbaikan 21 Mei 2026). Laporan keuangan Juni 2026 tercantum di situs tetapi belum dapat diakses; laporan September 2026 belum tercantum. Laba periode berjalan total (termasuk kepentingan nonpengendali) USD41.090.908 vs USD30.068.049.",
     "sumber": [
       {
         "judul": "Perbaikan atas Informasi Tambahan Ringkas PUB Obligasi I BUMI Tahap V Tahun 2026 (21 Mei 2026)",
@@ -116,7 +116,7 @@
       "jenis": "Pengangkatan",
       "nama": "Donny Iskandar Maramis",
       "jabatan": "Direktur",
-      "ringkasan": "Tercantum sebagai Direktur di profil Direksi situs BUMI, padahal belum ada dalam susunan pengurus di Informasi Tambahan 21 Mei 2026. Profilnya menyebut ia bergabung sebagai Chief Financial Officer pada 1 Februari 2026. Tanggal 22 Juni 2026 dipakai sebagai tanggal RUPS: pada tanggal itu situs BUMI memuat siaran pers 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' dan ringkasan risalah RUPST/RUPSLB 2026. Tanggal keputusan yang pasti tidak dapat diverifikasi karena kedua dokumen itu dilindungi reCAPTCHA.",
+      "ringkasan": "Tercantum sebagai Direktur di profil Direksi situs BUMI, padahal belum ada dalam susunan pengurus di Informasi Tambahan 21 Mei 2026. Profilnya menyebut ia bergabung sebagai Chief Financial Officer pada 1 Februari 2026. Tanggal 22 Juni 2026 dipakai sebagai tanggal RUPS: pada tanggal itu situs BUMI memuat siaran pers 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' dan ringkasan risalah RUPST/RUPSLB 2026. Tanggal keputusan yang pasti tidak dapat diverifikasi karena kedua dokumen itu belum dapat diakses.",
       "sumber": [
         {
           "judul": "Profil Direksi di situs BUMI",
@@ -129,12 +129,12 @@
           "diakses": "2026-11-23"
         },
         {
-          "judul": "Halaman Press Release BUMI: 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' (22 Juni 2026; berkas dilindungi reCAPTCHA)",
+          "judul": "Halaman Press Release BUMI: 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' (22 Juni 2026; berkas belum dapat diakses)",
           "url": "https://www.bumiresources.com/en/media/press-release",
           "diakses": "2026-11-23"
         },
         {
-          "judul": "Halaman Media/GMS BUMI: Summary Minutes of AGMS dan EGMS Bumi Resources 2026 (22 Juni 2026; berkas dilindungi reCAPTCHA)",
+          "judul": "Halaman Media/GMS BUMI: Summary Minutes of AGMS dan EGMS Bumi Resources 2026 (22 Juni 2026; berkas belum dapat diakses)",
           "url": "https://www.bumiresources.com/en/media#rups",
           "diakses": "2026-11-23"
         }
@@ -145,7 +145,7 @@
       "jenis": "Tidak menjabat lagi",
       "nama": "Kanaka Puradiredja",
       "jabatan": "Komisaris Independen",
-      "ringkasan": "Masih tercantum dalam susunan Dewan Komisaris di Informasi Tambahan 21 Mei 2026, tetapi tidak lagi ada di profil Dewan Komisaris situs BUMI. Tanggal 22 Juni 2026 dipakai sebagai tanggal RUPS: pada tanggal itu situs BUMI memuat siaran pers 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' dan ringkasan risalah RUPST/RUPSLB 2026. Tanggal keputusan yang pasti tidak dapat diverifikasi karena kedua dokumen itu dilindungi reCAPTCHA.",
+      "ringkasan": "Masih tercantum dalam susunan Dewan Komisaris di Informasi Tambahan 21 Mei 2026, tetapi tidak lagi ada di profil Dewan Komisaris situs BUMI. Tanggal 22 Juni 2026 dipakai sebagai tanggal RUPS: pada tanggal itu situs BUMI memuat siaran pers 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' dan ringkasan risalah RUPST/RUPSLB 2026. Tanggal keputusan yang pasti tidak dapat diverifikasi karena kedua dokumen itu belum dapat diakses.",
       "sumber": [
         {
           "judul": "Profil Dewan Komisaris di situs BUMI",
@@ -158,12 +158,12 @@
           "diakses": "2026-11-23"
         },
         {
-          "judul": "Halaman Press Release BUMI: 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' (22 Juni 2026; berkas dilindungi reCAPTCHA)",
+          "judul": "Halaman Press Release BUMI: 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' (22 Juni 2026; berkas belum dapat diakses)",
           "url": "https://www.bumiresources.com/en/media/press-release",
           "diakses": "2026-11-23"
         },
         {
-          "judul": "Halaman Media/GMS BUMI: Summary Minutes of AGMS dan EGMS Bumi Resources 2026 (22 Juni 2026; berkas dilindungi reCAPTCHA)",
+          "judul": "Halaman Media/GMS BUMI: Summary Minutes of AGMS dan EGMS Bumi Resources 2026 (22 Juni 2026; berkas belum dapat diakses)",
           "url": "https://www.bumiresources.com/en/media#rups",
           "diakses": "2026-11-23"
         }
@@ -174,7 +174,7 @@
       "jenis": "Tidak menjabat lagi",
       "nama": "Thomas Myer Kearney",
       "jabatan": "Komisaris",
-      "ringkasan": "Masih tercantum dalam susunan Dewan Komisaris di Informasi Tambahan 21 Mei 2026, tetapi tidak lagi ada di profil Dewan Komisaris situs BUMI. Tanggal 22 Juni 2026 dipakai sebagai tanggal RUPS: pada tanggal itu situs BUMI memuat siaran pers 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' dan ringkasan risalah RUPST/RUPSLB 2026. Tanggal keputusan yang pasti tidak dapat diverifikasi karena kedua dokumen itu dilindungi reCAPTCHA.",
+      "ringkasan": "Masih tercantum dalam susunan Dewan Komisaris di Informasi Tambahan 21 Mei 2026, tetapi tidak lagi ada di profil Dewan Komisaris situs BUMI. Tanggal 22 Juni 2026 dipakai sebagai tanggal RUPS: pada tanggal itu situs BUMI memuat siaran pers 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' dan ringkasan risalah RUPST/RUPSLB 2026. Tanggal keputusan yang pasti tidak dapat diverifikasi karena kedua dokumen itu belum dapat diakses.",
       "sumber": [
         {
           "judul": "Profil Dewan Komisaris di situs BUMI",
@@ -187,12 +187,12 @@
           "diakses": "2026-11-23"
         },
         {
-          "judul": "Halaman Press Release BUMI: 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' (22 Juni 2026; berkas dilindungi reCAPTCHA)",
+          "judul": "Halaman Press Release BUMI: 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' (22 Juni 2026; berkas belum dapat diakses)",
           "url": "https://www.bumiresources.com/en/media/press-release",
           "diakses": "2026-11-23"
         },
         {
-          "judul": "Halaman Media/GMS BUMI: Summary Minutes of AGMS dan EGMS Bumi Resources 2026 (22 Juni 2026; berkas dilindungi reCAPTCHA)",
+          "judul": "Halaman Media/GMS BUMI: Summary Minutes of AGMS dan EGMS Bumi Resources 2026 (22 Juni 2026; berkas belum dapat diakses)",
           "url": "https://www.bumiresources.com/en/media#rups",
           "diakses": "2026-11-23"
         }
@@ -203,7 +203,7 @@
       "jenis": "Perubahan jabatan",
       "nama": "Anton Setianto Soedarsono",
       "jabatan": "Komisaris (sebelumnya Komisaris Independen)",
-      "ringkasan": "Di Informasi Tambahan 21 Mei 2026 tercatat sebagai Komisaris Independen; di profil situs saat ini tercatat sebagai Komisaris. Tanggal 22 Juni 2026 dipakai sebagai tanggal RUPS: pada tanggal itu situs BUMI memuat siaran pers 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' dan ringkasan risalah RUPST/RUPSLB 2026. Tanggal keputusan yang pasti tidak dapat diverifikasi karena kedua dokumen itu dilindungi reCAPTCHA.",
+      "ringkasan": "Di Informasi Tambahan 21 Mei 2026 tercatat sebagai Komisaris Independen; di profil situs saat ini tercatat sebagai Komisaris. Tanggal 22 Juni 2026 dipakai sebagai tanggal RUPS: pada tanggal itu situs BUMI memuat siaran pers 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' dan ringkasan risalah RUPST/RUPSLB 2026. Tanggal keputusan yang pasti tidak dapat diverifikasi karena kedua dokumen itu belum dapat diakses.",
       "sumber": [
         {
           "judul": "Profil Dewan Komisaris di situs BUMI",
@@ -216,12 +216,12 @@
           "diakses": "2026-11-23"
         },
         {
-          "judul": "Halaman Press Release BUMI: 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' (22 Juni 2026; berkas dilindungi reCAPTCHA)",
+          "judul": "Halaman Press Release BUMI: 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' (22 Juni 2026; berkas belum dapat diakses)",
           "url": "https://www.bumiresources.com/en/media/press-release",
           "diakses": "2026-11-23"
         },
         {
-          "judul": "Halaman Media/GMS BUMI: Summary Minutes of AGMS dan EGMS Bumi Resources 2026 (22 Juni 2026; berkas dilindungi reCAPTCHA)",
+          "judul": "Halaman Media/GMS BUMI: Summary Minutes of AGMS dan EGMS Bumi Resources 2026 (22 Juni 2026; berkas belum dapat diakses)",
           "url": "https://www.bumiresources.com/en/media#rups",
           "diakses": "2026-11-23"
         }
@@ -232,7 +232,7 @@
       "jenis": "Susunan baru",
       "nama": "Dewan Komisaris dan Direksi",
       "jabatan": "Seluruh pengurus",
-      "ringkasan": "Menurut profil di situs per 23 November 2026: Presiden Komisaris (merangkap Komisaris Independen) Sharif Cicip Sutardjo; Presiden Direktur Adika Nuraga Bakrie; Wakil Presiden Direktur Agoes Projosasmito. Direksi berjumlah 13 orang dan Dewan Komisaris 5 orang. Tanggal 22 Juni 2026 dipakai sebagai tanggal RUPS: pada tanggal itu situs BUMI memuat siaran pers 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' dan ringkasan risalah RUPST/RUPSLB 2026. Tanggal keputusan yang pasti tidak dapat diverifikasi karena kedua dokumen itu dilindungi reCAPTCHA.",
+      "ringkasan": "Menurut profil di situs per 23 November 2026: Presiden Komisaris (merangkap Komisaris Independen) Sharif Cicip Sutardjo; Presiden Direktur Adika Nuraga Bakrie; Wakil Presiden Direktur Agoes Projosasmito. Direksi berjumlah 13 orang dan Dewan Komisaris 5 orang. Tanggal 22 Juni 2026 dipakai sebagai tanggal RUPS: pada tanggal itu situs BUMI memuat siaran pers 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' dan ringkasan risalah RUPST/RUPSLB 2026. Tanggal keputusan yang pasti tidak dapat diverifikasi karena kedua dokumen itu belum dapat diakses.",
       "sumber": [
         {
           "judul": "Profil Direksi di situs BUMI",
@@ -245,12 +245,12 @@
           "diakses": "2026-11-23"
         },
         {
-          "judul": "Halaman Press Release BUMI: 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' (22 Juni 2026; berkas dilindungi reCAPTCHA)",
+          "judul": "Halaman Press Release BUMI: 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' (22 Juni 2026; berkas belum dapat diakses)",
           "url": "https://www.bumiresources.com/en/media/press-release",
           "diakses": "2026-11-23"
         },
         {
-          "judul": "Halaman Media/GMS BUMI: Summary Minutes of AGMS dan EGMS Bumi Resources 2026 (22 Juni 2026; berkas dilindungi reCAPTCHA)",
+          "judul": "Halaman Media/GMS BUMI: Summary Minutes of AGMS dan EGMS Bumi Resources 2026 (22 Juni 2026; berkas belum dapat diakses)",
           "url": "https://www.bumiresources.com/en/media#rups",
           "diakses": "2026-11-23"
         }

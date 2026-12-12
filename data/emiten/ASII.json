@@ -4,7 +4,7 @@
   "sektor": "Holding",
   "situs_resmi": "https://www.astra.co.id/investor-relations",
   "status_data": "lengkap",
-  "catatan": "Rincian tender offer Astra Otoparts diambil dari siaran pers dan presentasi hasil 9M 2026 di situs resmi. Total saham hasil buyback per periode diambil dari keterbukaan MSOP (10 Juni dan 15 Juli 2026).",
+  "catatan": "Beberapa keterbukaan 2026 (laporan hasil buyback 26 Februari dan 15 Juni 2026, penghentian buyback, dan penawaran tender sukarela 31 Agustus 2026) belum dapat diringkas isinya. Rincian tender offer Astra Otoparts diambil dari siaran pers dan presentasi hasil 9M 2026 di situs resmi. Total saham hasil buyback per periode diambil dari keterbukaan MSOP (10 Juni dan 15 Juli 2026). URL laporan keuangan 30 September 2026 mengikuti pola nama file laporan Maret 2026 di r2.astra.co.id.",
   "aksi_korporasi": [
     {
       "tanggal": "2026-01-15",
@@ -61,7 +61,7 @@
       "judul": "Penawaran tender sukarela hingga 4,95% saham Astra Otoparts",
       "ringkasan": "Astra menawar maksimal 4,95% saham Astra Otoparts pada Rp3.600 per saham (nilai maksimal sekitar Rp858 miliar), masa penawaran 13 Oktober sampai 11 November 2026. Jika terpenuhi, kepemilikan naik dari 80% menjadi 84,95%. Hasil akhir tender belum ditemukan di situs.",
       "sumber": [
-        {"judul": "Laporan Informasi atau Fakta Material - Pengajuan tawaran untuk membeli efek perusahaan terbuka, 31 Agustus 2026 (PDF pindaian)", "url": "https://r2.astra.co.id/files/5/ASII%20-%20Penawaran%20Tender%20Sukarela.pdf", "diakses": "2026-11-23"},
+        {"judul": "Laporan Informasi atau Fakta Material - Pengajuan tawaran untuk membeli efek perusahaan terbuka, 31 Agustus 2026", "url": "https://r2.astra.co.id/files/5/ASII%20-%20Penawaran%20Tender%20Sukarela.pdf", "diakses": "2026-11-23"},
         {"judul": "Siaran pers Astra, 28 Oktober 2026 (Laporan Keuangan Kuartal III 2026)", "url": "https://www.astra.co.id/press-release/28-oktober-2026-pt-astra-international-tbk-perseroan-atau-astra-laporan-keuangan-kuartal-iii-tahun-2026", "diakses": "2026-11-23"},
         {"judul": "9M 2026 Results Presentation", "url": "https://r2.astra.co.id/financial-reports/9M26%20AI%20Business%20Update.pdf", "diakses": "2026-11-23"}
       ]

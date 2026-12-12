@@ -195,7 +195,7 @@
    "sektor": "Batu bara",
    "situs_resmi": "https://www.bumiresources.com/en/investor-relations",
    "status_data": "sebagian",
-   "catatan": "Laporan keuangan 30 September 2026 tidak tercantum di situs. Keputusan RUPS 2026 (termasuk ada/tidaknya dividen tahun buku 2025) tidak dapat diverifikasi.",
+   "catatan": "Laporan keuangan 30 September 2026 tidak tercantum di situs. Data keuangan di bawah diambil dari ikhtisar laporan keuangan 31 Maret 2026 (tidak diaudit) yang dimuat dalam Informasi Tambahan obligasi Tahap V. Keputusan RUPS 2026 (termasuk ada/tidaknya dividen tahun buku 2025) tidak dapat diverifikasi.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-01-23",
@@ -247,10 +247,10 @@
      "tanggal": "2026-06-29",
      "jenis": "Divestasi",
      "judul": "Pengalihan saham Citra Palu Mineral ke anak usaha Bumi Resources Minerals",
-     "ringkasan": "Siaran pers 29 Juni 2026 berjudul 'Bumi Resources Divests Stake in Citra Palu Mineral to Subsidiary Bumi Resources Minerals'. Isi siaran pers (nilai dan porsi saham) tidak dapat dibaca karena unduhan dilindungi reCAPTCHA; entri ini hanya berdasarkan judul yang tampil di situs.",
+     "ringkasan": "Siaran pers 29 Juni 2026 berjudul 'Bumi Resources Divests Stake in Citra Palu Mineral to Subsidiary Bumi Resources Minerals'. Isi siaran pers (nilai dan porsi saham) belum dapat diakses; entri ini hanya berdasarkan judul yang tampil di situs.",
      "sumber": [
       {
-       "judul": "Halaman Press Release BUMI (daftar judul; berkas unduhan dilindungi reCAPTCHA)",
+       "judul": "Halaman Press Release BUMI (daftar judul; berkas unduhan belum dapat diakses)",
        "url": "https://www.bumiresources.com/en/media/press-release",
        "diakses": "2026-11-23"
       }
@@ -292,7 +292,7 @@
      "laba_bersih": "Laba periode berjalan yang dapat diatribusikan kepada pemilik entitas induk",
      "liabilitas": "Jumlah liabilitas"
     },
-    "catatan": "Bukan laporan keuangan lengkap: angka diambil dari Ikhtisar Data Keuangan Penting dalam Informasi Tambahan obligasi Tahap V (perbaikan 21 Mei 2026). Laporan keuangan Juni 2026 belum dapat diakses; laporan September 2026 belum tercantum. Laba periode berjalan total (termasuk kepentingan nonpengendali) USD41.090.908 vs USD30.068.049.",
+    "catatan": "Bukan laporan keuangan lengkap: angka diambil dari Ikhtisar Data Keuangan Penting dalam Informasi Tambahan obligasi Tahap V (perbaikan 21 Mei 2026). Laporan keuangan Juni 2026 tercantum di situs tetapi belum dapat diakses; laporan September 2026 belum tercantum. Laba periode berjalan total (termasuk kepentingan nonpengendali) USD41.090.908 vs USD30.068.049.",
     "sumber": [
      {
       "judul": "Perbaikan atas Informasi Tambahan Ringkas PUB Obligasi I BUMI Tahap V Tahun 2026 (21 Mei 2026)",
@@ -307,7 +307,7 @@
      "jenis": "Pengangkatan",
      "nama": "Donny Iskandar Maramis",
      "jabatan": "Direktur",
-     "ringkasan": "Tercantum sebagai Direktur di profil Direksi situs BUMI, padahal belum ada dalam susunan pengurus di Informasi Tambahan 21 Mei 2026. Profilnya menyebut ia bergabung sebagai Chief Financial Officer pada 1 Februari 2026. Tanggal 22 Juni 2026 dipakai sebagai tanggal RUPS: pada tanggal itu situs BUMI memuat siaran pers 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' dan ringkasan risalah RUPST/RUPSLB 2026. Tanggal keputusan yang pasti tidak dapat diverifikasi karena kedua dokumen itu dilindungi reCAPTCHA.",
+     "ringkasan": "Tercantum sebagai Direktur di profil Direksi situs BUMI, padahal belum ada dalam susunan pengurus di Informasi Tambahan 21 Mei 2026. Profilnya menyebut ia bergabung sebagai Chief Financial Officer pada 1 Februari 2026. Tanggal 22 Juni 2026 dipakai sebagai tanggal RUPS: pada tanggal itu situs BUMI memuat siaran pers 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' dan ringkasan risalah RUPST/RUPSLB 2026. Tanggal keputusan yang pasti tidak dapat diverifikasi karena kedua dokumen itu belum dapat diakses.",
      "sumber": [
       {
        "judul": "Profil Direksi di situs BUMI",
@@ -320,12 +320,12 @@
        "diakses": "2026-11-23"
       },
       {
-       "judul": "Halaman Press Release BUMI: 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' (22 Juni 2026; berkas dilindungi reCAPTCHA)",
+       "judul": "Halaman Press Release BUMI: 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' (22 Juni 2026; berkas belum dapat diakses)",
        "url": "https://www.bumiresources.com/en/media/press-release",
        "diakses": "2026-11-23"
       },
       {
-       "judul": "Halaman Media/GMS BUMI: Summary Minutes of AGMS dan EGMS Bumi Resources 2026 (22 Juni 2026; berkas dilindungi reCAPTCHA)",
+       "judul": "Halaman Media/GMS BUMI: Summary Minutes of AGMS dan EGMS Bumi Resources 2026 (22 Juni 2026; berkas belum dapat diakses)",
        "url": "https://www.bumiresources.com/en/media#rups",
        "diakses": "2026-11-23"
       }
@@ -336,7 +336,7 @@
      "jenis": "Tidak menjabat lagi",
      "nama": "Kanaka Puradiredja",
      "jabatan": "Komisaris Independen",
-     "ringkasan": "Masih tercantum dalam susunan Dewan Komisaris di Informasi Tambahan 21 Mei 2026, tetapi tidak lagi ada di profil Dewan Komisaris situs BUMI. Tanggal 22 Juni 2026 dipakai sebagai tanggal RUPS: pada tanggal itu situs BUMI memuat siaran pers 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' dan ringkasan risalah RUPST/RUPSLB 2026. Tanggal keputusan yang pasti tidak dapat diverifikasi karena kedua dokumen itu dilindungi reCAPTCHA.",
+     "ringkasan": "Masih tercantum dalam susunan Dewan Komisaris di Informasi Tambahan 21 Mei 2026, tetapi tidak lagi ada di profil Dewan Komisaris situs BUMI. Tanggal 22 Juni 2026 dipakai sebagai tanggal RUPS: pada tanggal itu situs BUMI memuat siaran pers 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' dan ringkasan risalah RUPST/RUPSLB 2026. Tanggal keputusan yang pasti tidak dapat diverifikasi karena kedua dokumen itu belum dapat diakses.",
      "sumber": [
       {
        "judul": "Profil Dewan Komisaris di situs BUMI",
@@ -349,12 +349,12 @@
        "diakses": "2026-11-23"
       },
       {
-       "judul": "Halaman Press Release BUMI: 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' (22 Juni 2026; berkas dilindungi reCAPTCHA)",
+       "judul": "Halaman Press Release BUMI: 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' (22 Juni 2026; berkas belum dapat diakses)",
        "url": "https://www.bumiresources.com/en/media/press-release",
        "diakses": "2026-11-23"
       },
       {
-       "judul": "Halaman Media/GMS BUMI: Summary Minutes of AGMS dan EGMS Bumi Resources 2026 (22 Juni 2026; berkas dilindungi reCAPTCHA)",
+       "judul": "Halaman Media/GMS BUMI: Summary Minutes of AGMS dan EGMS Bumi Resources 2026 (22 Juni 2026; berkas belum dapat diakses)",
        "url": "https://www.bumiresources.com/en/media#rups",
        "diakses": "2026-11-23"
       }
@@ -365,7 +365,7 @@
      "jenis": "Tidak menjabat lagi",
      "nama": "Thomas Myer Kearney",
      "jabatan": "Komisaris",
-     "ringkasan": "Masih tercantum dalam susunan Dewan Komisaris di Informasi Tambahan 21 Mei 2026, tetapi tidak lagi ada di profil Dewan Komisaris situs BUMI. Tanggal 22 Juni 2026 dipakai sebagai tanggal RUPS: pada tanggal itu situs BUMI memuat siaran pers 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' dan ringkasan risalah RUPST/RUPSLB 2026. Tanggal keputusan yang pasti tidak dapat diverifikasi karena kedua dokumen itu dilindungi reCAPTCHA.",
+     "ringkasan": "Masih tercantum dalam susunan Dewan Komisaris di Informasi Tambahan 21 Mei 2026, tetapi tidak lagi ada di profil Dewan Komisaris situs BUMI. Tanggal 22 Juni 2026 dipakai sebagai tanggal RUPS: pada tanggal itu situs BUMI memuat siaran pers 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' dan ringkasan risalah RUPST/RUPSLB 2026. Tanggal keputusan yang pasti tidak dapat diverifikasi karena kedua dokumen itu belum dapat diakses.",
      "sumber": [
       {
        "judul": "Profil Dewan Komisaris di situs BUMI",
@@ -378,12 +378,12 @@
        "diakses": "2026-11-23"
       },
       {
-       "judul": "Halaman Press Release BUMI: 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' (22 Juni 2026; berkas dilindungi reCAPTCHA)",
+       "judul": "Halaman Press Release BUMI: 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' (22 Juni 2026; berkas belum dapat diakses)",
        "url": "https://www.bumiresources.com/en/media/press-release",
        "diakses": "2026-11-23"
       },
       {
-       "judul": "Halaman Media/GMS BUMI: Summary Minutes of AGMS dan EGMS Bumi Resources 2026 (22 Juni 2026; berkas dilindungi reCAPTCHA)",
+       "judul": "Halaman Media/GMS BUMI: Summary Minutes of AGMS dan EGMS Bumi Resources 2026 (22 Juni 2026; berkas belum dapat diakses)",
        "url": "https://www.bumiresources.com/en/media#rups",
        "diakses": "2026-11-23"
       }
@@ -394,7 +394,7 @@
      "jenis": "Perubahan jabatan",
      "nama": "Anton Setianto Soedarsono",
      "jabatan": "Komisaris (sebelumnya Komisaris Independen)",
-     "ringkasan": "Di Informasi Tambahan 21 Mei 2026 tercatat sebagai Komisaris Independen; di profil situs saat ini tercatat sebagai Komisaris. Tanggal 22 Juni 2026 dipakai sebagai tanggal RUPS: pada tanggal itu situs BUMI memuat siaran pers 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' dan ringkasan risalah RUPST/RUPSLB 2026. Tanggal keputusan yang pasti tidak dapat diverifikasi karena kedua dokumen itu dilindungi reCAPTCHA.",
+     "ringkasan": "Di Informasi Tambahan 21 Mei 2026 tercatat sebagai Komisaris Independen; di profil situs saat ini tercatat sebagai Komisaris. Tanggal 22 Juni 2026 dipakai sebagai tanggal RUPS: pada tanggal itu situs BUMI memuat siaran pers 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' dan ringkasan risalah RUPST/RUPSLB 2026. Tanggal keputusan yang pasti tidak dapat diverifikasi karena kedua dokumen itu belum dapat diakses.",
      "sumber": [
       {
        "judul": "Profil Dewan Komisaris di situs BUMI",
@@ -407,12 +407,12 @@
        "diakses": "2026-11-23"
       },
       {
-       "judul": "Halaman Press Release BUMI: 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' (22 Juni 2026; berkas dilindungi reCAPTCHA)",
+       "judul": "Halaman Press Release BUMI: 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' (22 Juni 2026; berkas belum dapat diakses)",
        "url": "https://www.bumiresources.com/en/media/press-release",
        "diakses": "2026-11-23"
       },
       {
-       "judul": "Halaman Media/GMS BUMI: Summary Minutes of AGMS dan EGMS Bumi Resources 2026 (22 Juni 2026; berkas dilindungi reCAPTCHA)",
+       "judul": "Halaman Media/GMS BUMI: Summary Minutes of AGMS dan EGMS Bumi Resources 2026 (22 Juni 2026; berkas belum dapat diakses)",
        "url": "https://www.bumiresources.com/en/media#rups",
        "diakses": "2026-11-23"
       }
@@ -423,7 +423,7 @@
      "jenis": "Susunan baru",
      "nama": "Dewan Komisaris dan Direksi",
      "jabatan": "Seluruh pengurus",
-     "ringkasan": "Menurut profil di situs per 23 November 2026: Presiden Komisaris (merangkap Komisaris Independen) Sharif Cicip Sutardjo; Presiden Direktur Adika Nuraga Bakrie; Wakil Presiden Direktur Agoes Projosasmito. Direksi berjumlah 13 orang dan Dewan Komisaris 5 orang. Tanggal 22 Juni 2026 dipakai sebagai tanggal RUPS: pada tanggal itu situs BUMI memuat siaran pers 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' dan ringkasan risalah RUPST/RUPSLB 2026. Tanggal keputusan yang pasti tidak dapat diverifikasi karena kedua dokumen itu dilindungi reCAPTCHA.",
+     "ringkasan": "Menurut profil di situs per 23 November 2026: Presiden Komisaris (merangkap Komisaris Independen) Sharif Cicip Sutardjo; Presiden Direktur Adika Nuraga Bakrie; Wakil Presiden Direktur Agoes Projosasmito. Direksi berjumlah 13 orang dan Dewan Komisaris 5 orang. Tanggal 22 Juni 2026 dipakai sebagai tanggal RUPS: pada tanggal itu situs BUMI memuat siaran pers 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' dan ringkasan risalah RUPST/RUPSLB 2026. Tanggal keputusan yang pasti tidak dapat diverifikasi karena kedua dokumen itu belum dapat diakses.",
      "sumber": [
       {
        "judul": "Profil Direksi di situs BUMI",
@@ -436,12 +436,12 @@
        "diakses": "2026-11-23"
       },
       {
-       "judul": "Halaman Press Release BUMI: 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' (22 Juni 2026; berkas dilindungi reCAPTCHA)",
+       "judul": "Halaman Press Release BUMI: 'Bumi Resources Conducts Annual and Extraordinary General Meetings of Shareholders 2026' (22 Juni 2026; berkas belum dapat diakses)",
        "url": "https://www.bumiresources.com/en/media/press-release",
        "diakses": "2026-11-23"
       },
       {
-       "judul": "Halaman Media/GMS BUMI: Summary Minutes of AGMS dan EGMS Bumi Resources 2026 (22 Juni 2026; berkas dilindungi reCAPTCHA)",
+       "judul": "Halaman Media/GMS BUMI: Summary Minutes of AGMS dan EGMS Bumi Resources 2026 (22 Juni 2026; berkas belum dapat diakses)",
        "url": "https://www.bumiresources.com/en/media#rups",
        "diakses": "2026-11-23"
       }
@@ -456,7 +456,7 @@
    "sektor": "Perbankan",
    "situs_resmi": "https://www.bankmandiri.co.id/web/ir",
    "status_data": "sebagian",
-   "catatan": "Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
+   "catatan": "Laporan keuangan bersumber dari file laporan keuangan IDX.",
    "aksi_korporasi": [],
    "laporan_keuangan": {
     "periode": "30 September 2026 (9 bulan)",
@@ -496,7 +496,7 @@
     "catatan": "Format bank. Perbandingan tidak setara: pada 31 Des 2025 neraca masih memuat dana syirkah temporer Rp289,6 T, sedangkan per 30 Sep 2026 pos itu tidak ada lagi. Investasi pada entitas asosiasi juga naik dari Rp2,3 T menjadi Rp29,9 T, dan kepentingan non-pengendali turun dari Rp33,7 T menjadi Rp8,8 T. Pola ini mengindikasikan perubahan struktur grup (entitas anak syariah kemungkinan tidak lagi dikonsolidasi). Penurunan aset dan pendapatan bunga sebagian besar dipengaruhi hal ini, bukan murni kinerja.",
     "sumber": [
      {
-      "judul": "FinancialStatement-2026-III-BMRI.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "judul": "FinancialStatement-2026-III-BMRI.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX)",
       "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
       "diakses": "2026-11-23"
      }
@@ -512,7 +512,7 @@
    "sektor": "Perbankan",
    "situs_resmi": "https://www.ir-bri.com/",
    "status_data": "sebagian",
-   "catatan": "Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
+   "catatan": "Laporan keuangan bersumber dari file laporan keuangan IDX.",
    "aksi_korporasi": [],
    "laporan_keuangan": {
     "periode": "30 September 2026 (9 bulan)",
@@ -552,7 +552,7 @@
     "catatan": "Format bank: pendapatan memakai pendapatan bunga dan beban usaha memakai beban operasional, tidak termasuk beban bunga. Beban operasional lainnya cukup besar dan mencakup pos di luar umum dan administrasi; angka dijumlahkan sesuai laporan.",
     "sumber": [
      {
-      "judul": "FinancialStatement-2026-III-BBRI.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "judul": "FinancialStatement-2026-III-BBRI.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX)",
       "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
       "diakses": "2026-11-30"
      }
@@ -568,7 +568,7 @@
    "sektor": "Teknologi",
    "situs_resmi": "https://www.gotocompany.com/investor-relations",
    "status_data": "lengkap",
-   "catatan": "RUPS Tahunan 18 Juni 2026 tidak membahas pembagian dividen.",
+   "catatan": "Dokumen dari situs GoTo yang ditautkan langsung dari halaman Hubungan Investor GoTo. RUPS Tahunan 18 Juni 2026 tidak membahas pembagian dividen.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-06-18",
@@ -660,7 +660,7 @@
      "laba_bersih": "Laba/(rugi) periode berjalan yang diatribusikan kepada pemilik entitas induk",
      "liabilitas": "Jumlah liabilitas"
     },
-    "catatan": "GoTo tidak menyajikan pos 'beban usaha' tersendiri. Angka beban_usaha adalah jumlah biaya dan beban (Rp15.415.750 juta; 2025: Rp13.517.850 juta) dikurangi beban pokok pendapatan (Rp6.284.567 juta; 2025: Rp5.632.339 juta). Laba periode berjalan total Rp864.173 juta (2025: rugi Rp996.975 juta).",
+    "catatan": "GoTo tidak menyajikan pos 'beban usaha' tersendiri. Angka beban usaha adalah jumlah biaya dan beban (Rp15.415.750 juta; 2025: Rp13.517.850 juta) dikurangi beban pokok pendapatan (Rp6.284.567 juta; 2025: Rp5.632.339 juta). Laba periode berjalan total Rp864.173 juta (2025: rugi Rp996.975 juta).",
     "sumber": [
      {
       "judul": "Laporan keuangan konsolidasian interim 30 September 2026 (tidak diaudit)",
@@ -741,7 +741,7 @@
    "sektor": "Jasa tambang",
    "situs_resmi": "https://www.ptdh.co.id/investor",
    "status_data": "sebagian",
-   "catatan": "untuk entri terkait dipakai siaran pers resmi atau hanya judul dokumen. Ringkasan risalah RUPST 29 Juni 2026 tidak tercantum di situs.",
+   "catatan": "Daftar dokumen diambil dari halaman Investor ptdh.co.id. Sebagian keterbukaan informasi 2026 (DEWA 007, 011, 020, 042, 058, 068) tersedia dalam bentuk gambar tanpa teks, sehingga isinya belum dapat diringkas; untuk entri terkait dipakai siaran pers resmi atau hanya judul dokumen. Ringkasan risalah RUPST 29 Juni 2026 tidak tercantum di situs. Siaran pers menyebut RUPST 'menyetujui susunan Dewan Komisaris dan Direksi', tetapi tanpa rincian nama, sehingga perubahan pengurus tidak dapat dipastikan. Keterbukaan 2 Oktober 2026 menyangkut perubahan Komite Audit, bukan Direksi/Dewan Komisaris .",
    "aksi_korporasi": [
     {
      "tanggal": "2026-01-19",
@@ -765,7 +765,7 @@
      "tanggal": "2026-02-06",
      "jenis": "Lainnya",
      "judul": "Amandemen perjanjian penyelesaian utang dengan PT Madhani Talatah Nusantara dan PT Andhesti Tungkas Pratama",
-     "ringkasan": "Keterbukaan informasi 6 Februari 2026 tentang amandemen perjanjian penyelesaian utang dengan kedua pihak tersebut. Isi dokumen berupa pindaian yang tidak dapat diekstrak, sehingga rinciannya tidak dicatat.",
+     "ringkasan": "Keterbukaan informasi 6 Februari 2026 tentang amandemen perjanjian penyelesaian utang dengan kedua pihak tersebut. Isi dokumen tersedia dalam bentuk gambar tanpa teks, sehingga rinciannya tidak dicatat.",
      "sumber": [
       {
        "judul": "Keterbukaan informasi DEWA 011 - Informasi Amandemen Perjanjian Penyelesaian (6 Februari 2026)",
@@ -778,7 +778,7 @@
      "tanggal": "2026-02-13",
      "jenis": "Buyback",
      "judul": "Pengakhiran program pembelian kembali saham",
-     "ringkasan": "Sepanjang Januari sampai Februari 2026 DEWA rutin melaporkan hasil buyback, lalu pada 13 Februari 2026 menerbitkan keterbukaan 'Pengakhiran Pembelian Kembali'. Jumlah saham dan dana yang terpakai tidak dicatat karena dokumennya berupa pindaian.",
+     "ringkasan": "Sepanjang Januari sampai Februari 2026 DEWA rutin melaporkan hasil buyback, lalu pada 13 Februari 2026 menerbitkan keterbukaan 'Pengakhiran Pembelian Kembali'. Jumlah saham dan dana yang terpakai tidak dicatat karena dokumennya tersedia dalam bentuk gambar.",
      "sumber": [
       {
        "judul": "Keterbukaan informasi DEWA 020 - Pengakhiran Pembelian Kembali (13 Februari 2026)",
@@ -840,7 +840,7 @@
      "tanggal": "2026-10-22",
      "jenis": "Lainnya",
      "judul": "Pendirian anak usaha baru (DH Logistik)",
-     "ringkasan": "Keterbukaan informasi 22 Oktober 2026 tentang pendirian anak usaha baru; nama berkasnya menyebut DH Logistik. Isinya berupa pindaian yang tidak dapat diekstrak, sehingga modal dan kepemilikan tidak dicatat.",
+     "ringkasan": "Keterbukaan informasi 22 Oktober 2026 tentang pendirian anak usaha baru; nama berkasnya menyebut DH Logistik. Isinya tersedia dalam bentuk gambar tanpa teks, sehingga modal dan kepemilikan tidak dicatat.",
      "sumber": [
       {
        "judul": "Keterbukaan informasi DEWA 068 - KI Pendirian DH Logistik (22 Oktober 2026)",
@@ -1032,7 +1032,7 @@
    "sektor": "Logam & mineral",
    "situs_resmi": "https://www.antam.com/",
    "status_data": "sebagian",
-   "catatan": "Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
+   "catatan": "Laporan keuangan bersumber dari file laporan keuangan IDX.",
    "aksi_korporasi": [],
    "laporan_keuangan": {
     "periode": "30 September 2026 (9 bulan)",
@@ -1072,7 +1072,7 @@
     "catatan": "Beban usaha tidak termasuk beban pokok penjualan (Rp72,93 T pada 9M 2026).",
     "sumber": [
      {
-      "judul": "FinancialStatement-2026-III-ANTM.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "judul": "FinancialStatement-2026-III-ANTM.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX)",
       "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
       "diakses": "2026-11-23"
      }
@@ -1414,7 +1414,7 @@
      "laba_bersih": "Laba periode berjalan yang dapat diatribusikan kepada pemilik entitas induk",
      "liabilitas": "Jumlah liabilitas"
     },
-    "catatan": "Telkom tidak memisahkan beban pokok pendapatan dari beban usaha. Sesuai panduan, beban_usaha diisi beban umum & administrasi (5.961; 2025: 5.003) ditambah beban pemasaran (2.543; 2025: 2.378).",
+    "catatan": "Telkom tidak memisahkan beban pokok pendapatan dari beban usaha. Beban usaha diisi beban umum dan administrasi (5.961; 2025: 5.003) ditambah beban pemasaran (2.543; 2025: 2.378). Jika semua pos biaya dan beban dijumlahkan (operasi/pemeliharaan, penyusutan, karyawan, umum & administrasi, interkoneksi, pemasaran), totalnya Rp83.785 miliar (2025: Rp81.225 miliar).",
     "sumber": [
      {
       "judul": "Laporan Keuangan Konsolidasian 30 September 2026 (tidak diaudit)",
@@ -1764,7 +1764,7 @@
    "sektor": "Energi",
    "situs_resmi": "https://www.dssa.co.id/id/information-disclosure",
    "status_data": "sebagian",
-   "catatan": "Laporan keuangan 30 September 2026 belum tersedia di halaman Laporan Keuangan situs resmi saat diakses, jadi dipakai laporan 30 Juni 2026 (diaudit). RUPST 9 Juni 2026 memutuskan tidak membagikan dividen tunai: laba 2025 yang diatribusikan ke pemilik entitas induk US$230.539.143 dialokasikan ke cadangan wajib (US$100.000) dan laba ditahan.",
+   "catatan": "Laporan keuangan 30 September 2026 belum tersedia di halaman Laporan Keuangan situs resmi saat diakses, jadi dipakai laporan 30 Juni 2026 (diaudit). Dokumen 'Rencana Pelaksanaan Pengalihan Saham Hasil Pembelian Kembali Saham 2026' (31 Juli 2026) tersedia dalam bentuk gambar tanpa teks sehingga isinya belum dapat diverifikasi dan belum dicatat sebagai entri. RUPST 9 Juni 2026 memutuskan tidak membagikan dividen tunai: laba 2025 yang diatribusikan ke pemilik entitas induk US$230.539.143 dialokasikan ke cadangan wajib (US$100.000) dan laba ditahan.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-03-11",
@@ -2017,7 +2017,7 @@
    "sektor": "Holding",
    "situs_resmi": "https://www.astra.co.id/investor-relations",
    "status_data": "lengkap",
-   "catatan": "Rincian tender offer Astra Otoparts diambil dari siaran pers dan presentasi hasil 9M 2026 di situs resmi. Total saham hasil buyback per periode diambil dari keterbukaan MSOP (10 Juni dan 15 Juli 2026).",
+   "catatan": "Beberapa keterbukaan 2026 (laporan hasil buyback 26 Februari dan 15 Juni 2026, penghentian buyback, dan penawaran tender sukarela 31 Agustus 2026) belum dapat diringkas isinya. Rincian tender offer Astra Otoparts diambil dari siaran pers dan presentasi hasil 9M 2026 di situs resmi. Total saham hasil buyback per periode diambil dari keterbukaan MSOP (10 Juni dan 15 Juli 2026). URL laporan keuangan 30 September 2026 mengikuti pola nama file laporan Maret 2026 di r2.astra.co.id.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-01-15",
@@ -2111,7 +2111,7 @@
      "ringkasan": "Astra menawar maksimal 4,95% saham Astra Otoparts pada Rp3.600 per saham (nilai maksimal sekitar Rp858 miliar), masa penawaran 13 Oktober sampai 11 November 2026. Jika terpenuhi, kepemilikan naik dari 80% menjadi 84,95%. Hasil akhir tender belum ditemukan di situs.",
      "sumber": [
       {
-       "judul": "Laporan Informasi atau Fakta Material - Pengajuan tawaran untuk membeli efek perusahaan terbuka, 31 Agustus 2026 (PDF pindaian)",
+       "judul": "Laporan Informasi atau Fakta Material - Pengajuan tawaran untuk membeli efek perusahaan terbuka, 31 Agustus 2026",
        "url": "https://r2.astra.co.id/files/5/ASII%20-%20Penawaran%20Tender%20Sukarela.pdf",
        "diakses": "2026-11-23"
       },
@@ -2534,7 +2534,7 @@
    "sektor": "Properti & pariwisata",
    "situs_resmi": "https://buvagroup.com/investor-relations/",
    "status_data": "sebagian",
-   "catatan": "RUPS Tahunan 11 Juni 2026 memutuskan tidak membagikan dividen: laba bersih 2025 Rp99,75 miliar seluruhnya untuk operasional. Laporan 30 September 2026 tidak menyebut status audit di halaman judul;",
+   "catatan": "RUPS Tahunan 11 Juni 2026 memutuskan tidak membagikan dividen: laba bersih 2025 Rp99,75 miliar seluruhnya untuk operasional. Laporan 30 September 2026 tidak menyebut status audit di halaman judul; diasumsikan tidak diaudit karena tidak ada laporan auditor di dokumen.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-02-26",
@@ -2675,7 +2675,7 @@
    "sektor": "Perbankan",
    "situs_resmi": "https://www.bni.co.id/id-id/perusahaan/hubunganinvestor",
    "status_data": "sebagian",
-   "catatan": "Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
+   "catatan": "Laporan keuangan bersumber dari file laporan keuangan IDX.",
    "aksi_korporasi": [],
    "laporan_keuangan": {
     "periode": "30 September 2026 (9 bulan)",
@@ -2715,7 +2715,7 @@
     "catatan": "Format bank: pendapatan memakai pendapatan bunga dan beban usaha memakai beban operasional, tidak termasuk beban bunga. ",
     "sumber": [
      {
-      "judul": "FinancialStatement-2026-III-BBNI.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "judul": "FinancialStatement-2026-III-BBNI.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX)",
       "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
       "diakses": "2026-11-30"
      }
@@ -2731,7 +2731,7 @@
    "sektor": "Telekomunikasi",
    "situs_resmi": "https://surge.co.id/investor-relation",
    "status_data": "lengkap",
-   "catatan": "Beberapa judul di halaman Disclosure tertukar tautannya (misalnya judul 'Divestment of SISCM' menautkan ke PDF perubahan penggunaan dana dan sebaliknya); isi dicek langsung dari PDF. Keterbukaan transaksi afiliasi kecil (penjaminan SSD kepada IJE atas sewa pembiayaan KDB Tifa Rp30 miliar dan Mitsubishi HC Capital Rp20,8 miliar yang diungkap 9 Februari 2026, perjanjian pinjam pakai SSD-IJE, pembiayaan IJE dari Bank JTrust, dan addendum pinjaman pemegang saham SSD-KKD Rp8,5 miliar yang diungkap 29 Mei 2026) tidak dimasukkan sebagai aksi korporasi karena nilainya kecil atau merupakan transaksi lama. Perubahan data administrasi perusahaan (alamat, telepon) per 18 November 2026 juga tidak dimasukkan.",
+   "catatan": "Semua data diambil dari surge.co.id (menu Investor Relation: Disclosure, RUPS, Financial Report). Beberapa judul di halaman Disclosure tertukar tautannya (misalnya judul 'Divestment of SISCM' menautkan ke PDF perubahan penggunaan dana dan sebaliknya); isi dicek langsung dari PDF. Keterbukaan transaksi afiliasi kecil (penjaminan SSD kepada IJE atas sewa pembiayaan KDB Tifa Rp30 miliar dan Mitsubishi HC Capital Rp20,8 miliar yang diungkap 9 Februari 2026, perjanjian pinjam pakai SSD-IJE, pembiayaan IJE dari Bank JTrust, dan addendum pinjaman pemegang saham SSD-KKD Rp8,5 miliar yang diungkap 29 Mei 2026) tidak dimasukkan sebagai aksi korporasi karena nilainya kecil atau merupakan transaksi lama. Perubahan data administrasi perusahaan (alamat, telepon) per 18 November 2026 juga tidak dimasukkan.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-04-08",
@@ -3078,7 +3078,7 @@
    "sektor": "Logam & mineral",
    "situs_resmi": "https://timah.com/blog/general/investor-relations.html",
    "status_data": "lengkap",
-   "catatan": "Penyampaian perubahan Anggaran Dasar (Akta No. 16 tanggal 14 Januari 2026, disampaikan 13 Februari 2026) merupakan tindak lanjut RUPSLB Desember 2025 sehingga tidak dicatat sebagai aksi korporasi baru. Fasilitas pinjaman jangka pendek Bank Mandiri dengan limit Rp50 miliar (6 Juli 2026, Perseroan sebagai co-borrower MIND ID) juga tidak dimasukkan karena nilainya kecil. Dokumen laporan keuangan Q3 tidak memuat laporan auditor; status 'tidak diaudit' disimpulkan dari sifatnya sebagai laporan interim.",
+   "catatan": "Sumber dari timah.com (Information Disclosure, RUPS Tahunan Tahun Buku 2025, Financial Report). Penyampaian perubahan Anggaran Dasar (Akta No. 16 tanggal 14 Januari 2026, disampaikan 13 Februari 2026) merupakan tindak lanjut RUPSLB Desember 2025 sehingga tidak dicatat sebagai aksi korporasi baru. Fasilitas pinjaman jangka pendek Bank Mandiri dengan limit Rp50 miliar (6 Juli 2026, Perseroan sebagai co-borrower MIND ID) juga tidak dimasukkan karena nilainya kecil. Dokumen laporan keuangan Q3 tidak memuat laporan auditor; status 'tidak diaudit' disimpulkan dari sifatnya sebagai laporan interim.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-06-12",
@@ -3254,7 +3254,7 @@
    "sektor": "Logam & mineral",
    "situs_resmi": "https://www.valeindonesia.com/indonesia/investors.html",
    "status_data": "lengkap",
-   "catatan": "Laporan keuangan Perseroan disajikan sebagai 'Laporan Keuangan Interim' (bukan konsolidasian); tidak ada pemilahan laba ke kepentingan nonpengendali. Dokumen tidak memuat laporan auditor sehingga dianggap tidak diaudit. Ringkasan risalah RUPS Tahunan 2 Juni 2026 tidak ditemukan di halaman RUPS; keputusan RUPS Tahunan diambil dari siaran pers resmi Perseroan dan catatan laporan keuangan. Perubahan anggota Komite Audit (Retno Marsudi menggantikan Rudiantara, efektif 2 Juni 2026) tidak dicatat karena bukan perubahan direksi/komisaris.",
+   "catatan": "Situs IR berpindah dari vale.com/indonesia ke valeindonesia.com (halaman lama vale.com/indonesia/documents-and-reports membalas 404). Dokumen diambil dari valeindonesia.com (Documents and Reports, General Meeting of Shareholders). Laporan keuangan Perseroan disajikan sebagai 'Laporan Keuangan Interim' (bukan konsolidasian); tidak ada pemilahan laba ke kepentingan nonpengendali. Dokumen tidak memuat laporan auditor sehingga dianggap tidak diaudit. Ringkasan risalah RUPS Tahunan 2 Juni 2026 tidak ditemukan di halaman RUPS; keputusan RUPS Tahunan diambil dari siaran pers resmi Perseroan dan catatan laporan keuangan. Perubahan anggota Komite Audit (Retno Marsudi menggantikan Rudiantara, efektif 2 Juni 2026) tidak dicatat karena bukan perubahan direksi/komisaris.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-01-15",
@@ -3542,7 +3542,7 @@
    "sektor": "Logam & mineral",
    "situs_resmi": "https://tbpnickel.com/id/investor",
    "status_data": "lengkap",
-   "catatan": "keduanya kecil dan tidak dimasukkan sebagai aksi korporasi. Pada 31 Maret 2026 Perseroan memohon penundaan penyampaian laporan keuangan audit 2025 ke OJK karena proses audit belum selesai (laporan auditor akhirnya bertanggal 25 Mei 2026). Tidak ditemukan perubahan direksi/komisaris sepanjang 2026 di situs; RUPS Tahunan 30 Juni 2026 tidak memiliki mata acara perubahan pengurus.",
+   "catatan": "Data diambil dari tbpnickel.com/id/investor (situs resmi Perseroan). Beberapa keterbukaan tersedia dalam bentuk gambar tanpa teks: transaksi afiliasi entitas asosiasi PT Obi Nickel Cobalt (ONC) dengan PT Agrinas Palma Nusantara untuk survei geolistrik/MASW TSF Obi-3 senilai Rp1,9 miliar (11 Februari 2026) dan jasa konsultansi/desain TSF Obi-3 senilai Rp2,11 miliar (18 Maret 2026); keduanya kecil dan tidak dimasukkan sebagai aksi korporasi. Pada 31 Maret 2026 Perseroan memohon penundaan penyampaian laporan keuangan audit 2025 ke OJK karena proses audit belum selesai (laporan auditor akhirnya bertanggal 25 Mei 2026). Tidak ditemukan perubahan direksi/komisaris sepanjang 2026 di situs; RUPS Tahunan 30 Juni 2026 tidak memiliki mata acara perubahan pengurus.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-06-30",
@@ -3629,7 +3629,7 @@
    "sektor": "Energi",
    "situs_resmi": "https://indikaenergy.co.id/investors/investor-updates/",
    "status_data": "lengkap",
-   "catatan": "Halaman Investor Updates hanya memuat sebagian keterbukaan informasi;",
+   "catatan": "Sumber dari indikaenergy.co.id (Investor Updates, General Meeting of Shareholders, Financial Statement). Halaman Investor Updates hanya memuat sebagian keterbukaan informasi; keterbukaan lain yang hanya ada di situs bursa tidak dicari karena dilarang.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-04-27",
@@ -3827,7 +3827,7 @@
    "sektor": "Energi",
    "situs_resmi": "https://www.alamtri.com/pages/read/8/30/Information%20Disclosure",
    "status_data": "lengkap",
-   "catatan": "Dokumen yang dipakai adalah versi bahasa Inggris yang tersedia di situs. Dividen interim tahun buku 2025 diumumkan Desember 2025 sehingga tidak dicatat sebagai entri tersendiri; kurs konversinya (Rp16.720/US$, setara Rp145,14 per saham) diumumkan 2 Januari 2026. Dokumen laporan keuangan Q3 tidak memuat laporan auditor; dianggap tidak diaudit sebagai laporan interim. Tidak ditemukan perubahan direksi/komisaris sepanjang 2026; RUPS Tahunan 17 April 2026 tidak memiliki mata acara perubahan pengurus.",
+   "catatan": "Sumber dari alamtri.com (Information Disclosure, AGMs and EGMs, Kinerja Perusahaan). Dokumen yang dipakai adalah versi bahasa Inggris yang tersedia di situs. Situs lama adaro.com sedang dalam pemeliharaan. Dividen interim tahun buku 2025 diumumkan Desember 2025 sehingga tidak dicatat sebagai entri tersendiri; kurs konversinya (Rp16.720/US$, setara Rp145,14 per saham) diumumkan 2 Januari 2026. Dokumen laporan keuangan Q3 tidak memuat laporan auditor; dianggap tidak diaudit sebagai laporan interim. Tidak ditemukan perubahan direksi/komisaris sepanjang 2026; RUPS Tahunan 17 April 2026 tidak memiliki mata acara perubahan pengurus.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-04-16",
@@ -4006,7 +4006,7 @@
    "sektor": "Logam & mineral",
    "situs_resmi": "https://merdekabattery.com/id/investor/announcements/information-disclosure",
    "status_data": "lengkap",
-   "catatan": "RUPS Tahunan 23 Juni 2026 tidak membagikan dividen: laba bersih 2025 dialokasikan US$1.000 ke dana cadangan dan sisanya (US$100,5 juta) menjadi saldo laba. Tanggal penerbitan Obligasi dan Sukuk Mudharabah Berkelanjutan I Tahap IV 2026 tidak ditemukan di situs; yang tersedia hanya laporan realisasi penggunaan dana per 30 Juni 2026 (dipublikasikan 15 Juli 2026), sehingga entri itu memakai tanggal laporan. Pelunasan seri-seri obligasi/sukuk 2025 yang jatuh tempo (April, Juli, Agustus 2026) dan transaksi afiliasi jasa antar-anak usaha (2 Januari dan 2 April 2026) tidak dicatat sebagai aksi korporasi tersendiri. RUPSLB untuk PMTHMETD II dijadwalkan 8 Desember 2026, setelah tanggal pengumpulan data.",
+   "catatan": "Sumber dari merdekabattery.com. RUPS Tahunan 23 Juni 2026 tidak membagikan dividen: laba bersih 2025 dialokasikan US$1.000 ke dana cadangan dan sisanya (US$100,5 juta) menjadi saldo laba. Tanggal penerbitan Obligasi dan Sukuk Mudharabah Berkelanjutan I Tahap IV 2026 tidak ditemukan di situs; yang tersedia hanya laporan realisasi penggunaan dana per 30 Juni 2026 (dipublikasikan 15 Juli 2026), sehingga entri itu memakai tanggal laporan. Pelunasan seri-seri obligasi/sukuk 2025 yang jatuh tempo (April, Juli, Agustus 2026) dan transaksi afiliasi jasa antar-anak usaha (2 Januari dan 2 April 2026) tidak dicatat sebagai aksi korporasi tersendiri. RUPSLB untuk PMTHMETD II dijadwalkan 8 Desember 2026, setelah tanggal pengumpulan data.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-03-16",
@@ -4204,7 +4204,7 @@
    "sektor": "Logam & mineral",
    "situs_resmi": "https://merdekacoppergold.com/investor/",
    "status_data": "lengkap",
-   "catatan": "Pengumuman jadwal dividen memiliki dua versi bertanggal 25 Juni 2026; versi perubahan (diunggah 21 September 2026) menggeser tanggal pembayaran dari 25 Juli menjadi 24 Juli 2026. Nilai dividen per saham tidak tercantum dalam dokumen. Transaksi afiliasi antar-anak usaha (sewa/jual beli alat berat BTR-MMI-BSI, jasa MMS/MTS/SCM/MTI) dan pelunasan seri obligasi yang jatuh tempo tidak dicatat sebagai aksi korporasi tersendiri. Status pelaksanaan PMTHMETD IV setelah disetujui RUPSLB tidak ditemukan di situs.",
+   "catatan": "Sumber dari merdekacoppergold.com (Laporan, Rapat Umum Pemegang Saham, Siaran Pers). Pengumuman jadwal dividen memiliki dua versi bertanggal 25 Juni 2026; versi perubahan (diunggah 21 September 2026) menggeser tanggal pembayaran dari 25 Juli menjadi 24 Juli 2026. Nilai dividen per saham tidak tercantum dalam dokumen. Transaksi afiliasi antar-anak usaha (sewa/jual beli alat berat BTR-MMI-BSI, jasa MMS/MTS/SCM/MTI) dan pelunasan seri obligasi yang jatuh tempo tidak dicatat sebagai aksi korporasi tersendiri. Dokumen jual beli alat berat (12 Juni 2026) tersedia dalam bentuk gambar tanpa teks dan belum diringkas. Status pelaksanaan PMTHMETD IV setelah disetujui RUPSLB tidak ditemukan di situs.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-06-23",
@@ -4421,7 +4421,7 @@
    "sektor": "Energi",
    "situs_resmi": "https://baritorenewables.co.id/en/information-disclosure",
    "status_data": "lengkap",
-   "catatan": "Jadwal pembayaran dividen tahun buku 2025 dan nilai per sahamnya tidak ditemukan di situs; nilai US$30,5 juta dikonfirmasi oleh catatan laporan keuangan Q3. Siaran pers 'Company Statement' 16 Oktober 2026 menyatakan Perseroan menghormati keputusan OJK dan BEI yang diumumkan hari itu tanpa menjelaskan isi keputusannya, sehingga tidak dicatat sebagai aksi korporasi. Laporan laba rugi Perseroan disajikan berdasarkan sifat beban (tanpa pos beban pokok atau beban usaha terpisah).",
+   "catatan": "Sumber dari baritorenewables.co.id (Information Disclosure, General Meeting of Shareholders, Financial Report, Press Release). Keterbukaan rencana buyback 3 Februari 2026 tersedia dalam bentuk gambar tanpa teks. Jadwal pembayaran dividen tahun buku 2025 dan nilai per sahamnya tidak ditemukan di situs; nilai US$30,5 juta dikonfirmasi oleh catatan laporan keuangan Q3. Siaran pers 'Company Statement' 16 Oktober 2026 menyatakan Perseroan menghormati keputusan OJK dan BEI yang diumumkan hari itu tanpa menjelaskan isi keputusannya, sehingga tidak dicatat sebagai aksi korporasi. Laporan perubahan kepemilikan saham Barito Pacific (April 2026, turun dari 64,67% ke 64,64%) dan Green Era Energy (turun dari 22,93% ke 22,67%), transaksi afiliasi sewa alat berat (Mei 2026), dan pengangkatan Komite Audit (2 Juli 2026) tidak dicatat sebagai aksi korporasi. Laporan laba rugi Perseroan disajikan berdasarkan sifat beban (tanpa pos beban pokok atau beban usaha terpisah).",
    "aksi_korporasi": [
     {
      "tanggal": "2026-02-03",
@@ -4544,7 +4544,7 @@
    "sektor": "Telekomunikasi",
    "situs_resmi": "https://sinergynetworks.com/investors",
    "status_data": "sebagian",
-   "catatan": "Laporan keuangan 30 September 2026 belum tersedia di situs, jadi dipakai laporan 30 Juni 2026. Dokumen keterbukaan rinci transaksi akuisisi 60% PT Trans Hybrid Communication (25 Februari 2026) tidak diunggah, hanya surat pengantarnya, sehingga nilai transaksinya tidak diketahui. Mata acara ketujuh RUPST 19 Mei 2026 (perubahan maksud dan tujuan) tidak kuorum dan dijadwalkan ke rapat kedua 2 Juni 2026, sedangkan mata acara kedelapan (penyertaan pada PT Sarana Global Indonesia) ditunda; hasil rapat kedua tidak ditemukan di situs. Pergantian Sekretaris Perusahaan (Kemal Akbar digantikan Arki Rifazka, 12 Februari 2026) tidak dimasukkan karena bukan anggota direksi/komisaris.",
+   "catatan": "Situs resmi grup yang dipakai: sinergynetworks.com (siapnetworks.co.id dialihkan ke sana); dokumennya disimpan di api-cms-compro.sinergynetworks.com. Laporan keuangan 30 September 2026 belum tersedia di situs, jadi dipakai laporan 30 Juni 2026. Dokumen keterbukaan rinci transaksi akuisisi 60% PT Trans Hybrid Communication (25 Februari 2026) tidak diunggah, hanya surat pengantarnya, sehingga nilai transaksinya tidak diketahui. Mata acara ketujuh RUPST 19 Mei 2026 (perubahan maksud dan tujuan) tidak kuorum dan dijadwalkan ke rapat kedua 2 Juni 2026, sedangkan mata acara kedelapan (penyertaan pada PT Sarana Global Indonesia) ditunda; hasil rapat kedua tidak ditemukan di situs. Ringkasan risalah RUPST tersedia dalam bentuk gambar tanpa teks dan diperiksa secara visual. Pergantian Sekretaris Perusahaan (Kemal Akbar digantikan Arki Rifazka, 12 Februari 2026) tidak dimasukkan karena bukan anggota direksi/komisaris.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-01-22",
@@ -4803,7 +4803,7 @@
    "sektor": "Properti & pariwisata",
    "situs_resmi": "https://hrme.co.id/kinerja-usaha-keuangan/",
    "status_data": "sebagian",
-   "catatan": "RUPST 2026 tidak memutuskan pembagian dividen. RUPSLB 18 Agustus 2026 hanya mengubah Pasal 3 anggaran dasar (penyesuaian KBLI 2025), tidak dicatat sebagai aksi korporasi. Ringkasan risalah RUPST versi Indonesia menyebut Teuku Johas Raffli sebagai 'Komisaris', sedangkan versi Inggris dan risalah RUPSLB menyebutnya Komisaris Independen.",
+   "catatan": "Situs resmi hrme.co.id bisa diakses, tetapi sejak 1 Januari 2026 hanya memuat dokumen RUPS (iklan pengumuman/pemanggilan dan ringkasan risalah RUPST 8 Juni 2026 serta RUPSLB 18 Agustus 2026). Tidak ada laporan keuangan 2026 (laporan terakhir yang diunggah adalah laporan keuangan tahun buku 2023), sehingga laporan keuangan belum tersedia. RUPST 2026 tidak memutuskan pembagian dividen. RUPSLB 18 Agustus 2026 hanya mengubah Pasal 3 anggaran dasar (penyesuaian KBLI 2025), tidak dicatat sebagai aksi korporasi. Ringkasan risalah RUPST versi Indonesia menyebut Teuku Johas Raffli sebagai 'Komisaris', sedangkan versi Inggris dan risalah RUPSLB menyebutnya Komisaris Independen.",
    "aksi_korporasi": [],
    "laporan_keuangan": null,
    "perubahan_manajemen": [
@@ -4877,7 +4877,7 @@
    "sektor": "Makanan & minuman",
    "situs_resmi": "https://wahana-interfood.com/information-disclosure/",
    "status_data": "sebagian",
-   "catatan": "Dokumen keterbukaan rinci untuk rencana akuisisi PT Sari Murni Abadi (Momogi Group) tidak ditemukan di situs; yang ada hanya artikel berita perusahaan (CSPA ditandatangani 6 Mei 2026) dan uraian penggunaan dana di prospektus PMHMETD III. Per 30 September 2026 akuisisi belum tercermin di laporan keuangan. RUPST 12 Juni 2026 memutuskan tidak membagikan dividen dan tidak ada mata acara perubahan pengurus. Ringkasan risalah RUPST yang tersedia hanya versi bahasa Inggris. Pembaruan 30 November 2026: ditambahkan laporan fakta material 27 November 2026 tentang likuidasi tiga anak usaha nonoperasional; laporan keuangan belum diganti karena belum ada periode yang lebih baru dari 30 September 2026.",
+   "catatan": "Situs resmi wahana-interfood.com (Win&Co Group) dapat diakses. Dokumen keterbukaan rinci untuk rencana akuisisi PT Sari Murni Abadi (Momogi Group) tidak ditemukan di situs; yang ada hanya artikel berita perusahaan (CSPA ditandatangani 6 Mei 2026) dan uraian penggunaan dana di prospektus PMHMETD III. Per 30 September 2026 akuisisi belum tercermin di laporan keuangan. RUPST 12 Juni 2026 memutuskan tidak membagikan dividen dan tidak ada mata acara perubahan pengurus. Ringkasan risalah RUPST yang tersedia hanya versi bahasa Inggris. Pembaruan 30 November 2026: ditambahkan laporan fakta material 27 November 2026 tentang likuidasi tiga anak usaha nonoperasional; laporan keuangan belum diganti karena belum ada periode yang lebih baru dari 30 September 2026.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-04-17",
@@ -5038,7 +5038,7 @@
    "sektor": "Media & teknologi",
    "situs_resmi": "https://emtek.co.id/id/hubungan-investor/keterbukaan-informasi",
    "status_data": "lengkap",
-   "catatan": "Sepanjang 2026 sampai 23 November 2026 situs hanya memuat dokumen RUPST 21 Mei 2026, RUPSLB 11 Agustus 2026, pemberitahuan dividen, paparan publik, laporan tahunan, dan laporan keuangan; tidak ditemukan aksi korporasi lain.",
+   "catatan": "Daftar keterbukaan informasi diambil dari situs resmi emtek.co.id. Sepanjang 2026 sampai 23 November 2026 situs hanya memuat dokumen RUPST 21 Mei 2026, RUPSLB 11 Agustus 2026, pemberitahuan dividen, paparan publik, laporan tahunan, dan laporan keuangan; tidak ditemukan aksi korporasi lain.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-05-21",
@@ -5141,7 +5141,7 @@
    "sektor": "Jasa tambang",
    "situs_resmi": "https://bumainternational.com/investors",
    "status_data": "lengkap",
-   "catatan": "Perseroan kini bernama PT BUMA Internasional Grup Tbk (kode tetap DOID); Beberapa entri adalah transaksi internal grup (antara Perseroan dan anak usaha) yang dikecualikan dari kewajiban penilai independen/RUPS. RUPST 24 Juni 2026 tidak membagikan dividen (rugi bersih 2025 USD116.259.520 dibukukan ke saldo laba). Mata acara RUPSLB tentang penarikan saham treasuri (pengurangan modal) tidak dibahas. Perubahan susunan Komite Audit dan pembubaran Komite Nominasi dan Remunerasi (7 Juli 2026) tidak dimasukkan karena bukan perubahan anggota direksi/komisaris.",
+   "catatan": "Perseroan kini bernama PT BUMA Internasional Grup Tbk (kode tetap DOID); deltadunia.com dialihkan ke bumainternational.com. Sebagian besar surat keterbukaan informasi tersedia dalam bentuk gambar tanpa teks dan diperiksa secara visual; angka diperiksa ulang pada potongan gambar beresolusi lebih tinggi bila kecil. Beberapa entri adalah transaksi internal grup (antara Perseroan dan anak usaha) yang dikecualikan dari kewajiban penilai independen/RUPS. RUPST 24 Juni 2026 tidak membagikan dividen (rugi bersih 2025 USD116.259.520 dibukukan ke saldo laba). Mata acara RUPSLB tentang penarikan saham treasuri (pengurangan modal) tidak dibahas. Perubahan susunan Komite Audit dan pembubaran Komite Nominasi dan Remunerasi (7 Juli 2026) tidak dimasukkan karena bukan perubahan anggota direksi/komisaris.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-01-28",
@@ -5358,7 +5358,7 @@
    "sektor": "Energi",
    "situs_resmi": "https://pgn.co.id/investor-relations",
    "status_data": "lengkap",
-   "catatan": "Sejak 29 Januari 2026 nama resmi menjadi PT Perusahaan Gas Negara (Persero) Tbk. Pengumuman perolehan kontrak penting (jual beli gas, Mei dan Oktober 2026) tidak dimasukkan sebagai aksi korporasi karena merupakan kontrak usaha. Mata acara perubahan susunan pengurus pada RUPST 22 Mei 2026 dibatalkan sehingga tidak ada perubahan direksi/komisaris dari RUPS; perubahan Komite Audit dan pengangkatan Chief Audit Executive tidak dimasukkan. Laporan keuangan 9M-2026 di situs berlabel 'Consolidated Financial Statements' tetapi isinya dwibahasa.",
+   "catatan": "Sumber dari pgn.co.id (dokumen dari situs PGN). Sejak 29 Januari 2026 nama resmi menjadi PT Perusahaan Gas Negara (Persero) Tbk. Pengumuman perolehan kontrak penting (jual beli gas, Mei dan Oktober 2026) tidak dimasukkan sebagai aksi korporasi karena merupakan kontrak usaha. Mata acara perubahan susunan pengurus pada RUPST 22 Mei 2026 dibatalkan sehingga tidak ada perubahan direksi/komisaris dari RUPS; perubahan Komite Audit dan pengangkatan Chief Audit Executive tidak dimasukkan. Laporan keuangan 9M-2026 di situs berlabel 'Consolidated Financial Statements' tetapi isinya dwibahasa.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-02-02",
@@ -5720,13 +5720,13 @@
    "sektor": "Energi",
    "situs_resmi": "https://pertaminapge.com/investor-relation",
    "status_data": "sebagian",
-   "catatan": "Laporan keuangan 30 September 2026 tidak ditemukan.",
+   "catatan": "Situs lama pge.pertamina.com kini dialihkan ke pertaminapge.com, sehingga dokumen lama (termasuk laporan keuangan Q2 2026 dan risalah RUPS) belum dapat diakses. Yang tersedia langsung di situs resmi hanya tabel Informasi Dividen dan Ikhtisar Keuangan (dalam juta USD, dibulatkan dua desimal, tanpa kolom pembanding 6M 2025 dan tanpa pos beban usaha). Informasi yang belum diverifikasi dari dokumen asli menyebut RUPSLB 22 Januari 2026 (pengangkatan Andi Joko Nugroho sebagai Direktur Operasi) dan RUPST 21 April 2026 (Fransetya Hutabarat menggantikan Yurizki Rio sebagai Direktur Keuangan), tetapi dokumen aslinya belum dapat diakses untuk verifikasi sehingga tidak dicatat sebagai perubahan manajemen. Laporan keuangan 30 September 2026 tidak ditemukan.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-04-30",
      "jenis": "Dividen",
      "judul": "Dividen tahun buku 2025: Rp49,44 per saham",
-     "ringkasan": "Tabel Informasi Dividen di situs resmi mencantumkan dividen tahun buku 2025 sebesar Rp49,44 per saham, imbal hasil 5,05%, tanggal ex-dividen 30 April 2026. Tanggal keputusan RUPS (dicatat sebagai 21 April 2026 menurut hasil pencarian) belum terverifikasi, sehingga tanggal entri ini memakai tanggal ex-dividen; total dividen tidak tercantum.",
+     "ringkasan": "Tabel Informasi Dividen di situs resmi mencantumkan dividen tahun buku 2025 sebesar Rp49,44 per saham, imbal hasil 5,05%, tanggal ex-dividen 30 April 2026. Tanggal keputusan RUPS (dicatat sebagai 21 April 2026 menurut informasi yang belum diverifikasi) belum terverifikasi, sehingga tanggal entri ini memakai tanggal ex-dividen; total dividen tidak tercantum.",
      "sumber": [
       {
        "judul": "Kinerja Saham - Informasi Dividen (pertaminapge.com)",
@@ -5771,7 +5771,7 @@
      "laba_bersih": "Laba periode berjalan yang dapat diatribusikan kepada pemilik entitas induk",
      "liabilitas": "Jumlah liabilitas"
     },
-    "catatan": "Laba usaha 6M 2026 tercatat US$114,56 juta; beban pokok pendapatan US$104,59 juta.",
+    "catatan": "Diambil dari tabel Ikhtisar Keuangan (kolom 6M 2026 dan 2025) di halaman Kinerja Keuangan, bukan dari dokumen laporan keuangan, karena PDF laporan keuangan tidak dapat diakses. Tabel tidak memuat kolom 6M 2025 sehingga pembanding laba rugi belum tersedia, dan tidak memuat beban usaha. Laba usaha 6M 2026 tercatat US$114,56 juta; beban pokok pendapatan US$104,59 juta.",
     "sumber": [
      {
       "judul": "Kinerja Keuangan - Ikhtisar Keuangan (pertaminapge.com)",
@@ -5789,7 +5789,7 @@
    "sektor": "Batu bara",
    "situs_resmi": "https://www.alamtriminerals.id/page/disclosure-of-information",
    "status_data": "lengkap",
-   "catatan": "Perseroan kini bernama PT Alamtri Minerals Indonesia Tbk (kode tetap ADMR); Dokumen yang tersedia di situs berbahasa Inggris. RUPST 17 April 2026 mengangkat kembali seluruh anggota dewan komisaris dan direksi tanpa perubahan orang. Keterbukaan 2 November 2026 tentang konfirmasi informasi pengendali Perseroan tidak dicatat sebagai aksi korporasi. Laporan keuangan 9M26 tidak memuat laporan auditor, sehingga dianggap tidak diaudit.",
+   "catatan": "Perseroan kini bernama PT Alamtri Minerals Indonesia Tbk (kode tetap ADMR); situs resmi alamtriminerals.id. Dokumen yang tersedia di situs berbahasa Inggris. RUPST 17 April 2026 mengangkat kembali seluruh anggota dewan komisaris dan direksi tanpa perubahan orang. Keterbukaan 2 November 2026 tentang konfirmasi informasi pengendali Perseroan tidak dicatat sebagai aksi korporasi. Laporan keuangan 9M26 tidak memuat laporan auditor, sehingga dianggap tidak diaudit.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-04-17",
@@ -5904,7 +5904,7 @@
    "sektor": "Batu bara",
    "situs_resmi": "https://www.ptba.co.id/id/investor",
    "status_data": "lengkap",
-   "catatan": "Sejak 13 Februari 2026 nama resmi perseroan menjadi Perusahaan Perseroan (Persero) PT Bukit Asam Tbk.",
+   "catatan": "Dua keterbukaan informasi (penggabungan anak usaha dan berakhirnya jabatan Suko Hartono) tersedia dalam bentuk gambar tanpa teks. Sejak 13 Februari 2026 nama resmi perseroan menjadi Perusahaan Perseroan (Persero) PT Bukit Asam Tbk.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-02-13",
@@ -6335,7 +6335,7 @@
    "sektor": "Kesehatan",
    "situs_resmi": "https://www.kalbe.co.id/id/investor/informasi-investor",
    "status_data": "sebagian",
-   "catatan": "Pencarian web hanya menunjukkan bahwa ringkasan risalah RUPS Tahunan dan RUPSLB serta jadwal dividen tunai diumumkan 25 Mei 2026 (RUPS 21 Mei 2026, mata acara ketiga perubahan susunan pengurus), tetapi dokumen aslinya tidak ditemukan sehingga keputusan dividen dan perubahan pengurus tidak dicatat. PDF laporan keuangan 30 September 2026 juga tidak ditemukan. Siaran pers 30 Oktober 2026 hanya memuat persentase pertumbuhan (penjualan neto 9M26 naik 11,5% YoY;",
+   "catatan": "Informasi yang tersedia hanya menunjukkan bahwa ringkasan risalah RUPS Tahunan dan RUPSLB serta jadwal dividen tunai diumumkan 25 Mei 2026 (RUPS 21 Mei 2026, mata acara ketiga perubahan susunan pengurus), tetapi dokumen aslinya tidak ditemukan sehingga keputusan dividen dan perubahan pengurus tidak dicatat. PDF laporan keuangan 30 September 2026 juga tidak ditemukan. Siaran pers 30 Oktober 2026 hanya memuat persentase pertumbuhan (penjualan neto 9M26 naik 11,5% YoY; resep +6,5%, kesehatan konsumen +9,9%, nutrisi +4,1%, distribusi dan logistik +21,6%) tanpa angka absolut, sehingga laporan keuangan belum dicatat.",
    "aksi_korporasi": [],
    "laporan_keuangan": null,
    "perubahan_manajemen": [],
@@ -6347,7 +6347,7 @@
    "sektor": "Makanan & minuman",
    "situs_resmi": "https://www.indofoodcbp.com/",
    "status_data": "sebagian",
-   "catatan": "Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
+   "catatan": "Laporan keuangan bersumber dari file laporan keuangan IDX.",
    "aksi_korporasi": [],
    "laporan_keuangan": {
     "periode": "30 September 2026 (9 bulan)",
@@ -6387,7 +6387,7 @@
     "catatan": "Beban bunga dan keuangan (Rp5,02 triliun) tidak termasuk beban usaha. Laba periode berjalan total Rp7,51 triliun, termasuk kepentingan non-pengendali.",
     "sumber": [
      {
-      "judul": "FinancialStatement-2026-III-ICBP.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "judul": "FinancialStatement-2026-III-ICBP.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX)",
       "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
       "diakses": "2026-11-30"
      }
@@ -6603,7 +6603,7 @@
    "sektor": "Teknologi",
    "situs_resmi": "https://dci-indonesia.com/investor-relations",
    "status_data": "sebagian",
-   "catatan": "Laporan keuangan 30 September 2026 belum tersedia di situs per 23 November 2026, sehingga dipakai laporan 30 Juni 2026. RUPS Tahunan 30 Maret 2026 tidak membagikan dividen. Komposisi pengurus yang hadir di RUPS 2026 berbeda dari RUPS 2025 (Indri Koesindrijastoeti H. menjadi Direktur, Darwin Cyril Noerhadi Komisaris Independen), tetapi perubahan itu tidak terdokumentasi di dokumen 2026 yang tersedia sehingga tidak dicatat.",
+   "catatan": "Dokumen investor ditautkan dari halaman Investor Relations resmi. Laporan keuangan 30 September 2026 belum tersedia di situs per 23 November 2026, sehingga dipakai laporan 30 Juni 2026. RUPS Tahunan 30 Maret 2026 tidak membagikan dividen. Komposisi pengurus yang hadir di RUPS 2026 berbeda dari RUPS 2025 (Indri Koesindrijastoeti H. menjadi Direktur, Darwin Cyril Noerhadi Komisaris Independen), tetapi perubahan itu tidak terdokumentasi di dokumen 2026 yang tersedia sehingga tidak dicatat. Keterbukaan fasilitas kredit tersedia dalam bentuk gambar tanpa teks.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-03-30",
@@ -6731,7 +6731,7 @@
    "sektor": "Properti",
    "situs_resmi": "https://www.sentulcity.co.id/investor/investor_relations",
    "status_data": "lengkap",
-   "catatan": "RUPS Tahunan 30 Juni 2026 tidak membagikan dividen. Ringkasan risalah hanya mencantumkan pengurus yang hadir sebelum RUPS, sehingga pengurus lama yang mungkin tidak menjabat lagi tidak dapat dipastikan; entri perubahan manajemen dibuat untuk nama baru dalam susunan hasil RUPS. Laporan keuangan September 2026 tidak menyatakan secara eksplisit status audit;",
+   "catatan": "RUPS Tahunan 30 Juni 2026 tidak membagikan dividen. Ringkasan risalah hanya mencantumkan pengurus yang hadir sebelum RUPS, sehingga pengurus lama yang mungkin tidak menjabat lagi tidak dapat dipastikan; entri perubahan manajemen dibuat untuk nama baru dalam susunan hasil RUPS. Laporan keuangan September 2026 tidak menyatakan secara eksplisit status audit; diasumsikan tidak diaudit seperti laporan interim lazimnya.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-01-19",
@@ -6871,7 +6871,7 @@
    "sektor": "Properti",
    "situs_resmi": "https://www.jungleseries.co.id/?page_id=1506",
    "status_data": "sebagian",
-   "catatan": "Tidak ditemukan perubahan manajemen selama 2026.",
+   "catatan": "Situs resmi perseroan adalah www.jungleseries.co.id (disebut sebagai situs web perseroan di dalam dokumen pemanggilan RUPS). Seluruh dokumen di situs itu ditautkan ke Google Drive. Tidak ditemukan perubahan manajemen selama 2026.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-02-20",
@@ -6957,7 +6957,7 @@
    "sektor": "Properti",
    "situs_resmi": "https://www.dmspropertindo.com/investor-relations",
    "status_data": "sebagian",
-   "catatan": "Data di bawah hanya berasal dari cuplikan berita yang tampil di HTML beranda. Tidak ada data perubahan manajemen yang dapat diverifikasi.",
+   "catatan": "Data di bawah hanya berasal dari cuplikan berita yang tampil di beranda situs resmi. Tidak ada data perubahan manajemen yang dapat diverifikasi.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-06-24",
@@ -7001,7 +7001,7 @@
    "sektor": "Properti",
    "situs_resmi": "https://www.bsdcity.com/investor/investors-relations/",
    "status_data": "sebagian",
-   "catatan": "tidak ada entri perubahan manajemen. Keterbukaan informasi No. halaman pertama No. Keterbukaan 032 (26 Maret 2026) hanya laporan pemeringkatan tahunan Pefindo (idAA) atas obligasi dan sukuk yang beredar, tidak dicatat sebagai aksi korporasi.",
+   "catatan": "Situs IR BSD City (dan cerminannya di sinarmasland.com) tidak memuat dokumen RUPS 2026 (pemanggilan maupun ringkasan risalah), sehingga keputusan dividen dan perubahan pengurus 2026 tidak dapat diverifikasi; tidak ada entri perubahan manajemen. Keterbukaan informasi No. 003 (15 Januari 2026), 018 (25 Maret 2026), dan 078 (15 Juli 2026) tersedia dalam bentuk gambar tanpa teks sehingga isinya belum dapat diringkas; halaman pertama No. 043 (30 April 2026) juga tersedia dalam bentuk gambar tanpa teks. Keterbukaan 032 (26 Maret 2026) hanya laporan pemeringkatan tahunan Pefindo (idAA) atas obligasi dan sukuk yang beredar, tidak dicatat sebagai aksi korporasi.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-06-08",
@@ -7291,7 +7291,7 @@
    "sektor": "Properti",
    "situs_resmi": "https://www.alamsuterarealty.co.id/investor/investor.relation",
    "status_data": "lengkap",
-   "catatan": "Jadwal cum/pembayaran dividen tidak ditemukan di situs (keputusan RUPS menyerahkan penetapan jadwal kepada Direksi).",
+   "catatan": "Situs korporat untuk investor adalah alamsuterarealty.co.id (situs alam-sutera.com hanya situs pemasaran). Jadwal cum/pembayaran dividen tidak ditemukan di situs (keputusan RUPS menyerahkan penetapan jadwal kepada Direksi).",
    "aksi_korporasi": [
     {
      "tanggal": "2026-06-10",
@@ -7360,13 +7360,13 @@
    "sektor": "Properti",
    "situs_resmi": "https://www.pantaiindahkapukdua.com/informationdisclosure2026.html",
    "status_data": "lengkap",
-   "catatan": "",
+   "catatan": "Dokumen di situs resmi disimpan di storage.googleapis.com/panifiles (tautan dipasang langsung dari situs resmi). Keterbukaan informasi penambahan modal entitas anak (13 Maret, 1 Juli, dan 3 Juli 2026) tersedia dalam bentuk gambar tanpa teks sehingga hanya judulnya yang tercatat. Status audit laporan September 2026 tidak dinyatakan eksplisit di halaman utama laporan; diasumsikan tidak diaudit seperti laporan interim lazimnya.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-03-13",
      "jenis": "Lainnya",
      "judul": "Penambahan modal pada entitas anak PT PET, PT CISN, dan PT KUS",
-     "ringkasan": "Berdasarkan judul dokumen saja (isi berupa pindaian): keterbukaan informasi atau fakta material mengenai penambahan modal pada entitas anak PT PET, PT CISN, dan PT KUS tertanggal 13 Maret 2026. Nilai tidak dapat dibaca.",
+     "ringkasan": "Berdasarkan judul dokumen saja (isi tersedia dalam bentuk gambar): keterbukaan informasi atau fakta material mengenai penambahan modal pada entitas anak PT PET, PT CISN, dan PT KUS tertanggal 13 Maret 2026. Nilai tidak dapat dibaca.",
      "sumber": [
       {
        "judul": "Disclosure of Information or Material Facts regarding the Increase of Capital in the Subsidiaries (PT PET, PT CISN, and PT KUS) 13-03-26",
@@ -7405,7 +7405,7 @@
      "tanggal": "2026-07-01",
      "jenis": "Lainnya",
      "judul": "Penambahan modal pada entitas anak PT Cahaya Inti Sentosa, PT Panorama Eka Tunggal, dan PT Karunia Utama Selaras",
-     "ringkasan": "Berdasarkan judul dokumen saja (isi berupa pindaian): dua keterbukaan informasi bertanggal 1 dan 3 Juli 2026 mengenai penambahan modal pada entitas anak PT Cahaya Inti Sentosa, serta PT Panorama Eka Tunggal dan PT Karunia Utama Selaras. Kemungkinan terkait penyaluran dana PMTHMETD IV, tetapi nilai tidak dapat dibaca.",
+     "ringkasan": "Berdasarkan judul dokumen saja (isi tersedia dalam bentuk gambar): dua keterbukaan informasi bertanggal 1 dan 3 Juli 2026 mengenai penambahan modal pada entitas anak PT Cahaya Inti Sentosa, serta PT Panorama Eka Tunggal dan PT Karunia Utama Selaras. Kemungkinan terkait penyaluran dana PMTHMETD IV, tetapi nilai tidak dapat dibaca.",
      "sumber": [
       {
        "judul": "Laporan Informasi dan Fakta Material 1 Juli 2026 (penambahan modal PT Cahaya Inti Sentosa)",
@@ -7473,13 +7473,13 @@
    "sektor": "Properti",
    "situs_resmi": "https://www.cbdpik2.com/informationdisclosure2026.html",
    "status_data": "lengkap",
-   "catatan": "daftar di situs menyebut laporan interim sebelumnya 'Unaudited'.",
+   "catatan": "Dokumen situs resmi www.cbdpik2.com disimpan di storage.googleapis.com/cbdpik2 (ditautkan langsung dari situs). Keterbukaan informasi 23 Januari 2026 (penambahan modal PT Industri Pameran Nusantara) dan 1 Juli 2026 (peningkatan modal PT Citra Kirana Bisnis Distrik) tersedia dalam bentuk gambar tanpa teks, sehingga hanya judulnya yang tercatat. Status audit laporan September 2026 tidak dinyatakan pada halaman utama laporan; daftar di situs menyebut laporan interim sebelumnya 'Unaudited'.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-01-23",
      "jenis": "Lainnya",
      "judul": "Penambahan modal pada entitas anak PT Industri Pameran Nusantara",
-     "ringkasan": "Berdasarkan judul dokumen saja (isi berupa pindaian): keterbukaan informasi 23 Januari 2026 tentang peningkatan modal PT Industri Pameran Nusantara. Nilai tidak dapat dibaca.",
+     "ringkasan": "Berdasarkan judul dokumen saja (isi tersedia dalam bentuk gambar): keterbukaan informasi 23 Januari 2026 tentang peningkatan modal PT Industri Pameran Nusantara. Nilai tidak dapat dibaca.",
      "sumber": [
       {
        "judul": "KI Informasi Peningkatan Modal IPN (23 Januari 2026)",
@@ -7536,7 +7536,7 @@
      "tanggal": "2026-07-08",
      "jenis": "Lainnya",
      "judul": "Penambahan modal entitas anak PT Industri Pameran Nusantara (Rp90,1 miliar) dan PT Samudra Mega Utama",
-     "ringkasan": "Entitas anak IPN menerbitkan 5.300.000 saham baru seri B senilai Rp90,1 miliar yang seluruhnya diambil perseroan, sehingga modal disetor IPN naik menjadi sekitar Rp2,65 triliun (kepemilikan perseroan 99,99%); IPN juga menyesuaikan KBLI 2025. Modal dasar entitas anak PT Samudra Mega Utama juga dinaikkan. Sebelumnya, 1 Juli 2026, terdapat keterbukaan peningkatan modal PT Citra Kirana Bisnis Distrik (isi berupa pindaian, hanya judul yang terbaca).",
+     "ringkasan": "Entitas anak IPN menerbitkan 5.300.000 saham baru seri B senilai Rp90,1 miliar yang seluruhnya diambil perseroan, sehingga modal disetor IPN naik menjadi sekitar Rp2,65 triliun (kepemilikan perseroan 99,99%); IPN juga menyesuaikan KBLI 2025. Modal dasar entitas anak PT Samudra Mega Utama juga dinaikkan. Sebelumnya, 1 Juli 2026, terdapat keterbukaan peningkatan modal PT Citra Kirana Bisnis Distrik (isi tersedia dalam bentuk gambar, hanya judul yang terbaca).",
      "sumber": [
       {
        "judul": "KI Peningkatan Modal IPN dan SMU (8 Juli 2026)",
@@ -7643,7 +7643,7 @@
    "sektor": "Alat berat & energi",
    "situs_resmi": "https://www.unitedtractors.com/ikhtisar-hubungan-investor/",
    "status_data": "lengkap",
-   "catatan": "Halaman keterbukaan informasi 2026 memuat banyak transaksi afiliasi intra-grup (perjanjian/amandemen pinjaman antar entitas grup, perubahan acuan JIBOR ke INDONIA, penyertaan pada UEP, jual beli saham UEP antar anak usaha senilai Rp780 juta, penyertaan pada PT Stargate Mineral Asia, jual beli saham KSP–PMP 27 Oktober 2026); yang dicatat di bawah hanya penyertaan terbesar (KSP). dividen interim yang dicatat berasal dari keterbukaan 28 Oktober 2026.",
+   "catatan": "Halaman keterbukaan informasi 2026 memuat banyak transaksi afiliasi intra-grup (perjanjian/amandemen pinjaman antar entitas grup, perubahan acuan JIBOR ke INDONIA, penyertaan pada UEP, jual beli saham UEP antar anak usaha senilai Rp780 juta, penyertaan pada PT Stargate Mineral Asia, jual beli saham KSP–PMP 27 Oktober 2026); yang dicatat di bawah hanya penyertaan terbesar (KSP). Keterbukaan dividen interim 28 September 2026, perubahan jadwalnya (30 September 2026), laporan hasil buyback 30 September 2026, dan jual beli saham KSP–PMP tersedia dalam bentuk gambar tanpa teks sehingga belum dapat diringkas; dividen interim yang dicatat berasal dari keterbukaan 28 Oktober 2026. Status audit laporan September 2026 tidak dinyatakan secara eksplisit; laporan berjudul laporan keuangan konsolidasian interim, diasumsikan tidak diaudit.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-01-12",
@@ -7940,7 +7940,7 @@
    "sektor": "Energi",
    "situs_resmi": "https://www.akr.co.id/",
    "status_data": "sebagian",
-   "catatan": "Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
+   "catatan": "Laporan keuangan bersumber dari file laporan keuangan IDX.",
    "aksi_korporasi": [],
    "laporan_keuangan": {
     "periode": "30 September 2026 (9 bulan)",
@@ -7980,7 +7980,7 @@
     "catatan": "Laporan disajikan dalam ribuan rupiah. Beban pokok penjualan Rp42,92 T tidak termasuk beban usaha.",
     "sumber": [
      {
-      "judul": "FinancialStatement-2026-III-AKRA.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "judul": "FinancialStatement-2026-III-AKRA.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX)",
       "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
       "diakses": "2026-11-30"
      }
@@ -8040,7 +8040,7 @@
      "tanggal": "2026-11-23",
      "jenis": "Akuisisi",
      "judul": "Investasi US$200 juta pada HighPeak Energy, Inc. melalui anak usaha",
-     "ringkasan": "Berdasarkan judul halaman di situs saja (dokumen PDF tidak dapat dibuka karena tantangan anti-bot): perseroan mengumumkan perjanjian dengan HighPeak Energy pada 6 Oktober 2026, lalu pada 23 November 2026 menerbitkan keterbukaan informasi transaksi material dan siaran pers bahwa anak usahanya menuntaskan investasi US$200 juta di HighPeak Energy, Inc. Rincian porsi kepemilikan dan struktur transaksi tidak diverifikasi.",
+     "ringkasan": "Berdasarkan judul halaman di situs saja (dokumen PDF belum dapat dibuka): perseroan mengumumkan perjanjian dengan HighPeak Energy pada 6 Oktober 2026, lalu pada 23 November 2026 menerbitkan keterbukaan informasi transaksi material dan siaran pers bahwa anak usahanya menuntaskan investasi US$200 juta di HighPeak Energy, Inc. Rincian porsi kepemilikan dan struktur transaksi tidak diverifikasi.",
      "sumber": [
       {
        "judul": "Energi Mega Persada's subsidiary completes US$200 million investment in HighPeak Energy (23 November 2026)",
@@ -8151,7 +8151,7 @@
    "sektor": "Energi",
    "situs_resmi": "https://www.raja.co.id/en/investor",
    "status_data": "sebagian",
-   "catatan": "Laporan keuangan 2026, hasil RUPS 23 Juni 2026 (termasuk dividen dan kepastian stock split), serta perubahan pengurus tidak dapat diverifikasi.",
+   "catatan": "Satu dokumen 2026 ditemukan di situs resmi. Laporan keuangan 2026, hasil RUPS 23 Juni 2026 (termasuk dividen dan kepastian stock split), serta perubahan pengurus tidak dapat diverifikasi.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-05-13",
@@ -8177,7 +8177,7 @@
    "sektor": "Energi",
    "situs_resmi": "https://rec.co.id/id/general-meeting-of-shareholders",
    "status_data": "sebagian",
-   "catatan": "tidak ada entri perubahan manajemen.",
+   "catatan": "Situs resmi adalah rec.co.id (ratu.co.id milik usaha katering yang tidak terkait); dokumen disimpan di admin.rec.co.id/uploads dan ditautkan dari halaman situs. Ringkasan risalah RUPST 7 Mei 2026 dan RUPSLB 21 Mei 2026 tersedia dalam bentuk gambar tanpa teks sehingga keputusan dividen dan pengurus pada rapat tersebut belum dapat diverifikasi; tidak ada entri perubahan manajemen. Status audit laporan September 2026 tidak dinyatakan secara eksplisit; diasumsikan tidak diaudit.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-06-11",
@@ -8264,7 +8264,7 @@
    "sektor": "Batu bara",
    "situs_resmi": "https://www.harumenergy.com/rapat-umum-pemegang-saham-rups",
    "status_data": "sebagian",
-   "catatan": "RUPST 3 Juni 2026 memutuskan TIDAK membagikan dividen tahun buku 2025 (sisa laba USD37.326.878 dijadikan saldo laba, USD100.000 sebagai dana cadangan) dan tidak memuat mata acara perubahan pengurus. Isi keputusan RUPSLB 18 September 2026 tidak diketahui.",
+   "catatan": "Hanya ringkasan risalah RUPS Tahunan 3 Juni 2026 yang tersedia. RUPST 3 Juni 2026 memutuskan TIDAK membagikan dividen tahun buku 2025 (sisa laba USD37.326.878 dijadikan saldo laba, USD100.000 sebagai dana cadangan) dan tidak memuat mata acara perubahan pengurus. Isi keputusan RUPSLB 18 September 2026 tidak diketahui.",
    "aksi_korporasi": [],
    "laporan_keuangan": {
     "periode": "30 September 2026 (9 bulan)",
@@ -8304,7 +8304,7 @@
     "catatan": "Angka dalam dolar AS penuh. Laba total US$167,4 juta; sebagian besar dialokasikan ke kepentingan non-pengendali (US$96,6 juta), sehingga laba yang dapat diatribusikan ke entitas induk US$70,7 juta.",
     "sumber": [
      {
-      "judul": "FinancialStatement-2026-III-HRUM.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "judul": "FinancialStatement-2026-III-HRUM.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX)",
       "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
       "diakses": "2026-11-30"
      }
@@ -8459,7 +8459,7 @@
    "sektor": "Energi",
    "situs_resmi": "https://www.thisistbs.com/id/investor-tbs",
    "status_data": "sebagian",
-   "catatan": "Siaran pers 30 Oktober 2026 (9M2026) hanya menyebut angka ringkas: pendapatan konsolidasian US$257,3 juta (turun 11%), rugi bersih konsolidasian US$35,4 juta (9M2025: rugi US$127,9 juta), tanpa total aset/liabilitas dan tanpa rincian beban usaha. Nilai dividen per saham tahun buku 2025 tidak disebut dalam ringkasan risalah RUPST, dan pengumuman jadwal dividen 2026 tidak ditemukan di situs. RUPSLB 16 April 2026 hanya menyetujui perubahan Pasal 3 Anggaran Dasar (penyesuaian KBLI). Hasil RUPSLB 27 November 2026 belum ada.",
+   "catatan": "Situs tbsenergi.com dialihkan ke thisistbs.com. Siaran pers 30 Oktober 2026 (9M2026) hanya menyebut angka ringkas: pendapatan konsolidasian US$257,3 juta (turun 11%), rugi bersih konsolidasian US$35,4 juta (9M2025: rugi US$127,9 juta), tanpa total aset/liabilitas dan tanpa rincian beban usaha. Nilai dividen per saham tahun buku 2025 tidak disebut dalam ringkasan risalah RUPST, dan pengumuman jadwal dividen 2026 tidak ditemukan di situs. RUPSLB 16 April 2026 hanya menyetujui perubahan Pasal 3 Anggaran Dasar (penyesuaian KBLI). Hasil RUPSLB 27 November 2026 belum ada.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-04-16",
@@ -8496,7 +8496,7 @@
      "tanggal": "2026-11-27",
      "jenis": "Transaksi material",
      "judul": "RUPSLB menyetujui transaksi material investasi HPS hingga S$555 juta",
-     "ringkasan": "Pada RUPSLB 27 November 2026, pemegang saham menyetujui satu-satunya agenda, yaitu transaksi material investasi dari dana dan akun kelolaan HPS Investment Partners di SBTH Asia Holdings, dengan rencana maksimal S$555 juta dalam beberapa tahap. Persetujuan diperlukan karena nilainya melampaui 50% ekuitas perseroan. Sebelumnya ada keterbukaan 21 Oktober 2026 dan perubahan/tambahan keterbukaan 25 November 2026 (dokumen 25 November belum dibaca isinya). Sumber utama adalah siaran pers, bukan risalah RUPSLB.",
+     "ringkasan": "Pada RUPSLB 27 November 2026, pemegang saham menyetujui satu-satunya agenda, yaitu transaksi material investasi dari dana dan akun kelolaan HPS Investment Partners di SBTH Asia Holdings, dengan rencana maksimal S$555 juta dalam beberapa tahap. Persetujuan diperlukan karena nilainya melampaui 50% ekuitas perseroan. Sebelumnya ada keterbukaan 21 Oktober 2026 dan perubahan/tambahan keterbukaan 25 November 2026 (isi dokumen 25 November belum diringkas). Sumber utama adalah siaran pers, bukan risalah RUPSLB.",
      "sumber": [
       {
        "judul": "Siaran Pers: RUPSLB TBS Menyetujui Transaksi Material Investasi dari Dana dan Akun Kelolaan HPS Investment Partners (27 November 2026)",
@@ -8573,7 +8573,7 @@
    "sektor": "Telekomunikasi",
    "situs_resmi": "https://www.xlsmart.co.id/id/ruang-investor",
    "status_data": "sebagian",
-   "catatan": "Perseroan kini bernama PT XLSMART Telecom Sejahtera Tbk (dahulu PT XL Axiata Tbk); Halaman Aksi Korporasi tidak menampilkan dokumen RUPS 2026, sehingga keputusan RUPS Tahunan 2026 (jika ada) tidak dapat diperiksa. Tabel dividen di situs dan catatan 20 laporan keuangan 9M26 tidak memuat dividen baru pada 2026 (dividen terakhir Rp159 per saham dibayar Desember 2025). Susunan Dewan Komisaris dan Direksi per 30 September 2026 sama dengan 31 Desember 2025 (Presiden Komisaris M. Arsjad Rasjid P.M., Presiden Direktur Rajeev Sethi), jadi tidak dicatat perubahan manajemen. Laporan keuangan tidak mencantumkan laporan auditor; dianggap tidak diaudit.",
+   "catatan": "Perseroan kini bernama PT XLSMART Telecom Sejahtera Tbk (dahulu PT XL Axiata Tbk); situs resmi www.xlsmart.co.id. Halaman Aksi Korporasi tidak menampilkan dokumen RUPS 2026, sehingga keputusan RUPS Tahunan 2026 (jika ada) tidak dapat diperiksa. Tabel dividen di situs dan catatan 20 laporan keuangan 9M26 tidak memuat dividen baru pada 2026 (dividen terakhir Rp159 per saham dibayar Desember 2025). Susunan Dewan Komisaris dan Direksi per 30 September 2026 sama dengan 31 Desember 2025 (Presiden Komisaris M. Arsjad Rasjid P.M., Presiden Direktur Rajeev Sethi), jadi tidak dicatat perubahan manajemen. Laporan keuangan tidak mencantumkan laporan auditor; dianggap tidak diaudit.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-11-20",
@@ -8624,7 +8624,7 @@
      "laba_bersih": "Rugi periode berjalan yang diatribusikan kepada pemilik entitas induk",
      "liabilitas": "Jumlah liabilitas"
     },
-    "catatan": "Laporan laba rugi menyajikan beban menurut sifat tanpa subtotal beban usaha. Beban usaha = beban penjualan dan pemasaran (2.288.188; 2025: 1.507.305) + beban umum dan administrasi (559.329; 2025: 523.501). jumlah seluruh beban (setelah pos lain-lain) 34.734.870 (2025: 30.515.699).",
+    "catatan": "Laporan laba rugi menyajikan beban menurut sifat tanpa subtotal beban usaha. Beban usaha = beban penjualan dan pemasaran (2.288.188; 2025: 1.507.305) + beban umum dan administrasi (559.329; 2025: 523.501). Beban lain seperti penyusutan (15.257.440), infrastruktur (10.105.778), interkoneksi (3.935.351), gaji karyawan (2.554.456) dan amortisasi tidak dimasukkan; jumlah seluruh beban (setelah pos lain-lain) 34.734.870 (2025: 30.515.699).",
     "sumber": [
      {
       "judul": "3Q 26 Laporan Keuangan Konsolidasian Interim PT XLSMART Telecom Sejahtera Tbk",
@@ -8642,7 +8642,7 @@
    "sektor": "Telekomunikasi",
    "situs_resmi": "https://ioh.co.id/EN/ioh-investor",
    "status_data": "sebagian",
-   "catatan": "disebutkan juga pembentukan PT Infra Fiber Teknologi bersama Arsari Group, dengan pengalihan pengelolaan lebih dari 86.000 km serat optik dan perolehan sekitar Rp11,7 triliun bagi Indosat pada semester I 2026. Transaksi IFT tidak dicatat sebagai aksi korporasi karena tanggal dan dokumen keterbukaannya tidak ditemukan.",
+   "catatan": "Satu-satunya dokumen yang tersedia adalah siaran pers kinerja semester I 2026 (tanpa tanggal terbit yang jelas di halaman): pendapatan 6 bulan sampai 30 Juni 2026 Rp30,7 triliun (naik 13,1% YoY), EBITDA Rp14,6 triliun, laba bersih ternormalisasi yang diatribusikan ke pemilik entitas induk Rp3,2 triliun; disebutkan juga pembentukan PT Infra Fiber Teknologi bersama Arsari Group, dengan pengalihan pengelolaan lebih dari 86.000 km serat optik dan perolehan sekitar Rp11,7 triliun bagi Indosat pada semester I 2026. Transaksi IFT tidak dicatat sebagai aksi korporasi karena tanggal dan dokumen keterbukaannya tidak ditemukan.",
    "aksi_korporasi": [],
    "laporan_keuangan": null,
    "perubahan_manajemen": [],
@@ -8654,7 +8654,7 @@
    "sektor": "Infrastruktur telekomunikasi",
    "situs_resmi": "https://www.ptsmn.co.id/investor-relations",
    "status_data": "lengkap",
-   "catatan": "RUPST 20 Mei 2026 tidak memuat mata acara perubahan pengurus; RUPSLB 20 Mei 2026 hanya menyetujui perubahan Pasal 3 Anggaran Dasar (KBLI 2025) dan penambahan kegiatan usaha anak usaha PT Profesional Telekomunikasi Indonesia dan PT Iforte Solusi Infotek. RUPST juga memberi kuasa kepada Direksi untuk membagikan dividen interim tahun buku 2026; belum ditemukan pengumuman dividen interim 2026.",
+   "catatan": "Informasi buyback diambil dari Catatan 33 laporan keuangan 9M26 karena dokumen keterbukaan informasi buyback tidak dicari terpisah di situs. RUPST 20 Mei 2026 tidak memuat mata acara perubahan pengurus; RUPSLB 20 Mei 2026 hanya menyetujui perubahan Pasal 3 Anggaran Dasar (KBLI 2025) dan penambahan kegiatan usaha anak usaha PT Profesional Telekomunikasi Indonesia dan PT Iforte Solusi Infotek. RUPST juga memberi kuasa kepada Direksi untuk membagikan dividen interim tahun buku 2026; belum ditemukan pengumuman dividen interim 2026.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-02-02",
@@ -8831,7 +8831,7 @@
    "sektor": "Infrastruktur telekomunikasi",
    "situs_resmi": "https://www.mitratel.co.id/informasi-kepada-investor/",
    "status_data": "lengkap",
-   "catatan": "perubahan pengurus diambil dari ringkasan risalah RUPS Tahunan.",
+   "catatan": "Dua dokumen (pengunduran diri komisaris April 2026 dan informasi perubahan pengurus Juli 2026) tersedia dalam bentuk gambar tanpa teks dan belum diringkas; perubahan pengurus diambil dari ringkasan risalah RUPS Tahunan.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-06-30",
@@ -9065,7 +9065,7 @@
    "sektor": "Material dasar",
    "situs_resmi": "https://avianbrands.com/hubungan-investor/pusat-informasi-investor/informasi-keuangan/laporan-keuangan",
    "status_data": "sebagian",
-   "catatan": "Ringkasan risalah RUPS Tahunan 2026 tidak ditemukan; dividen diambil dari siaran pers resmi.",
+   "catatan": "Ringkasan risalah RUPS Tahunan 2026 tidak ditemukan; dividen diambil dari siaran pers resmi. Perubahan pengurus 2026 tidak ditemukan di situs resmi.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-04-09",
@@ -9441,7 +9441,7 @@
    "sektor": "Pakan & peternakan",
    "situs_resmi": "https://www.japfacomfeed.co.id/informasi-saham-obligasi",
    "status_data": "lengkap",
-   "catatan": "",
+   "catatan": "Nilai transaksi akuisisi TCL/TCT belum tercantum, sehingga tidak dicantumkan.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-04-29",
@@ -9504,7 +9504,7 @@
      "tanggal": "2026-11-20",
      "jenis": "Akuisisi",
      "judul": "Akuisisi PT Tira Cipta Logistik dan PT Tira Cipta Transportasi oleh PT Japfa Food Indonesia",
-     "ringkasan": "Anak usaha PT Japfa Food Indonesia menandatangani perjanjian jual beli bersyarat dengan PT Tigaraksa Satria Tbk pada 20 November 2026 untuk membeli 60% saham PT Tira Cipta Logistik dan 1% saham PT Tira Cipta Transportasi. Sisa saham dimiliki anak usaha lain Perseroan dan akan dialihkan ke JFI, sehingga logistik rantai dingin kedua perusahaan sepenuhnya berada di grup JAPFA. Nilai transaksi tidak tercantum pada bagian dokumen yang dibaca.",
+     "ringkasan": "Anak usaha PT Japfa Food Indonesia menandatangani perjanjian jual beli bersyarat dengan PT Tigaraksa Satria Tbk pada 20 November 2026 untuk membeli 60% saham PT Tira Cipta Logistik dan 1% saham PT Tira Cipta Transportasi. Sisa saham dimiliki anak usaha lain Perseroan dan akan dialihkan ke JFI, sehingga logistik rantai dingin kedua perusahaan sepenuhnya berada di grup JAPFA. Nilai transaksi tidak tercantum dalam dokumen yang tersedia.",
      "sumber": [
       {
        "judul": "Keterbukaan Informasi PT Japfa Comfeed Indonesia Tbk (20 November 2026)",
@@ -9624,7 +9624,7 @@
    "sektor": "Makanan & minuman",
    "situs_resmi": "https://www.mayoraindah.co.id/landing/Informasi-Bagi-Investor-8",
    "status_data": "sebagian",
-   "catatan": "Ringkasan risalah RUPS Tahunan 4 Juni 2026 belum tersedia. Keputusan dividen dan perubahan pengurus diambil dari catatan laporan keuangan 30 September 2026; jadwal cum/pembayaran dividen tidak ditemukan. Keterbukaan informasi lain di situs (penggantian Kepala Unit Audit Internal, perubahan Komite Audit, peringkat obligasi) tidak dimasukkan karena bukan aksi korporasi/perubahan Dewan Komisaris-Direksi.",
+   "catatan": "Tautan dokumen RUPS 2026 tidak tersedia di halaman RUPS, sehingga ringkasan risalah RUPS Tahunan 4 Juni 2026 belum diperoleh. Keputusan dividen dan perubahan pengurus diambil dari catatan laporan keuangan 30 September 2026; jadwal cum/pembayaran dividen tidak ditemukan. Keterbukaan informasi lain di situs (penggantian Kepala Unit Audit Internal, perubahan Komite Audit, peringkat obligasi) tidak dimasukkan karena bukan aksi korporasi/perubahan Dewan Komisaris-Direksi.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-05-20",
@@ -9775,7 +9775,7 @@
    "sektor": "Ritel",
    "situs_resmi": "https://ahi.id/id/investor-relation",
    "status_data": "sebagian",
-   "catatan": "Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
+   "catatan": "Laporan keuangan bersumber dari file laporan keuangan IDX.",
    "aksi_korporasi": [],
    "laporan_keuangan": {
     "periode": "30 September 2026 (9 bulan)",
@@ -9815,7 +9815,7 @@
     "catatan": "Beban pokok penjualan Rp3,58 T tidak termasuk beban usaha.",
     "sumber": [
      {
-      "judul": "FinancialStatement-2026-III-ACES.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "judul": "FinancialStatement-2026-III-ACES.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX)",
       "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
       "diakses": "2026-11-30"
      }
@@ -9831,7 +9831,7 @@
    "sektor": "Ritel",
    "situs_resmi": "https://www.map.co.id/investor/disclosure/",
    "status_data": "lengkap",
-   "catatan": "Pengumuman pengambilalihan (8 Mei 2026) dan laporan hasil penawaran tender wajib (30 Juli 2026) diterbitkan oleh pengendali baru (Pacific Universal Investments Pte. Ltd.) dan diunggah di situs Perseroan. informasi pengambilalihan diambil dari pengumuman Pasal 7.",
+   "catatan": "Pengumuman pengambilalihan (8 Mei 2026) dan laporan hasil penawaran tender wajib (30 Juli 2026) diterbitkan oleh pengendali baru (Pacific Universal Investments Pte. Ltd.) dan diunggah di situs Perseroan. Keterbukaan 9 September 2026 tentang kebijakan dividen hanya tersedia halaman sampulnya dalam bentuk gambar tanpa teks, sehingga isinya belum dapat diringkas. Dokumen 'KI Pengambilalihan' (L048) belum dapat diringkas; informasi pengambilalihan diambil dari pengumuman Pasal 7.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-05-08",
@@ -9982,7 +9982,7 @@
    "sektor": "Ritel",
    "situs_resmi": "https://www.mapactive.id/investor/disclosure/",
    "status_data": "lengkap",
-   "catatan": "RUPS Tahunan 24 Juni 2026 tidak memuat mata acara perubahan pengurus, dan tidak ditemukan keterbukaan perubahan manajemen di situs selama 2026. Perubahan pengendali di induk usaha (PT Mitra Adiperkasa Tbk) tidak dicatat di sini karena bukan aksi korporasi MAPA.",
+   "catatan": "Situs mapaktif.com ternyata bukan milik Perseroan; situs resmi adalah mapactive.id. RUPS Tahunan 24 Juni 2026 tidak memuat mata acara perubahan pengurus, dan tidak ditemukan keterbukaan perubahan manajemen di situs selama 2026. Perubahan pengendali di induk usaha (PT Mitra Adiperkasa Tbk) tidak dicatat di sini karena bukan aksi korporasi MAPA.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-06-24",
@@ -10234,7 +10234,7 @@
    "sektor": "Perbankan",
    "situs_resmi": "https://www.btn.co.id/",
    "status_data": "sebagian",
-   "catatan": "Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
+   "catatan": "Laporan keuangan bersumber dari file laporan keuangan IDX.",
    "aksi_korporasi": [],
    "laporan_keuangan": {
     "periode": "30 September 2026 (9 bulan)",
@@ -10274,7 +10274,7 @@
     "catatan": "Format bank: pendapatan memakai pendapatan bunga dan beban usaha memakai beban operasional, tidak termasuk beban bunga. ",
     "sumber": [
      {
-      "judul": "FinancialStatement-2026-III-BBTN.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "judul": "FinancialStatement-2026-III-BBTN.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX)",
       "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
       "diakses": "2026-11-30"
      }
@@ -10290,7 +10290,7 @@
    "sektor": "Perbankan",
    "situs_resmi": "https://www.danamon.co.id/tentang-danamon/Informasi-Investor",
    "status_data": "lengkap",
-   "catatan": "Halaman RUPS dan Informasi Dividen tidak memuat tautan dokumen 2026, sehingga keputusan dividen diambil dari catatan laporan keuangan 30 September 2026.",
+   "catatan": "Sebagian besar keterbukaan informasi 2026 tersedia dalam bentuk gambar tanpa teks. Halaman RUPS dan Informasi Dividen tidak memuat tautan dokumen 2026, sehingga keputusan dividen diambil dari catatan laporan keuangan 30 September 2026. Laporan Transaksi Afiliasi 19 Oktober 2026 dan usulan nama/logo bank hasil integrasi (6 Oktober 2026) belum dicantumkan.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-03-31",
@@ -10549,7 +10549,7 @@
    "sektor": "Konstruksi",
    "situs_resmi": "https://www.ptpp.co.id/id/investor/laporan-perusahaan",
    "status_data": "sebagian",
-   "catatan": "Laporan keuangan yang dipakai adalah interim 30 Juni 2026 (tidak diaudit, konsolidasian) karena belum ada laporan 30 September 2026 di halaman laporan keuangan saat diakses 2026-11-30; Ringkasan risalah RUPSLB 2026 tidak merinci metode restrukturisasi maupun nilai pinjaman. Ringkasan RUPST tahun buku 2025 tidak memuat keputusan dividen, sehingga tidak ada entri dividen. Status BUMN (Persero) sesuai nama resmi dan daftar_emiten.csv; penegasan status BUMN dari situs resmi belum dicek terpisah.",
+   "catatan": "Sumber utama: halaman Hubungan Investor ptpp.co.id (RUPS, Informasi Dividen, Laporan Keuangan) dan dokumen di homepage.ptpp.co.id. Laporan keuangan yang dipakai adalah interim 30 Juni 2026 (tidak diaudit, konsolidasian) karena belum ada laporan 30 September 2026 di halaman laporan keuangan saat diakses 2026-11-30; pembanding laba adalah 30 Juni 2025 dan pembanding neraca diasumsikan 31 Desember 2025 sesuai urutan kolom (header kolom belum diverifikasi secara terpisah). Ringkasan risalah RUPSLB 2026 tidak merinci metode restrukturisasi maupun nilai pinjaman. Ringkasan RUPST tahun buku 2025 tidak memuat keputusan dividen, sehingga tidak ada entri dividen. Status BUMN (Persero) sesuai nama resmi perseroan; penegasan status BUMN dari situs resmi belum dicek terpisah.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-09-15",
@@ -10850,7 +10850,7 @@
    "sektor": "Kesehatan",
    "situs_resmi": "https://www.kimiafarma.co.id/id/keterbukaan-informasi-yang-perlu-diketahui-publik",
    "status_data": "sebagian",
-   "catatan": "Laporan keuangan yang dipakai adalah laporan triwulan III 2026 (30 September 2026, 9 bulan), tidak diaudit, konsolidasian; satuan di laporan tertulis ribuan rupiah. Pendapatan memakai penjualan neto dan beban usaha memakai beban usaha (penjualan, umum, dan administrasi), tidak termasuk beban pokok penjualan. Laba bersih memakai laba (rugi) tahun berjalan yang diatribusikan kepada pemilik entitas induk. Status BUMN (Persero) sesuai nama resmi dan keterangan di dokumen keterbukaan informasi. Tidak ditemukan keputusan dividen pada RUPS 3 Juni 2026 (ringkasan mata acara: laporan tahunan, pengawasan, remunerasi, dan perubahan pengurus). uraian keputusan arbitrase dan dampak finansialnya belum dinilai.",
+   "catatan": "Sumber utama: halaman Keterbukaan Informasi, Laporan Keuangan Triwulan, dan Keputusan RUPS di kimiafarma.co.id (diakses 2026-11-30). Laporan keuangan yang dipakai adalah laporan triwulan III 2026 (30 September 2026, 9 bulan), tidak diaudit, konsolidasian; satuan di laporan tertulis ribuan rupiah. Pendapatan memakai penjualan neto dan beban usaha memakai beban usaha (penjualan, umum, dan administrasi), tidak termasuk beban pokok penjualan. Laba bersih memakai laba (rugi) tahun berjalan yang diatribusikan kepada pemilik entitas induk. Status BUMN (Persero) sesuai nama resmi dan keterangan di dokumen keterbukaan informasi. Tidak ditemukan keputusan dividen pada RUPS 3 Juni 2026 (ringkasan mata acara: laporan tahunan, pengawasan, remunerasi, dan perubahan pengurus). Judul dan tanggal dokumen 28 Juni 2026 dan 27 Juli 2026 diperiksa dari isinya; uraian keputusan arbitrase dan dampak finansialnya belum dinilai.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-01-05",
@@ -11014,7 +11014,7 @@
    "sektor": "Transportasi",
    "situs_resmi": "https://www.garuda-indonesia.com",
    "status_data": "sebagian",
-   "catatan": "Laporan keuangan diambil dari file yang diunduh manual dari IDX.",
+   "catatan": "Laporan keuangan bersumber dari file laporan keuangan IDX.",
    "aksi_korporasi": [],
    "laporan_keuangan": {
     "periode": "30 September 2026 (9 bulan)",
@@ -11054,7 +11054,7 @@
     "catatan": "Angka dalam juta dolar AS. Laba bersih negatif berarti rugi. Beban lainnya (termasuk beban bunga dan keuangan) tidak termasuk beban usaha.",
     "sumber": [
      {
-      "judul": "FinancialStatement-2026-III-GIAA.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX, diunduh manual oleh pemilik proyek)",
+      "judul": "FinancialStatement-2026-III-GIAA.xlsx (laporan keuangan Q3 2026 dari halaman Laporan Keuangan dan Tahunan IDX)",
       "url": "https://www.idx.co.id/id/perusahaan-tercatat/laporan-keuangan-dan-tahunan",
       "diakses": "2026-11-30"
      }
@@ -11070,7 +11070,7 @@
    "sektor": "Transportasi",
    "situs_resmi": "https://www.gmf-aeroasia.co.id/investor-relations",
    "status_data": "sebagian",
-   "catatan": "laporan terbaru yang dipakai adalah kuartal I 2026 (tidak diaudit).",
+   "catatan": "Laporan 30 September 2026 belum ditemukan di situs resmi; laporan terbaru yang dipakai adalah kuartal I 2026 (tidak diaudit).",
    "aksi_korporasi": [
     {
      "tanggal": "2026-05-25",

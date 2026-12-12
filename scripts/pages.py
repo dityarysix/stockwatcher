@@ -86,7 +86,7 @@ FOOT_NAV = """<ul class="foot-nav">
   </ul>"""
 
 FOOT_TEXT = f"""<details class="foot-more"><summary>Sumber dan disclaimer</summary>
-  <p>Sumber: situs resmi masing-masing emiten. Beberapa laporan keuangan diambil dari file laporan keuangan di situs IDX yang diunduh manual. Setiap entri menautkan dokumen aslinya beserta tanggal akses. Angka laporan keuangan disalin dari laporan publikasi perusahaan; periksa dokumen aslinya sebelum mengambil keputusan.</p>
+  <p>Sumber: situs resmi masing-masing emiten. Beberapa laporan keuangan diambil dari file laporan keuangan di situs IDX yang dikumpulkan manual. Setiap entri menautkan dokumen aslinya beserta tanggal akses. Angka laporan keuangan disalin dari laporan publikasi perusahaan; periksa dokumen aslinya sebelum mengambil keputusan.</p>
   <p>Menemukan data yang keliru atau kurang lengkap? Kirim koreksi beserta tautan sumbernya ke <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
   <p>Bukan saran investasi. Cek Saham dikelola secara independen, dapat menampilkan iklan, dan tidak berafiliasi dengan PT Bursa Efek Indonesia maupun emiten mana pun.</p></details>"""
 
@@ -152,25 +152,37 @@ def sektor_page(sektor, emiten_sektor):
     sebagian = sum(1 for x in emiten_sektor if x.get("status_data") == "sebagian")
     blok = sum(1 for x in emiten_sektor if x.get("status_data") == "tidak_dapat_diakses")
     ringkas = (f"{n} emiten sektor {sektor} dipantau di Cek Saham. "
-               f"{lengkap} lengkap, {sebagian} sebagian, dan {blok} situs resminya tidak dapat dibaca otomatis.")
+               f"{lengkap} lengkap, {sebagian} sebagian, dan {blok} emiten belum dapat dirangkum dari situs resminya.")
     from collections import Counter
-    jenis = Counter(a.get("jenis") for x in emiten_sektor for a in (x.get("aksi_korporasi") or []) if a.get("jenis"))
+    jenis = Counter(a.get("jenis") for x in emiten_sektor for a in (x.get("aksi_korporasi") or []) if a.get("jenis") and a.get("jenis").lower() != "lainnya")
     top = ", ".join(f"{j.lower()} ({n})" for j, n in jenis.most_common(3))
     blok_semua = all(x.get("status_data") == "tidak_dapat_diakses" for x in emiten_sektor)
     if top:
         konteks = f"Jenis aksi korporasi yang paling sering tercatat di sektor ini: {top}. "
     elif blok_semua:
-        konteks = "Data aksi korporasi di sektor ini belum tersedia, karena situs resmi emitennya tidak dapat dibaca otomatis. "
+        konteks = "Data aksi korporasi di sektor ini belum tersedia, karena dokumen di situs resmi emitennya belum dapat dirangkum. "
     else:
         konteks = "Belum ada aksi korporasi yang tercatat di sektor ini sejak 1 Januari 2026. "
-    konteks += ("Setiap emiten di bawah menautkan ke halaman detailnya, yang memuat sumber dan tanggal akses untuk setiap entri. "
-                "Panduan membaca laporan ada di halaman Panduan.")
+    konteks = konteks.rstrip()
+    lk_list = [f"{x['kode']}: {x['laporan_keuangan'].get('periode')}" for x in sorted(emiten_sektor, key=lambda x: x["kode"])
+               if x.get("laporan_keuangan") and x["laporan_keuangan"].get("periode")]
+    mn_list = [f"{x['kode']}: {len(x['perubahan_manajemen'])} entri" for x in sorted(emiten_sektor, key=lambda x: x["kode"])
+               if x.get("perubahan_manajemen")]
+    if lk_list:
+        preview = "; ".join(lk_list[:6]) + (f"; dan {len(lk_list) - 6} lainnya" if len(lk_list) > 6 else "")
+        konteks += f" Laporan keuangan tersedia untuk {len(lk_list)} dari {n} emiten: {preview}."
+    if mn_list:
+        preview = "; ".join(mn_list[:6]) + (f"; dan {len(mn_list) - 6} lainnya" if len(mn_list) > 6 else "")
+        konteks += f" Perubahan manajemen tercatat di {len(mn_list)} emiten: {preview}."
+    konteks += " Setiap emiten yang punya data menautkan ke halaman detailnya, yang memuat sumber dan tanggal akses untuk setiap entri."
     baris = []
     for x in sorted(emiten_sektor, key=lambda x: x["kode"]):
         ak = len(x.get("aksi_korporasi") or [])
         mn = len(x.get("perubahan_manajemen") or [])
         st = STATUS.get(x.get("status_data"), x.get("status_data"))
-        baris.append(f'<tr><td><a class="ticker" href="/emiten/{x["kode"].lower()}/">{e(x["kode"])}</a><span class="co">{e(x.get("nama"))}</span></td>'
+        kode_html = (f'<a class="ticker" href="/emiten/{x["kode"].lower()}/">{e(x["kode"])}</a>' if not kosong(x)
+                     else f'<span class="ticker">{e(x["kode"])}</span>')
+        baris.append(f'<tr><td>{kode_html}<span class="co">{e(x.get("nama"))}</span></td>'
                      f'<td class="num">{ak}</td><td class="num">{mn}</td><td>{e(st)}</td></tr>')
     body = f"""<p class="crumb"><a href="/">Ringkasan</a> / Sektor {e(sektor)}</p>
 <h1>Emiten sektor {e(sektor)}</h1>
@@ -195,7 +207,7 @@ def ringkasan_emiten(d):
         jenis = sorted({x.get("jenis") for x in ak if x.get("jenis")})
         kalimat.append(f"Sejak 1 Januari 2026 tercatat {len(ak)} aksi korporasi di situs resminya, meliputi {', '.join(j.lower() for j in jenis)}.")
     elif d.get("status_data") == "tidak_dapat_diakses" or d.get("situs_diblokir"):
-        kalimat.append("Situs resminya tidak dapat dibaca otomatis, sehingga aksi korporasinya belum tercatat.")
+        kalimat.append("Dokumen di situs resminya belum dapat dirangkum, sehingga aksi korporasinya belum tercatat.")
     else:
         kalimat.append("Belum ditemukan aksi korporasi di situs resminya sejak 1 Januari 2026.")
     if mn:
@@ -220,7 +232,7 @@ def highlights_static(d):
 
 def terkait(d, semua):
     """Emiten lain di sektor yang sama, sebagai tautan internal."""
-    lain = [x for x in semua if x["sektor"] == d["sektor"] and x["kode"] != d["kode"]]
+    lain = [x for x in semua if x["sektor"] == d["sektor"] and x["kode"] != d["kode"] and not kosong(x)]
     lain.sort(key=lambda x: x["kode"])
     if not lain:
         return ""
@@ -249,7 +261,7 @@ PANDUAN_INDEX = f"""<div class="prose">
 </ol>
 <h2>Pertanyaan umum</h2>
 <p><strong>Apakah Cek Saham memberi rekomendasi beli atau jual?</strong> Tidak. Cek Saham hanya merangkum keterbukaan informasi. Keputusan investasi tetap di tangan Anda.</p>
-<p><strong>Mengapa ada emiten dengan data kosong?</strong> Sebagian situs resmi emiten tidak dapat dibaca otomatis. Emiten itu ditandai, dan datanya belum lengkap.</p>
+<p><strong>Mengapa ada emiten dengan data kosong?</strong> Dokumen di sebagian situs resmi emiten belum dapat kami rangkum. Emiten itu ditandai, dan datanya belum lengkap.</p>
 <p><strong>Seberapa sering data diperbarui?</strong> Secara berkala. Tanggal pembaruan terakhir tampil di beranda.</p>
 </div>"""
 
@@ -296,19 +308,19 @@ PANDUAN_GLOSARIUM = """<div class="prose">
 
 PANDUAN_METODE = f"""<div class="prose">
 <h1>Dari mana data berasal</h1>
-<p>Cek Saham mengambil data dari situs resmi masing-masing perusahaan dan, untuk sebagian laporan keuangan, dari file laporan keuangan di situs IDX yang diunduh manual, termasuk halaman hubungan investor, laporan keuangan, dan ringkasan risalah RUPS. Setiap entri menautkan dokumen aslinya beserta tanggal aksesnya.</p>
+<p>Cek Saham mengambil data dari situs resmi masing-masing perusahaan dan, untuk sebagian laporan keuangan, dari file laporan keuangan di situs IDX yang dikumpulkan manual, termasuk halaman hubungan investor, laporan keuangan, dan ringkasan risalah RUPS. Setiap entri menautkan dokumen aslinya beserta tanggal aksesnya.</p>
 <h2>Yang kami lakukan</h2>
 <ul>
-<li>Angka laporan keuangan dicocokkan dengan teks dokumen sumbernya sebelum ditayangkan, bila file sumbernya tersedia.</li>
+<li>Angka laporan keuangan dicocokkan dengan teks dokumen sumbernya sebelum ditayangkan, bila dokumen sumbernya tersedia dalam bentuk teks.</li>
 <li>Entri yang hanya berupa simpulan ditandai di ringkasannya.</li>
 <li>Data diperbarui secara berkala. Kalau ada dokumen baru, kami tinjau sebelum tayang.</li>
 </ul>
 <h2>Pertanyaan umum</h2>
-<p><strong>Kenapa ada emiten yang datanya belum lengkap?</strong> Karena situs resminya tidak dapat dibaca otomatis saat pengumpulan.</p>
+<p><strong>Kenapa ada emiten yang datanya belum lengkap?</strong> Karena dokumen di situs resminya belum dapat kami rangkum saat pengumpulan.</p>
 <p><strong>Apakah data bisa dipakai ulang?</strong> Ringkasan dan tautan di Cek Saham ditulis ulang dengan kata-kata sendiri. Dokumen aslinya tetap milik perusahaan dan penerbitnya.</p>
 <h2>Yang tidak kami lakukan</h2>
 <ul>
-<li>Tidak menembus pemblokiran situs. Ketika situs sebuah perusahaan tidak dapat dibaca, emitennya ditandai dan datanya belum tersedia.</li>
+<li>Tidak menembus pemblokiran situs. Ketika dokumen di situs sebuah perusahaan belum dapat kami rangkum, emitennya ditandai dan datanya belum tersedia.</li>
 <li>Tidak mengambil data harga saham, karena itu memerlukan lisensi terpisah.</li>
 </ul>
 <p>Menemukan kesalahan? Kirim koreksi ke <a href="mailto:info@ceksaham.live">info@ceksaham.live</a>.</p>
@@ -319,8 +331,8 @@ def emiten_page(d, semua=()):
     blocked = d.get("status_data") == "tidak_dapat_diakses" or d.get("situs_diblokir")
     note = ""
     if d.get("status_data") != "lengkap":
-        msg = {"sebagian": "Situs resmi emiten ini tidak dapat dibaca otomatis, jadi aksi korporasi dan perubahan manajemen belum tersedia." if d.get("situs_diblokir") else "Data emiten ini belum lengkap.",
-               "tidak_dapat_diakses": "Situs resmi emiten ini tidak dapat dibaca otomatis saat pengumpulan data.",
+        msg = {"sebagian": "Dokumen di situs resmi emiten ini belum dapat kami rangkum, jadi aksi korporasi dan perubahan manajemen belum tersedia." if d.get("situs_diblokir") else "Data emiten ini belum lengkap.",
+               "tidak_dapat_diakses": "Dokumen di situs resmi emiten ini belum dapat kami rangkum.",
                "belum_dikumpulkan": "Data emiten ini belum dikumpulkan."}.get(d.get("status_data"), "")
         note = f'<p class="notice">{e(msg)} {e(d.get("catatan"))}</p>'
 
@@ -333,6 +345,8 @@ def emiten_page(d, semua=()):
         rows = []
         for k, l in POS:
             v = (lk.get("pos") or {}).get(k)
+            if not v or all(x is None for x in v):
+                continue
             lab = (lk.get("label") or {}).get(k) or l
             cmp_ = lk.get("pembanding_neraca") if k in ("aset", "liabilitas") else lk.get("pembanding_lr")
             col = k in ("laba_bersih", "pendapatan")
@@ -376,14 +390,14 @@ TENTANG = f"""<div class="prose">
 <h2>Dari mana datanya</h2>
 <ul>
 <li>Sumber utama adalah situs resmi masing-masing emiten, misalnya halaman hubungan investor, laporan keuangan, dan ringkasan risalah RUPS.</li>
-<li>Untuk sebagian emiten, laporan keuangan diambil dari file laporan keuangan di situs Bursa Efek Indonesia yang diunduh secara manual.</li>
+<li>Untuk sebagian emiten, laporan keuangan diambil dari file laporan keuangan di situs Bursa Efek Indonesia yang dikumpulkan secara manual.</li>
 <li>Setiap entri mencantumkan tautan ke dokumen asli dan tanggal akses. Isi ditulis ulang sebagai ringkasan; dokumen asli tidak disalin.</li>
 <li>Entri yang merupakan simpulan, misalnya pengurus yang tidak lagi tercantum dalam susunan baru, ditandai di ringkasannya.</li>
-<li>Angka laporan keuangan dicocokkan secara otomatis dengan teks dokumen sumbernya sebelum ditayangkan.</li>
+<li>Angka laporan keuangan dicocokkan dengan teks dokumen sumbernya sebelum ditayangkan, bila dokumen sumbernya tersedia dalam bentuk teks.</li>
 </ul>
 <h2>Batasan</h2>
 <ul>
-<li>Sebagian situs emiten tidak dapat dibaca secara otomatis. Emiten tersebut ditandai dan datanya bisa belum lengkap.</li>
+<li>Dokumen di sebagian situs emiten belum dapat kami rangkum. Emiten tersebut ditandai dan datanya bisa belum lengkap.</li>
 <li>Data diperbarui secara berkala, sehingga informasi terbaru bisa belum tercantum.</li>
 <li>Cek Saham bukan saran investasi. Selalu periksa dokumen asli sebelum mengambil keputusan.</li>
 </ul>
@@ -430,6 +444,16 @@ def patch_index():
     s = re.sub(r'<footer class="wrap foot">.*?<p class="muted" id="built"></p>',
                lambda m: f'<footer class="wrap foot">\n  {FOOT_NAV}\n  {FOOT_TEXT}\n  <p class="muted" id="built"></p>', s, count=1, flags=re.S)
     s = s.replace('<script src="app.js"></script>', '<script src="/app.js"></script>')
+    sek = sorted({x["sektor"] for x in json.loads((DOCS / "data/semua.json").read_text(encoding="utf-8"))["emiten"] if x.get("sektor")})
+    grup_sek = {x: [y for y in json.loads((DOCS / "data/semua.json").read_text(encoding="utf-8"))["emiten"] if y.get("sektor") == x] for x in sek}
+    sek = [x for x in sek if not all(kosong(y) for y in grup_sek[x])]
+    daftar = "".join(f'<li><a href="/sektor/{slug_sektor(x)}/">{e(x)}</a></li>' for x in sek)
+    statis = ('<h1>Cek Saham: keterbukaan informasi emiten BEI</h1>'
+              '<p>Cek Saham merangkum aksi korporasi, laporan keuangan, dan perubahan manajemen 116 emiten Bursa Efek Indonesia sejak 1 Januari 2026. '
+              'Setiap entri menautkan sumber resminya. Cek Saham bukan rekomendasi jual atau beli.</p>'
+              f'<h2>Sektor</h2><ul>{daftar}</ul>')
+    s = re.sub(r'(<main class="wrap" id="app" tabindex="-1">)(.*?)(</main>)',
+               lambda m: m.group(1) + '\n  ' + statis + '\n' + m.group(3), s, count=1, flags=re.S)
     p.write_text(s, encoding="utf-8")
 
 

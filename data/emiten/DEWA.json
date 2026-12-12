@@ -4,7 +4,7 @@
   "sektor": "Jasa tambang",
   "situs_resmi": "https://www.ptdh.co.id/investor",
   "status_data": "sebagian",
-  "catatan": "untuk entri terkait dipakai siaran pers resmi atau hanya judul dokumen. Ringkasan risalah RUPST 29 Juni 2026 tidak tercantum di situs.",
+  "catatan": "Daftar dokumen diambil dari halaman Investor ptdh.co.id. Sebagian keterbukaan informasi 2026 (DEWA 007, 011, 020, 042, 058, 068) tersedia dalam bentuk gambar tanpa teks, sehingga isinya belum dapat diringkas; untuk entri terkait dipakai siaran pers resmi atau hanya judul dokumen. Ringkasan risalah RUPST 29 Juni 2026 tidak tercantum di situs. Siaran pers menyebut RUPST 'menyetujui susunan Dewan Komisaris dan Direksi', tetapi tanpa rincian nama, sehingga perubahan pengurus tidak dapat dipastikan. Keterbukaan 2 Oktober 2026 menyangkut perubahan Komite Audit, bukan Direksi/Dewan Komisaris .",
   "aksi_korporasi": [
     {
       "tanggal": "2026-01-19",
@@ -28,7 +28,7 @@
       "tanggal": "2026-02-06",
       "jenis": "Lainnya",
       "judul": "Amandemen perjanjian penyelesaian utang dengan PT Madhani Talatah Nusantara dan PT Andhesti Tungkas Pratama",
-      "ringkasan": "Keterbukaan informasi 6 Februari 2026 tentang amandemen perjanjian penyelesaian utang dengan kedua pihak tersebut. Isi dokumen berupa pindaian yang tidak dapat diekstrak, sehingga rinciannya tidak dicatat.",
+      "ringkasan": "Keterbukaan informasi 6 Februari 2026 tentang amandemen perjanjian penyelesaian utang dengan kedua pihak tersebut. Isi dokumen tersedia dalam bentuk gambar tanpa teks, sehingga rinciannya tidak dicatat.",
       "sumber": [
         {
           "judul": "Keterbukaan informasi DEWA 011 - Informasi Amandemen Perjanjian Penyelesaian (6 Februari 2026)",
@@ -41,7 +41,7 @@
       "tanggal": "2026-02-13",
       "jenis": "Buyback",
       "judul": "Pengakhiran program pembelian kembali saham",
-      "ringkasan": "Sepanjang Januari sampai Februari 2026 DEWA rutin melaporkan hasil buyback, lalu pada 13 Februari 2026 menerbitkan keterbukaan 'Pengakhiran Pembelian Kembali'. Jumlah saham dan dana yang terpakai tidak dicatat karena dokumennya berupa pindaian.",
+      "ringkasan": "Sepanjang Januari sampai Februari 2026 DEWA rutin melaporkan hasil buyback, lalu pada 13 Februari 2026 menerbitkan keterbukaan 'Pengakhiran Pembelian Kembali'. Jumlah saham dan dana yang terpakai tidak dicatat karena dokumennya tersedia dalam bentuk gambar.",
       "sumber": [
         {
           "judul": "Keterbukaan informasi DEWA 020 - Pengakhiran Pembelian Kembali (13 Februari 2026)",
@@ -103,7 +103,7 @@
       "tanggal": "2026-10-22",
       "jenis": "Lainnya",
       "judul": "Pendirian anak usaha baru (DH Logistik)",
-      "ringkasan": "Keterbukaan informasi 22 Oktober 2026 tentang pendirian anak usaha baru; nama berkasnya menyebut DH Logistik. Isinya berupa pindaian yang tidak dapat diekstrak, sehingga modal dan kepemilikan tidak dicatat.",
+      "ringkasan": "Keterbukaan informasi 22 Oktober 2026 tentang pendirian anak usaha baru; nama berkasnya menyebut DH Logistik. Isinya tersedia dalam bentuk gambar tanpa teks, sehingga modal dan kepemilikan tidak dicatat.",
       "sumber": [
         {
           "judul": "Keterbukaan informasi DEWA 068 - KI Pendirian DH Logistik (22 Oktober 2026)",
