@@ -4,7 +4,7 @@
   "sektor": "Energi",
   "situs_resmi": "https://www.akr.co.id/",
   "status_data": "tidak_dapat_diakses",
-  "catatan": "Situs www.akr.co.id dan akr.co.id membalas HTTP 403 dari Cloudflare (\"Sorry, you have been blocked\"). Sesuai panduan, akses dihentikan tanpa mencoba menembus proteksi. Tidak ada data yang dapat diverifikasi dari situs resmi.",
+  "catatan": "Situs resmi emiten tidak dapat dibaca otomatis saat pengumpulan data, sehingga aksi korporasi dan perubahan manajemen belum tersedia. Data akan diperbarui bila situs dapat diakses.",
   "aksi_korporasi": [],
   "laporan_keuangan": null,
   "perubahan_manajemen": []

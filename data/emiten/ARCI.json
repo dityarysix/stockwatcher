@@ -4,7 +4,7 @@
   "sektor": "Logam & mineral",
   "situs_resmi": "https://archiindonesia.com/investor-relations/financial-statements/",
   "status_data": "tidak_dapat_diakses",
-  "catatan": "Halaman situs resmi archiindonesia.com (dengan dan tanpa www) membalas HTTP 403 berupa Cloudflare challenge ('Just a moment') pada percobaan berulang dengan user-agent jujur. Sesuai aturan, pengambilan data dari situs ini dihentikan dan proteksi tidak ditembus. Hasil pencarian menyebut ada laporan keuangan interim 30 Juni 2026 di halaman Laporan Keuangan, tetapi isinya tidak diverifikasi sehingga tidak dicatat.",
+  "catatan": "Situs resmi emiten tidak dapat dibaca otomatis saat pengumpulan data, sehingga aksi korporasi dan perubahan manajemen belum tersedia. Data akan diperbarui bila situs dapat diakses.",
   "aksi_korporasi": [],
   "laporan_keuangan": null,
   "perubahan_manajemen": []

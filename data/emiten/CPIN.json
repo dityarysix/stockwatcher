@@ -4,7 +4,7 @@
   "sektor": "Pakan & peternakan",
   "situs_resmi": "https://www.cp.co.id",
   "status_data": "tidak_dapat_diakses",
-  "catatan": "Situs www.cp.co.id gagal diverifikasi sertifikat TLS-nya (rantai sertifikat tidak lengkap). Verifikasi keamanan tidak dimatikan, jadi situs tidak dibaca.",
+  "catatan": "Situs resmi emiten tidak dapat dibaca otomatis saat pengumpulan data, sehingga aksi korporasi dan perubahan manajemen belum tersedia. Data akan diperbarui bila situs dapat diakses.",
   "aksi_korporasi": [],
   "laporan_keuangan": null,
   "perubahan_manajemen": []

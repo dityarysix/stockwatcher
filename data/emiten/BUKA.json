@@ -4,7 +4,7 @@
   "sektor": "Teknologi",
   "situs_resmi": "https://ir.bukalapak.com/",
   "status_data": "tidak_dapat_diakses",
-  "catatan": "Domain bukalapak.com menolak akses agen otomatis (pemblokiran crawler di sisi situs), jadi tidak dilanjutkan.",
+  "catatan": "Situs resmi emiten tidak dapat dibaca otomatis saat pengumpulan data, sehingga aksi korporasi dan perubahan manajemen belum tersedia. Data akan diperbarui bila situs dapat diakses.",
   "aksi_korporasi": [],
   "laporan_keuangan": null,
   "perubahan_manajemen": []

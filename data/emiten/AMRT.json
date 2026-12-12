@@ -4,7 +4,7 @@
   "sektor": "Ritel",
   "situs_resmi": "https://alfamart.co.id/",
   "status_data": "tidak_dapat_diakses",
-  "catatan": "Situs resmi alfamart.co.id membalas dengan halaman tantangan reCAPTCHA (bukan konten) saat diakses dengan curl ber-user-agent jujur pada 23 November 2026; sesuai panduan, akses dihentikan. Subdomain corporate.alfamart.co.id gagal tersambung (502). Pencarian web terbatas domain alfamart.co.id tidak menemukan dokumen investor 2026. Tidak ada data yang dicantumkan.",
+  "catatan": "Situs resmi emiten tidak dapat dibaca otomatis saat pengumpulan data, sehingga aksi korporasi dan perubahan manajemen belum tersedia. Data akan diperbarui bila situs dapat diakses.",
   "aksi_korporasi": [],
   "laporan_keuangan": null,
   "perubahan_manajemen": []

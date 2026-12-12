@@ -4,7 +4,7 @@
   "sektor": "Jasa energi",
   "situs_resmi": "https://www.elnusa.co.id/",
   "status_data": "tidak_dapat_diakses",
-  "catatan": "Koneksi ke www.elnusa.co.id dan elnusa.co.id diputus berulang kali oleh server (connection reset) pada tiga percobaan dengan jeda. Sesuai panduan, akses dihentikan tanpa mencari jalan lain. Tidak ada data yang dapat diverifikasi dari situs resmi.",
+  "catatan": "Situs resmi emiten tidak dapat dibaca otomatis saat pengumpulan data, sehingga aksi korporasi dan perubahan manajemen belum tersedia. Data akan diperbarui bila situs dapat diakses.",
   "aksi_korporasi": [],
   "laporan_keuangan": null,
   "perubahan_manajemen": []

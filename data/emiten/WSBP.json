@@ -4,7 +4,7 @@
   "sektor": "Material dasar",
   "situs_resmi": "https://www.waskitabetonprecast.com",
   "status_data": "tidak_dapat_diakses",
-  "catatan": "Situs resmi waskitabetonprecast.com tidak dapat dijangkau (502) saat pengumpulan data. Percobaan ulang 2026-11-30 (satu kali, user-agent jujur, verifikasi TLS aktif) juga gagal: koneksi ditutup (curl 56) dan sebelumnya 502. Tidak ada data dari sumber lain yang dipakai.",
+  "catatan": "Situs resmi emiten tidak dapat dibaca otomatis saat pengumpulan data, sehingga aksi korporasi dan perubahan manajemen belum tersedia. Data akan diperbarui bila situs dapat diakses.",
   "aksi_korporasi": [],
   "laporan_keuangan": null,
   "perubahan_manajemen": []
