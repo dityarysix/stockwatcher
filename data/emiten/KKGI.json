@@ -4,8 +4,65 @@
   "sektor": "Batu bara",
   "situs_resmi": "https://www.raintbk.com/",
   "status_data": "sebagian",
-  "catatan": "Dokumen terbaru di daftar keterbukaan terbit 6 November 2026 (laporan kepemilikan saham, belum dicatat karena bukan aksi korporasi atau perubahan pengurus). Daftar keterbukaan yang lebih lama (21 Juli 2026 pengunduran diri direksi KKGI; 14 Agustus 2026 pengunduran diri direksi PT Resource Alam Indonesia; laporan kepemilikan saham Agustus-September 2026) belum dimasukkan dan perlu diverifikasi isinya. Laporan keuangan dan halaman RUPS belum diperiksa.",
-  "aksi_korporasi": [],
-  "laporan_keuangan": null,
+  "catatan": "Laporan keuangan 30 September 2026 sudah diambil dari dokumen resmi, berstatus reviu (tidak diaudit). Angka dalam USD penuh. Transaksi afiliasi 21 Desember 2026 sudah dicatat. Keterbukaan lain yang lebih lama (21 Juli 2026 pengunduran diri direksi KKGI; 14 Agustus 2026 pengunduran diri direksi PT Resource Alam Indonesia; laporan kepemilikan saham Agustus-Desember 2026) belum dimasukkan karena belum diperiksa isinya. Laporan kepemilikan saham dan dematerialisasi efek tidak dicatat karena bukan aksi korporasi atau perubahan pengurus. Halaman RUPS belum diperiksa, sehingga status_data tetap sebagian.",
+  "aksi_korporasi": [
+    {
+      "tanggal": "2026-12-21",
+      "jenis": "Lainnya",
+      "judul": "Transaksi afiliasi: sewa PLTS 15 tahun senilai sekitar Rp86,82 miliar dan pinjaman Rp17,5 miliar dari PT Prakarsa Tani Sejati",
+      "ringkasan": "Transaksi afiliasi, tanggal transaksi 21 Desember 2026. PT Khatulistiwa Hidro Energi (KHE, anak usaha yang dimiliki 90,5% oleh KKGI) menyewakan PLTS kepada PT Prakarsa Tani Sejati (PTS, pihak afiliasi karena direksi dan komisarisnya sama) selama 15 tahun, nilai kurang lebih Rp86,82 miliar. PTS juga memberi pinjaman pokok maksimal Rp17,5 miliar kepada KHE untuk membiayai investasi pembangkit. Penilai KJPP Sugianto Prasodjo dan Rekan menyatakan transaksi wajar.",
+      "sumber": [
+        {
+          "judul": "Keterbukaan Informasi Transaksi Afiliasi (21 Desember 2026)",
+          "url": "https://raintbk.com/wp-content/uploads/2026/12/Keterbukaan-Informasi-Transaksi-Afiliasi-21122026-IND.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    }
+  ],
+  "laporan_keuangan": {
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "USD",
+    "format": "umum",
+    "audit": "Ditinjau (reviu), tidak diaudit; konsolidasian interim",
+    "pos": {
+      "aset": [
+        186362453,
+        181706558
+      ],
+      "pendapatan": [
+        106850918,
+        109643739
+      ],
+      "beban_usaha": [
+        10137972,
+        14475496
+      ],
+      "laba_bersih": [
+        12007283,
+        1026759
+      ],
+      "liabilitas": [
+        38121263,
+        30552660
+      ]
+    },
+    "label": {
+      "pendapatan": "Pendapatan usaha",
+      "beban_usaha": "Beban penjualan + beban umum dan administrasi",
+      "laba_bersih": "Laba periode berjalan yang dapat diatribusikan kepada pemilik entitas induk",
+      "liabilitas": "Jumlah liabilitas"
+    },
+    "catatan": "Beban usaha = beban penjualan (2.508.564; 2025: 6.337.683) + beban umum dan administrasi (7.629.408; 2025: 8.137.813). Beban lain-lain dan pajak tidak dimasukkan. Angka dalam USD penuh.",
+    "sumber": [
+      {
+        "judul": "Laporan Keuangan Konsolidasian Interim 30 September 2026",
+        "url": "https://raintbk.com/wp-content/uploads/2026/12/Laporan-Keuangan-Interim-Konsolidasian-30-September-2026.pdf",
+        "diakses": "2026-12-30"
+      }
+    ]
+  },
   "perubahan_manajemen": []
 }

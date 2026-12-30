@@ -2,10 +2,85 @@
   "kode": "AMRT",
   "nama": "Sumber Alfaria Trijaya Tbk",
   "sektor": "Ritel",
-  "situs_resmi": "https://alfamart.co.id/",
-  "status_data": "tidak_dapat_diakses",
-  "catatan": "",
-  "aksi_korporasi": [],
-  "laporan_keuangan": null,
+  "situs_resmi": "https://alfamart.co.id/investor-area/laporan-keuangan",
+  "status_data": "sebagian",
+  "catatan": "Diperbarui 2026-12-30. Situs resmi kini dapat dibuka dan memuat laporan keuangan 30 September 2026 serta risalah RUPST 4 Juni 2026. Pada pembaruan sebelumnya situs ini belum bisa diakses, sekarang sudah. Dokumen RUPST 4 Juni 2026 tidak memuat perubahan pengurus. Dalam risalah, tanggal daftar pemegang saham yang berhak (25 Juni 2026) berbeda dengan jadwal cum dividen (12 dan 17 Juni 2026). Tanggal pencatatan dividen tidak dicantumkan karena tidak bisa dipastikan dari dokumen; yang dicantumkan adalah jadwal cum, ex, dan pembayaran. Aksi korporasi lain belum diperiksa, sehingga status belum lengkap.",
+  "aksi_korporasi": [
+    {
+      "tanggal": "2026-06-04",
+      "jenis": "Dividen",
+      "judul": "Dividen tunai tahun buku 2025: Rp41,50 per saham (total Rp1,71 triliun)",
+      "ringkasan": "RUPST 4 Juni 2026 menyetujui dividen tunai Rp41,50 per saham, total Rp1.705.311 juta, diambil dari laba bersih 2025, dan cadangan umum Rp1.000 juta. Jadwal: cum dividen pasar reguler dan negosiasi 12 Juni 2026, ex dividen 15 Juni 2026, cum dividen pasar tunai 17 Juni 2026, ex dividen pasar tunai 18 Juni 2026, dan pembayaran mulai 25 Juni 2026. Sisa laba bersih Rp1.704.578 juta dicatat sebagai laba yang ditahan.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 (RUPST 4 Juni 2026, mata acara kedua)",
+          "url": "https://alfamart.co.id/media/rups-agenda/June2026/jqbqoL3B0kSdffdjH8bt.pdf",
+          "diakses": "2026-12-30"
+        },
+        {
+          "judul": "Laporan keuangan konsolidasian interim 30 September 2026 (catatan Saldo Laba, dividen)",
+          "url": "https://alfamart.co.id/media/report-lists/November2026/jK1pKNhZwatcKBcMq819.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-10-01",
+      "jenis": "Dividen",
+      "judul": "Dividen interim tahun buku 2026: Rp14,50 per saham (total Rp595.832 juta)",
+      "ringkasan": "Dividen interim Rp14,50 per saham, total Rp595.832 juta, disetujui 1 Oktober 2026 dan dibayar 27 Oktober 2026, sebagaimana tercantum di catatan 32 laporan keuangan 30 September 2026.",
+      "sumber": [
+        {
+          "judul": "Laporan keuangan konsolidasian interim 30 September 2026 (tidak diaudit)",
+          "url": "https://alfamart.co.id/media/report-lists/November2026/jK1pKNhZwatcKBcMq819.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    }
+  ],
+  "laporan_keuangan": {
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "juta rupiah",
+    "format": "umum",
+    "audit": "Tidak diaudit (konsolidasian interim)",
+    "pos": {
+      "aset": [
+        42288059,
+        42579101
+      ],
+      "pendapatan": [
+        101288166,
+        94475921
+      ],
+      "beban_usaha": [
+        19962324,
+        18258865
+      ],
+      "laba_bersih": [
+        2402777,
+        2314904
+      ],
+      "liabilitas": [
+        22707069,
+        23196204
+      ]
+    },
+    "label": {
+      "pendapatan": "Pendapatan neto",
+      "beban_usaha": "Beban penjualan dan distribusi + beban umum dan administrasi",
+      "laba_bersih": "Laba tahun berjalan yang dapat diatribusikan kepada pemilik entitas induk",
+      "liabilitas": "Total liabilitas"
+    },
+    "catatan": "Beban usaha = beban penjualan dan distribusi (18.134.130; 2025: 16.555.574) + beban umum dan administrasi (1.828.194; 2025: 1.703.291). Beban pokok pendapatan tidak termasuk. Laba tahun berjalan total Rp2.558.885 juta (2025: Rp2.420.885 juta), dengan kepentingan nonpengendali Rp156.108 juta. Angka sudah dicek ulang terhadap laporan posisi keuangan dan laporan laba rugi konsolidasian interim.",
+    "sumber": [
+      {
+        "judul": "Laporan keuangan konsolidasian interim 30 September 2026 (tidak diaudit)",
+        "url": "https://alfamart.co.id/media/report-lists/November2026/jK1pKNhZwatcKBcMq819.pdf",
+        "diakses": "2026-12-30"
+      }
+    ]
+  },
   "perubahan_manajemen": []
 }

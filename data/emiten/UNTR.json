@@ -4,7 +4,7 @@
   "sektor": "Alat berat & energi",
   "situs_resmi": "https://www.unitedtractors.com/ikhtisar-hubungan-investor/",
   "status_data": "lengkap",
-  "catatan": "Halaman keterbukaan informasi 2026 memuat banyak transaksi afiliasi intra-grup (perjanjian/amandemen pinjaman antar entitas grup, perubahan acuan JIBOR ke INDONIA, penyertaan pada UEP, jual beli saham UEP antar anak usaha senilai Rp780 juta, penyertaan pada PT Stargate Mineral Asia, jual beli saham KSP–PMP 27 Oktober 2026); yang dicatat di bawah hanya penyertaan terbesar (KSP). Keterbukaan dividen interim 28 September 2026, perubahan jadwalnya (30 September 2026), laporan hasil buyback 30 September 2026, dan jual beli saham KSP–PMP tersedia dalam bentuk gambar tanpa teks sehingga belum dapat diringkas; dividen interim yang dicatat berasal dari keterbukaan 28 Oktober 2026. Status audit laporan September 2026 tidak dinyatakan secara eksplisit; laporan berjudul laporan keuangan konsolidasian interim, diasumsikan tidak diaudit.",
+  "catatan": "Dokumen keterbukaan 2026 yang diringkas hanya yang tercantum dan terbaca di situs resmi. Transaksi afiliasi intra-grup yang lebih kecil (perjanjian/amandemen pinjaman antar entitas grup, perubahan acuan JIBOR ke INDONIA, penyertaan pada UEP, jual beli saham UEP antar anak usaha senilai Rp780 juta, penyertaan pada PT Stargate Mineral Asia, jual beli saham KSP-PMP 27 Oktober 2026) belum semuanya dicatat; yang dicatat hanya yang terbesar. Keterbukaan dividen interim 28 September 2026, perubahan jadwalnya (30 September 2026), laporan hasil buyback 30 September 2026, dan jual beli saham KSP-PMP tersedia dalam bentuk gambar tanpa teks sehingga belum dapat diringkas. Dividen interim yang dicatat berasal dari keterbukaan 28 Oktober 2026. Pinjaman PAMA-UT (14 Desember 2026) adalah pinjaman dari PAMA kepada UNTR (UNTR sebagai peminjam), bukan pinjaman UNTR kepada PAMA. Nilai Rp8,84 triliun untuk DTN dihitung dari jumlah saham dan nilai nominal per saham, bukan angka yang tertulis langsung di dokumen.",
   "aksi_korporasi": [
     {
       "tanggal": "2026-01-12",
@@ -12,7 +12,11 @@
       "judul": "Penambahan penyertaan pada entitas anak PT Karya Supra Perkasa senilai Rp500 miliar",
       "ringkasan": "Perseroan menambah 500.000 saham di PT Karya Supra Perkasa dengan nilai nominal Rp500 miliar, efektif 8 Januari 2026, sehingga kepemilikan menjadi 4.325.900 saham (sekitar 99,97%). Transaksi afiliasi intra-grup.",
       "sumber": [
-        {"judul": "Keterbukaan Informasi Peningkatan Penyertaan KSP (12 Januari 2026)", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/01/KI-Peningkatan-Kepemilikan-KSP_Final-signed.pdf", "diakses": "2026-11-23"}
+        {
+          "judul": "Keterbukaan Informasi Peningkatan Penyertaan KSP (12 Januari 2026)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/01/KI-Peningkatan-Kepemilikan-KSP_Final-signed.pdf",
+          "diakses": "2026-11-23"
+        }
       ]
     },
     {
@@ -21,11 +25,31 @@
       "judul": "Program buyback saham dalam kondisi pasar berfluktuasi signifikan, batas Rp2 triliun (diperpanjang per kuartal)",
       "ringkasan": "Rencana buyback tanpa RUPS (POJK 13/2023) dengan nilai sebanyak-banyaknya Rp2 triliun, periode awal 22 Januari–15 April 2026. Program dilanjutkan dengan keterbukaan baru untuk periode 1 April–30 Juni 2026, 1 Juli–30 September 2026, dan 1 Oktober–31 Desember 2026, masing-masing dengan batas Rp2 triliun. RUPSLB 9 November 2026 menyetujui penarikan kembali 238.791.200 saham treasuri hasil buyback melalui pengurangan modal ditempatkan dan disetor.",
       "sumber": [
-        {"judul": "Keterbukaan Informasi Rencana Pembelian Kembali Saham (21 Januari 2026)", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/01/20260121_UNTR_Laporan-Informasi-dan-Fakta-Material_32021492_lamp1.pdf", "diakses": "2026-11-23"},
-        {"judul": "Keterbukaan Informasi Rencana Pembelian Kembali Saham tahap 3 (31 Maret 2026)", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/01/UT-Keterbukaan-Informasi-Alba-3-IDN310326.pdf", "diakses": "2026-11-23"},
-        {"judul": "Keterbukaan Informasi Pembukaan Buyback tahap 4 (1 Juli–30 September 2026)", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/01/KI-Pembukaan-ALBA-4-ind.pdf", "diakses": "2026-11-23"},
-        {"judul": "Keterbukaan Informasi Rencana Pembelian Kembali Saham (1 Oktober–31 Desember 2026)", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/01/Keterbukaan-Informasi-Pembelian-Kembali-Saham.pdf", "diakses": "2026-11-23"},
-        {"judul": "Ringkasan Risalah RUPSLB 9 November 2026", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/11/Ringkasan-Risalah-RUPSLB_Final.pdf", "diakses": "2026-11-23"}
+        {
+          "judul": "Keterbukaan Informasi Rencana Pembelian Kembali Saham (21 Januari 2026)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/01/20260121_UNTR_Laporan-Informasi-dan-Fakta-Material_32021492_lamp1.pdf",
+          "diakses": "2026-11-23"
+        },
+        {
+          "judul": "Keterbukaan Informasi Rencana Pembelian Kembali Saham tahap 3 (31 Maret 2026)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/01/UT-Keterbukaan-Informasi-Alba-3-IDN310326.pdf",
+          "diakses": "2026-11-23"
+        },
+        {
+          "judul": "Keterbukaan Informasi Pembukaan Buyback tahap 4 (1 Juli–30 September 2026)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/01/KI-Pembukaan-ALBA-4-ind.pdf",
+          "diakses": "2026-11-23"
+        },
+        {
+          "judul": "Keterbukaan Informasi Rencana Pembelian Kembali Saham (1 Oktober–31 Desember 2026)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/01/Keterbukaan-Informasi-Pembelian-Kembali-Saham.pdf",
+          "diakses": "2026-11-23"
+        },
+        {
+          "judul": "Ringkasan Risalah RUPSLB 9 November 2026",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/11/Ringkasan-Risalah-RUPSLB_Final.pdf",
+          "diakses": "2026-11-23"
+        }
       ]
     },
     {
@@ -34,7 +58,11 @@
       "judul": "Dividen final tahun buku 2025: total Rp1.663 per saham, sisa Rp1.096 per saham",
       "ringkasan": "RUPS Tahunan 16 April 2026 menetapkan dividen tunai tahun buku 2025 sebesar Rp1.663 per saham (sebanyak-banyaknya Rp5,92 triliun) dari laba bersih konsolidasian Rp14,81 triliun. Setelah dikurangi dividen interim Rp567 yang dibayar 24 Oktober 2025, sisa Rp1.096 per saham. Cum dividen pasar reguler 24 April 2026, recording date 28 April 2026, pembayaran 18 Mei 2026.",
       "sumber": [
-        {"judul": "Ringkasan Risalah RUPS Tahunan United Tractors 2026 (20 April 2026)", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/03/IND-20260420_UNTR_Ringkasan-Risalah__Risalah-RUPS.pdf", "diakses": "2026-11-23"}
+        {
+          "judul": "Ringkasan Risalah RUPS Tahunan United Tractors 2026 (20 April 2026)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/03/IND-20260420_UNTR_Ringkasan-Risalah__Risalah-RUPS.pdf",
+          "diakses": "2026-11-23"
+        }
       ]
     },
     {
@@ -43,7 +71,76 @@
       "judul": "Dividen interim tahun buku 2026: Rp430 per saham",
       "ringkasan": "Berdasarkan keputusan sirkuler Direksi dan Dewan Komisaris 27 Oktober 2026, perseroan membagikan dividen interim Rp430 per saham (sebanyak-banyaknya Rp1,478 triliun). Cum dividen pasar reguler 5 November 2026, recording date 9 November 2026, pembayaran 23 November 2026.",
       "sumber": [
-        {"judul": "Keterbukaan Informasi Pembagian Dividen Interim (28 Oktober 2026)", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/01/Keterbukaan-Informasi-Dividen-Interim-IDN.pdf", "diakses": "2026-11-23"}
+        {
+          "judul": "Keterbukaan Informasi Pembagian Dividen Interim (28 Oktober 2026)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/01/Keterbukaan-Informasi-Dividen-Interim-IDN.pdf",
+          "diakses": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-12-03",
+      "jenis": "Lainnya",
+      "judul": "Penambahan kepemilikan anak usaha EPN di PT Redelong Hydro Energy sebesar 83.700 saham (Rp83,7 miliar)",
+      "ringkasan": "Transaksi afiliasi. PT Energia Prima Nusantara (anak usaha) menambah 83.700 saham di PT Redelong Hydro Energy, nilai nominal Rp83,7 miliar. Persetujuan perubahan anggaran dasar dari Kementerian Hukum tanggal 1 Desember 2026. Setelah transaksi, EPN memiliki 94.197 saham (95%).",
+      "sumber": [
+        {
+          "judul": "Keterbukaan Informasi Peningkatan Penyertaan RHE (3 Desember 2026)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/12/IDN-KI-Peningkatan-Penyertaan-RHE-sign.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-12-14",
+      "jenis": "Lainnya",
+      "judul": "Perjanjian pinjaman bergulir dari PAMA ke UNTR, maksimum Rp5 triliun",
+      "ringkasan": "Transaksi afiliasi. Perjanjian ditandatangani 10 Desember 2026. PT Pamapersada Nusantara (anak usaha) memberikan pinjaman bergulir kepada UNTR sampai Rp5 triliun untuk modal kerja UNTR. Bunga INDONIA + 2,25% per tahun, jangka waktu 3 tahun.",
+      "sumber": [
+        {
+          "judul": "Keterbukaan Informasi Perjanjian Pinjaman PAMA-UT (14 Desember 2026)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/12/20261214_UNTR_E025A_d4e70068-2e94-4f84-8f36-4990f0269fae_lamp2-1.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-12-16",
+      "jenis": "Lainnya",
+      "judul": "Penambahan kepemilikan di PT Danusa Tambang Nusantara (DTN) oleh UNTR dan PAMA, nilai sekitar Rp8,84 triliun",
+      "ringkasan": "Transaksi afiliasi. UNTR menambah kepemilikan 530.400 saham dan PAMA 353.600 saham DTN, total 884.000 saham. Nilai nominal per saham Rp10 juta, sehingga totalnya sekitar Rp8,84 triliun (angka ini dihitung dari jumlah saham dan nilai transaksi dalam keterbukaan; nilai nominal Rp10 juta per saham juga diturunkan dari dokumen dan tidak tertulis langsung). Tujuan: pendanaan modal kerja DTN. Setelah transaksi, UNTR memiliki 2.271.177 saham (60%) dan PAMA 1.514.118 saham (40%).",
+      "sumber": [
+        {
+          "judul": "Keterbukaan Informasi Peningkatan Penyertaan DTN (16 Desember 2026)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/12/IDN-Keterbukaan-Informasi-DTN-Peningkatan-Modal.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-12-18",
+      "jenis": "Lainnya",
+      "judul": "Pengalihan hak tagih (piutang) ACSET senilai Rp1,22 triliun",
+      "ringkasan": "Transaksi afiliasi. Perjanjian pengalihan hak tagih ditandatangani 16 Desember 2026 dengan PT Acset Indonusa Tbk. Nilai piutang Rp1.238,4 miliar, dibeli seharga Rp1.219,687 miliar (sekitar Rp1,22 triliun). Piutang berasal dari salah satu proyek ACSET. Menurut keterbukaan, transaksi bukan transaksi material.",
+      "sumber": [
+        {
+          "judul": "Keterbukaan Informasi Pengalihan Hak Tagih atau Piutang ACSET (18 Desember 2026)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/12/KI-UT-Pengalihan-Hak-Aset.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-12-23",
+      "jenis": "Lainnya",
+      "judul": "Perjanjian pinjaman DTN ke ASA, maksimum USD25 juta",
+      "ringkasan": "Transaksi afiliasi. Perjanjian ditandatangani 21 Desember 2026 antara PT Danusa Tambang Nusantara (DTN) dan PT Arafura Surya Alam (ASA), keduanya anak usaha UNTR. Pinjaman bergulir maksimum USD25 juta atau setara rupiah, untuk belanja modal dan modal kerja ASA. Bunga Term SOFR + 1,05% (USD) atau INDONIA + 1,91% (rupiah), jangka waktu 5 tahun sejak first pouring.",
+      "sumber": [
+        {
+          "judul": "Keterbukaan Informasi Perjanjian Pinjaman DTN-ASA (23 Desember 2026)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/12/IDN-KI-Shareholders-Loan-Agreement-DTN-and-ASA.pdf",
+          "diakses": "2026-12-30"
+        }
       ]
     }
   ],
@@ -53,13 +150,28 @@
     "pembanding_neraca": "31 Desember 2025",
     "satuan": "juta rupiah",
     "format": "umum",
-    "audit": "Konsolidasian interim (status audit tidak dinyatakan pada halaman yang dibaca; diasumsikan tidak diaudit)",
+    "audit": "Tidak diaudit (konsolidasian interim; diasumsikan tidak diaudit)",
     "pos": {
-      "aset": [182808820, 177637299],
-      "pendapatan": [90334607, 100465203],
-      "beban_usaha": [7343466, 5130103],
-      "laba_bersih": [4465378, 11475166],
-      "liabilitas": [78985018, 74500976]
+      "aset": [
+        182808820,
+        177637299
+      ],
+      "pendapatan": [
+        90334607,
+        100465203
+      ],
+      "beban_usaha": [
+        7343466,
+        5130103
+      ],
+      "laba_bersih": [
+        4465378,
+        11475166
+      ],
+      "liabilitas": [
+        78985018,
+        74500976
+      ]
     },
     "label": {
       "pendapatan": "Pendapatan bersih",
@@ -69,21 +181,181 @@
     },
     "catatan": "Beban usaha = beban penjualan (1.589.033; 2025: 828.020) + beban umum dan administrasi (5.754.433; 2025: 4.302.083). Kerugian penurunan nilai investasi pada ventura bersama dan piutang non-usaha (2.752.810) serta biaya keuangan tidak termasuk.",
     "sumber": [
-      {"judul": "Laporan Keuangan Konsolidasian Interim United Tractors 30 September 2026", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/04/FS-UNTR-0926.pdf", "diakses": "2026-11-23"}
+      {
+        "judul": "Laporan Keuangan Konsolidasian Interim United Tractors 30 September 2026",
+        "url": "https://www.unitedtractors.com/wp-content/uploads/2026/04/FS-UNTR-0926.pdf",
+        "diakses": "2026-12-30"
+      }
     ]
   },
   "perubahan_manajemen": [
-    {"tanggal": "2026-04-16", "jenis": "Perubahan jabatan", "nama": "Frans Kesuma", "jabatan": "Presiden Komisaris (sebelumnya Presiden Direktur)", "ringkasan": "RUPS Tahunan menerima pengunduran dirinya sebagai Presiden Direktur dan mengangkatnya sebagai Presiden Komisaris.", "sumber": [{"judul": "Ringkasan Risalah RUPS Tahunan United Tractors 2026 (Mata Acara Ketiga)", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/03/IND-20260420_UNTR_Ringkasan-Risalah__Risalah-RUPS.pdf", "diakses": "2026-11-23"}]},
-    {"tanggal": "2026-04-16", "jenis": "Perubahan jabatan", "nama": "Iwan Hadiantoro", "jabatan": "Presiden Direktur (sebelumnya Direktur)", "ringkasan": "RUPS Tahunan menerima pengunduran dirinya sebagai Direktur dan mengangkatnya sebagai Presiden Direktur.", "sumber": [{"judul": "Ringkasan Risalah RUPS Tahunan United Tractors 2026 (Mata Acara Ketiga)", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/03/IND-20260420_UNTR_Ringkasan-Risalah__Risalah-RUPS.pdf", "diakses": "2026-11-23"}]},
-    {"tanggal": "2026-04-16", "jenis": "Perubahan jabatan", "nama": "Rudy", "jabatan": "Komisaris (sebelumnya Wakil Presiden Komisaris)", "ringkasan": "RUPS Tahunan menerima pengunduran dirinya sebagai Wakil Presiden Komisaris dan mengangkatnya kembali sebagai Komisaris.", "sumber": [{"judul": "Ringkasan Risalah RUPS Tahunan United Tractors 2026 (Mata Acara Ketiga)", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/03/IND-20260420_UNTR_Ringkasan-Risalah__Risalah-RUPS.pdf", "diakses": "2026-11-23"}]},
-    {"tanggal": "2026-04-16", "jenis": "Pengunduran diri", "nama": "Djony Bunarto Tjondro", "jabatan": "Presiden Komisaris", "ringkasan": "Pengunduran dirinya diterima RUPS Tahunan, efektif sejak penutupan rapat.", "sumber": [{"judul": "Ringkasan Risalah RUPS Tahunan United Tractors 2026 (Mata Acara Ketiga)", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/03/IND-20260420_UNTR_Ringkasan-Risalah__Risalah-RUPS.pdf", "diakses": "2026-11-23"}]},
-    {"tanggal": "2026-04-16", "jenis": "Pengunduran diri", "nama": "Benjamin Herrenden Birks", "jabatan": "Komisaris", "ringkasan": "Pengunduran dirinya diterima RUPS Tahunan, efektif sejak penutupan rapat.", "sumber": [{"judul": "Ringkasan Risalah RUPS Tahunan United Tractors 2026 (Mata Acara Ketiga)", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/03/IND-20260420_UNTR_Ringkasan-Risalah__Risalah-RUPS.pdf", "diakses": "2026-11-23"}]},
-    {"tanggal": "2026-04-16", "jenis": "Pengunduran diri", "nama": "Loudy Irwanto Ellias", "jabatan": "Direktur", "ringkasan": "Pengunduran dirinya diterima RUPS Tahunan, efektif sejak penutupan rapat.", "sumber": [{"judul": "Ringkasan Risalah RUPS Tahunan United Tractors 2026 (Mata Acara Ketiga)", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/03/IND-20260420_UNTR_Ringkasan-Risalah__Risalah-RUPS.pdf", "diakses": "2026-11-23"}]},
-    {"tanggal": "2026-04-16", "jenis": "Pengangkatan", "nama": "Lincoln Lin Feng Pan", "jabatan": "Komisaris", "ringkasan": "Diangkat RUPS Tahunan sebagai Komisaris dengan masa jabatan sampai RUPS Tahunan 2027.", "sumber": [{"judul": "Ringkasan Risalah RUPS Tahunan United Tractors 2026 (Mata Acara Ketiga)", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/03/IND-20260420_UNTR_Ringkasan-Risalah__Risalah-RUPS.pdf", "diakses": "2026-11-23"}]},
-    {"tanggal": "2026-04-16", "jenis": "Pengangkatan", "nama": "Andreas", "jabatan": "Direktur", "ringkasan": "Diangkat RUPS Tahunan sebagai Direktur dengan masa jabatan sampai RUPS Tahunan 2027.", "sumber": [{"judul": "Ringkasan Risalah RUPS Tahunan United Tractors 2026 (Mata Acara Ketiga)", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/03/IND-20260420_UNTR_Ringkasan-Risalah__Risalah-RUPS.pdf", "diakses": "2026-11-23"}]},
-    {"tanggal": "2026-04-16", "jenis": "Susunan baru", "nama": "Frans Kesuma (Presiden Komisaris); Iwan Hadiantoro (Presiden Direktur)", "jabatan": "Dewan Komisaris dan Direksi", "ringkasan": "Setelah RUPS Tahunan 16 April 2026: 8 komisaris dipimpin Frans Kesuma dan 7 direktur dipimpin Iwan Hadiantoro, masa jabatan sampai RUPS Tahunan 2027.", "sumber": [{"judul": "Ringkasan Risalah RUPS Tahunan United Tractors 2026 (Mata Acara Ketiga)", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/03/IND-20260420_UNTR_Ringkasan-Risalah__Risalah-RUPS.pdf", "diakses": "2026-11-23"}]},
-    {"tanggal": "2026-11-09", "jenis": "Pengunduran diri", "nama": "Ignasius Jonan", "jabatan": "Komisaris Independen", "ringkasan": "RUPSLB 9 November 2026 menerima pengunduran dirinya sebagai Komisaris Independen, efektif sejak 6 Agustus 2026.", "sumber": [{"judul": "Ringkasan Risalah RUPSLB 9 November 2026", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/11/Ringkasan-Risalah-RUPSLB_Final.pdf", "diakses": "2026-11-23"}]},
-    {"tanggal": "2026-11-09", "jenis": "Pengangkatan", "nama": "Irwandy Arif", "jabatan": "Komisaris Independen", "ringkasan": "Diangkat RUPSLB 9 November 2026 sebagai Komisaris Independen.", "sumber": [{"judul": "Ringkasan Risalah RUPSLB 9 November 2026", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/11/Ringkasan-Risalah-RUPSLB_Final.pdf", "diakses": "2026-11-23"}]},
-    {"tanggal": "2026-11-09", "jenis": "Pengangkatan", "nama": "Christopher Suprayogie Ganis", "jabatan": "Komisaris", "ringkasan": "Diangkat RUPSLB 9 November 2026 sebagai Komisaris.", "sumber": [{"judul": "Ringkasan Risalah RUPSLB 9 November 2026", "url": "https://www.unitedtractors.com/wp-content/uploads/2026/11/Ringkasan-Risalah-RUPSLB_Final.pdf", "diakses": "2026-11-23"}]}
+    {
+      "tanggal": "2026-04-16",
+      "jenis": "Perubahan jabatan",
+      "nama": "Frans Kesuma",
+      "jabatan": "Presiden Komisaris (sebelumnya Presiden Direktur)",
+      "ringkasan": "RUPS Tahunan menerima pengunduran dirinya sebagai Presiden Direktur dan mengangkatnya sebagai Presiden Komisaris.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPS Tahunan United Tractors 2026 (Mata Acara Ketiga)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/03/IND-20260420_UNTR_Ringkasan-Risalah__Risalah-RUPS.pdf",
+          "diakses": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-04-16",
+      "jenis": "Perubahan jabatan",
+      "nama": "Iwan Hadiantoro",
+      "jabatan": "Presiden Direktur (sebelumnya Direktur)",
+      "ringkasan": "RUPS Tahunan menerima pengunduran dirinya sebagai Direktur dan mengangkatnya sebagai Presiden Direktur.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPS Tahunan United Tractors 2026 (Mata Acara Ketiga)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/03/IND-20260420_UNTR_Ringkasan-Risalah__Risalah-RUPS.pdf",
+          "diakses": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-04-16",
+      "jenis": "Perubahan jabatan",
+      "nama": "Rudy",
+      "jabatan": "Komisaris (sebelumnya Wakil Presiden Komisaris)",
+      "ringkasan": "RUPS Tahunan menerima pengunduran dirinya sebagai Wakil Presiden Komisaris dan mengangkatnya kembali sebagai Komisaris.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPS Tahunan United Tractors 2026 (Mata Acara Ketiga)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/03/IND-20260420_UNTR_Ringkasan-Risalah__Risalah-RUPS.pdf",
+          "diakses": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-04-16",
+      "jenis": "Pengunduran diri",
+      "nama": "Djony Bunarto Tjondro",
+      "jabatan": "Presiden Komisaris",
+      "ringkasan": "Pengunduran dirinya diterima RUPS Tahunan, efektif sejak penutupan rapat.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPS Tahunan United Tractors 2026 (Mata Acara Ketiga)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/03/IND-20260420_UNTR_Ringkasan-Risalah__Risalah-RUPS.pdf",
+          "diakses": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-04-16",
+      "jenis": "Pengunduran diri",
+      "nama": "Benjamin Herrenden Birks",
+      "jabatan": "Komisaris",
+      "ringkasan": "Pengunduran dirinya diterima RUPS Tahunan, efektif sejak penutupan rapat.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPS Tahunan United Tractors 2026 (Mata Acara Ketiga)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/03/IND-20260420_UNTR_Ringkasan-Risalah__Risalah-RUPS.pdf",
+          "diakses": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-04-16",
+      "jenis": "Pengunduran diri",
+      "nama": "Loudy Irwanto Ellias",
+      "jabatan": "Direktur",
+      "ringkasan": "Pengunduran dirinya diterima RUPS Tahunan, efektif sejak penutupan rapat.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPS Tahunan United Tractors 2026 (Mata Acara Ketiga)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/03/IND-20260420_UNTR_Ringkasan-Risalah__Risalah-RUPS.pdf",
+          "diakses": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-04-16",
+      "jenis": "Pengangkatan",
+      "nama": "Lincoln Lin Feng Pan",
+      "jabatan": "Komisaris",
+      "ringkasan": "Diangkat RUPS Tahunan sebagai Komisaris dengan masa jabatan sampai RUPS Tahunan 2027.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPS Tahunan United Tractors 2026 (Mata Acara Ketiga)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/03/IND-20260420_UNTR_Ringkasan-Risalah__Risalah-RUPS.pdf",
+          "diakses": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-04-16",
+      "jenis": "Pengangkatan",
+      "nama": "Andreas",
+      "jabatan": "Direktur",
+      "ringkasan": "Diangkat RUPS Tahunan sebagai Direktur dengan masa jabatan sampai RUPS Tahunan 2027.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPS Tahunan United Tractors 2026 (Mata Acara Ketiga)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/03/IND-20260420_UNTR_Ringkasan-Risalah__Risalah-RUPS.pdf",
+          "diakses": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-04-16",
+      "jenis": "Susunan baru",
+      "nama": "Frans Kesuma (Presiden Komisaris); Iwan Hadiantoro (Presiden Direktur)",
+      "jabatan": "Dewan Komisaris dan Direksi",
+      "ringkasan": "Setelah RUPS Tahunan 16 April 2026: 8 komisaris dipimpin Frans Kesuma dan 7 direktur dipimpin Iwan Hadiantoro, masa jabatan sampai RUPS Tahunan 2027.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPS Tahunan United Tractors 2026 (Mata Acara Ketiga)",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/03/IND-20260420_UNTR_Ringkasan-Risalah__Risalah-RUPS.pdf",
+          "diakses": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-11-09",
+      "jenis": "Pengunduran diri",
+      "nama": "Ignasius Jonan",
+      "jabatan": "Komisaris Independen",
+      "ringkasan": "RUPSLB 9 November 2026 menerima pengunduran dirinya sebagai Komisaris Independen, efektif sejak 6 Agustus 2026.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPSLB 9 November 2026",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/11/Ringkasan-Risalah-RUPSLB_Final.pdf",
+          "diakses": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-11-09",
+      "jenis": "Pengangkatan",
+      "nama": "Irwandy Arif",
+      "jabatan": "Komisaris Independen",
+      "ringkasan": "Diangkat RUPSLB 9 November 2026 sebagai Komisaris Independen.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPSLB 9 November 2026",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/11/Ringkasan-Risalah-RUPSLB_Final.pdf",
+          "diakses": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-11-09",
+      "jenis": "Pengangkatan",
+      "nama": "Christopher Suprayogie Ganis",
+      "jabatan": "Komisaris",
+      "ringkasan": "Diangkat RUPSLB 9 November 2026 sebagai Komisaris.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPSLB 9 November 2026",
+          "url": "https://www.unitedtractors.com/wp-content/uploads/2026/11/Ringkasan-Risalah-RUPSLB_Final.pdf",
+          "diakses": "2026-11-23"
+        }
+      ]
+    }
   ]
 }

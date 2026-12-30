@@ -4,23 +4,54 @@
   "sektor": "Material dasar",
   "situs_resmi": "https://avianbrands.com/hubungan-investor/pusat-informasi-investor/informasi-keuangan/laporan-keuangan",
   "status_data": "sebagian",
-  "catatan": "Ringkasan risalah RUPS Tahunan 2026 tidak ditemukan; dividen diambil dari siaran pers resmi. Perubahan pengurus 2026 tidak ditemukan di situs resmi.",
+  "catatan": "Diperbarui 2026-12-30. Risalah RUPST 9 April 2026 dan risalah RUPSLB 2 Desember 2026 sekarang tersedia di situs resmi, sehingga entri dividen, susunan pengurus, dan penarikan saham treasuri sudah diverifikasi dari dokumennya. Dividen interim tahun buku 2026 diverifikasi dari halaman Riwayat Dividen dan siaran pers resmi. Dividen interim tahun buku 2025 adalah Rp11 per saham; Rp12 per saham adalah dividen final tahun buku 2025. Status belum lengkap karena daftar keterbukaan informasi 2026 belum diperiksa satu per satu.",
   "aksi_korporasi": [
     {
       "tanggal": "2026-04-09",
       "jenis": "Dividen",
-      "judul": "Dividen tahun buku 2025: Rp23 per saham (total sekitar Rp1,36 triliun)",
-      "ringkasan": "RUPS Tahunan 9 April 2026 menyetujui dividen tunai sekitar Rp1,36 triliun atau 78,18% dari laba bersih 2025, sudah termasuk dividen interim Rp654 miliar yang dibagikan November 2025. Nilai Rp23 per saham tercantum di catatan laporan keuangan 30 September 2026.",
+      "judul": "Dividen tahun buku 2025: Rp23 per saham (total Rp1,36 triliun)",
+      "ringkasan": "RUPS Tahunan 9 April 2026 menyetujui dividen tunai Rp23 per saham, total Rp1.363.453 juta. Rp11 per saham (Rp654,21 miliar) sudah dibayar sebagai dividen interim pada 20 November 2025. Sisanya Rp12 per saham (Rp709,24 miliar) dibayar pada 28 April 2026.",
       "sumber": [
         {
-          "judul": "Siaran pers: Avian Brands gelar RUPST 2026",
-          "url": "https://avianbrands.com/hubungan-investor/keterbukaan-informasi/press-release/avian-brands-gelar-rupst-2026-bagikan-dividen-jumbo",
-          "diakses": "2026-11-23"
+          "judul": "Ringkasan Risalah RUPST dan RUPSLB Tahun 2026 (RUPST 9 April 2026, mata acara kedua)",
+          "url": "https://avianbrands.com/storage/AVIA_Ringkasan_Risalah_RUPST_dan_RUPSLB_Tahun_2026.pdf",
+          "diakses": "2026-12-30"
         },
         {
-          "judul": "Laporan keuangan konsolidasian interim 30 September 2026 (catatan dividen)",
+          "judul": "Laporan keuangan konsolidasian interim 30 September 2026 (catatan 25 Dividen)",
           "url": "https://avianbrands.com/storage/laporan-keuangan-1793256471-6ae2ec173e945.pdf",
-          "diakses": "2026-11-23"
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-11-02",
+      "jenis": "Dividen",
+      "judul": "Dividen interim tahun buku 2026: Rp12 per saham (sekitar Rp709 miliar)",
+      "ringkasan": "Diumumkan 2 November 2026 menurut halaman Riwayat Dividen. Cum dividen pasar reguler dan negosiasi 10 November 2026, tanggal pencatatan 12 November 2026, dan pembayaran 19 November 2026. Siaran pers 9 November 2026 menyebut total sekitar Rp700 miliar.",
+      "sumber": [
+        {
+          "judul": "Riwayat Dividen PT Avia Avian Tbk (tahun 2026 interim)",
+          "url": "https://avianbrands.com/hubungan-investor/pusat-informasi-investor/dividen/riwayat",
+          "diakses": "2026-12-30"
+        },
+        {
+          "judul": "Siaran pers: Laba Bersih Tumbuh 16,5% Mencapai Rp1,38 Triliun, Avian Brands Bagikan Dividen Interim Rp700 Miliar",
+          "url": "https://avianbrands.com/hubungan-investor/keterbukaan-informasi/press-release/laba-bersih-tumbuh-165-mencapai-rp138-triliun-avian-brands-bagikan-dividen-interim-rp700-miliar",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-12-02",
+      "jenis": "Lainnya",
+      "judul": "RUPSLB 2 Desember 2026: penarikan 2,85 miliar saham treasuri lewat pengurangan modal",
+      "ringkasan": "RUPSLB 2 Desember 2026 menyetujui penarikan kembali seluruh 2.850.000.000 saham treasuri dengan nilai nominal Rp10 per saham (Rp28,5 miliar). Modal ditempatkan dan disetor turun dari 61.953.555.600 saham (Rp619,5 miliar) menjadi 59.103.555.600 saham (Rp591,0 miliar), dan anggaran dasar Pasal 4 ayat (2) akan diubah.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPSLB Desember 2026 (RUPSLB 2 Desember 2026)",
+          "url": "https://avianbrands.com/storage/rups-1796285272-6b11235876f38.pdf",
+          "diakses": "2026-12-30"
         }
       ]
     }
@@ -60,14 +91,57 @@
       "laba_bersih": "Laba periode berjalan yang diatribusikan ke pemilik entitas induk",
       "liabilitas": "Total liabilitas"
     },
-    "catatan": "Beban usaha = beban penjualan (1.191.125; 2025: 1.056.523) + beban umum dan administrasi (220.446; 2025: 204.679).",
+    "catatan": "Beban usaha = beban penjualan (1.191.125; 2025: 1.056.523) + beban umum dan administrasi (220.446; 2025: 204.679). Angka sudah dicek ulang terhadap teks laporan keuangan konsolidasian interim. Laba total periode berjalan Rp1.384.396 juta (2025: Rp1.188.276 juta); selisih kecil terhadap angka di atas adalah kepentingan non-pengendali.",
     "sumber": [
       {
         "judul": "Laporan keuangan konsolidasian interim 30 September 2026",
         "url": "https://avianbrands.com/storage/laporan-keuangan-1793256471-6ae2ec173e945.pdf",
-        "diakses": "2026-11-23"
+        "diakses": "2026-12-30"
       }
     ]
   },
-  "perubahan_manajemen": []
+  "perubahan_manajemen": [
+    {
+      "tanggal": "2026-04-09",
+      "jenis": "Pengangkatan",
+      "nama": "Lukas Rusli",
+      "jabatan": "Komisaris Independen",
+      "ringkasan": "RUPST 9 April 2026 mengangkat Lukas Rusli sebagai Komisaris Independen untuk masa jabatan sampai penutupan RUPS Tahunan 2031.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPST dan RUPSLB Tahun 2026 (RUPST 9 April 2026, mata acara keenam)",
+          "url": "https://avianbrands.com/storage/AVIA_Ringkasan_Risalah_RUPST_dan_RUPSLB_Tahun_2026.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-04-09",
+      "jenis": "Tidak menjabat lagi",
+      "nama": "Mohammad Noor Rachman Soejoeti",
+      "jabatan": "Komisaris Independen",
+      "ringkasan": "Disimpulkan dari daftar susunan baru RUPST 9 April 2026: namanya tidak lagi tercantum di Dewan Komisaris setelah masa jabatan seluruh anggota berakhir. Risalah tidak menyebut alasan atau pengunduran diri.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPST dan RUPSLB Tahun 2026 (RUPST 9 April 2026, mata acara keenam)",
+          "url": "https://avianbrands.com/storage/AVIA_Ringkasan_Risalah_RUPST_dan_RUPSLB_Tahun_2026.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-04-09",
+      "jenis": "Susunan baru",
+      "nama": "Dewan Komisaris dan Direksi",
+      "jabatan": "Seluruh pengurus",
+      "ringkasan": "Susunan setelah RUPST 9 April 2026 untuk masa jabatan 5 tahun: Komisaris Utama Hermanto Tanoko; Komisaris Independen Oscar Christian Maria Jozef Wezenbeek dan Lukas Rusli. Direksi: Direktur Utama Wijono Tanoko; Wakil Direktur Utama Ruslan Tanoko; Direktur Robert Christian Tanoko, Kurnia Hadi Sinanto, dan Angelica Tanisia Jozar.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPST dan RUPSLB Tahun 2026 (RUPST 9 April 2026, mata acara keenam)",
+          "url": "https://avianbrands.com/storage/AVIA_Ringkasan_Risalah_RUPST_dan_RUPSLB_Tahun_2026.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    }
+  ]
 }
