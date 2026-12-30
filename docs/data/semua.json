@@ -4102,7 +4102,7 @@
      "tanggal": "2026-12-09",
      "jenis": "Obligasi/sukuk",
      "judul": "Penghentian penawaran umum berkelanjutan Obligasi dan Sukuk Mudharabah Berkelanjutan I",
-     "ringkasan": "Perseroan menghentikan PUB Obligasi Berkelanjutan I dan Sukuk Mudharabah Berkelanjutan I (target dana Rp16 triliun, sudah ditawarkan Rp18,1 triliun dalam enam tahap, sisa Rp1,9 triliun). Alasannya, Perseroan berencana menerbitkan program PUB obligasi dan sukuk baru yang lebih sesuai kebutuhan keuangannya.",
+     "ringkasan": "Perseroan menghentikan PUB Obligasi Berkelanjutan I dan Sukuk Mudharabah Berkelanjutan I (dokumen mencantumkan target dana Rp16 triliun, penawaran Rp18,1 triliun dalam enam tahap, dan sisa Rp1,9 triliun; angka-angka ini tidak konsisten satu sama lain dan dicatat apa adanya). Alasannya, Perseroan berencana menerbitkan program PUB obligasi dan sukuk baru yang lebih sesuai kebutuhan keuangannya.",
      "sumber": [
       {
        "judul": "Pengumuman Penghentian Penawaran Umum Berkelanjutan Obligasi dan Sukuk Mudharabah Berkelanjutan I (9 Desember 2026)",
@@ -7778,7 +7778,7 @@
      "tanggal": "2026-12-16",
      "jenis": "Lainnya",
      "judul": "Penambahan kepemilikan di PT Danusa Tambang Nusantara (DTN) oleh UNTR dan PAMA, nilai sekitar Rp8,84 triliun",
-     "ringkasan": "Transaksi afiliasi. UNTR membeli 530.400 saham dan PAMA 353.600 saham DTN, total 884.000 saham. Nilai nominal per saham Rp10 juta, sehingga totalnya sekitar Rp8,84 triliun (angka ini dihitung dari jumlah saham dan nilai nominal dalam keterbukaan, bukan angka yang tertulis langsung di dokumen). Tujuan: pendanaan modal kerja DTN. Setelah transaksi, UNTR memiliki 2.271.177 saham (60%) dan PAMA 1.514.118 saham (40%).",
+     "ringkasan": "Transaksi afiliasi. UNTR menambah kepemilikan 530.400 saham dan PAMA 353.600 saham DTN, total 884.000 saham. Nilai nominal per saham Rp10 juta, sehingga totalnya sekitar Rp8,84 triliun (angka ini dihitung dari jumlah saham dan nilai transaksi dalam keterbukaan; nilai nominal Rp10 juta per saham juga diturunkan dari dokumen dan tidak tertulis langsung). Tujuan: pendanaan modal kerja DTN. Setelah transaksi, UNTR memiliki 2.271.177 saham (60%) dan PAMA 1.514.118 saham (40%).",
      "sumber": [
       {
        "judul": "Keterbukaan Informasi Peningkatan Penyertaan DTN (16 Desember 2026)",
@@ -7820,7 +7820,7 @@
     "pembanding_neraca": "31 Desember 2025",
     "satuan": "juta rupiah",
     "format": "umum",
-    "audit": "Tidak diaudit (konsolidasian interim; catatan laporan menyebut bagian tertentu tidak diaudit)",
+    "audit": "Tidak diaudit (konsolidasian interim; diasumsikan tidak diaudit)",
     "pos": {
      "aset": [
       182808820,
@@ -8273,13 +8273,13 @@
    "sektor": "Energi",
    "situs_resmi": "https://rec.co.id/id/general-meeting-of-shareholders",
    "status_data": "sebagian",
-   "catatan": "Situs resmi adalah rec.co.id (ratu.co.id milik usaha katering yang tidak terkait); dokumen disimpan di admin.rec.co.id/uploads dan ditautkan dari halaman situs. Ringkasan risalah RUPST 7 Mei 2026 dan RUPSLB 21 Mei 2026 sudah dibaca langsung dari dokumen (berupa gambar), sehingga keputusan dividen Rp45 per saham dan persetujuan akuisisi sudah diverifikasi. RUPST 7 Mei 2026 tidak memuat mata acara perubahan pengurus, sehingga tidak ada entri perubahan manajemen. Status audit laporan September 2026 tidak dinyatakan secara eksplisit; diasumsikan tidak diaudit.",
+   "catatan": "Situs resmi adalah rec.co.id (ratu.co.id milik usaha katering yang tidak terkait); dokumen disimpan di admin.rec.co.id/uploads dan ditautkan dari halaman situs. Ringkasan risalah RUPST 7 Mei 2026 dan RUPSLB 21 Mei 2026 sudah dokumennya berbentuk gambar, sehingga keputusan dividen Rp45 per saham dan persetujuan akuisisi sudah diverifikasi. RUPST 7 Mei 2026 tidak memuat mata acara perubahan pengurus, sehingga tidak ada entri perubahan manajemen. Status audit laporan September 2026 tidak dinyatakan secara eksplisit; diasumsikan tidak diaudit.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-05-07",
      "jenis": "Dividen",
      "judul": "Dividen tunai tahun buku 2025: Rp45 per saham (sekitar Rp122,18 miliar)",
-     "ringkasan": "RUPST 7 Mei 2026 menyetujui dividen tunai USD7.030.580 atau sekitar Rp122.177.421.000, dengan kurs tengah BI Rp17.378 (4 Mei 2026). Dividen sebesar Rp45 per saham. Cum dividen pasar reguler dan negosiasi 18 Mei 2026, ex dividen 19 Mei 2026, cum pasar tunai 21 Mei 2026, ex pasar tunai 22 Mei 2026, recording date 21 Mei 2026, pembayaran 10 Juni 2026. RUPST juga menetapkan dana cadangan Rp100 juta dan laba ditahan USD33.727.787.",
+     "ringkasan": "RUPST 7 Mei 2026 menyetujui dividen tunai USD7.030.580 atau sekitar Rp122.177.421.000, dengan kurs tengah BI Rp17.378 (4 Mei 2026). Dividen sebesar Rp45 per saham. Cum dividen pasar reguler dan negosiasi 18 Mei 2026, ex dividen 19 Mei 2026, cum pasar tunai 21 Mei 2026, ex pasar tunai 22 Mei 2026, recording date 21 Mei 2026, pembayaran 10 Juni 2026. RUPST juga menetapkan dana cadangan Rp100 juta. Laba ditahan USD33.727.787 per 31 Desember 2025 tercantum sebagai saldo yang tersedia untuk digunakan.",
      "sumber": [
       {
        "judul": "Ringkasan Risalah RUPST 7 Mei 2026",
@@ -9348,7 +9348,7 @@
    "sektor": "Material dasar",
    "situs_resmi": "https://avianbrands.com/hubungan-investor/pusat-informasi-investor/informasi-keuangan/laporan-keuangan",
    "status_data": "sebagian",
-   "catatan": "Diperbarui 2026-12-30. Risalah RUPST 9 April 2026 dan risalah RUPSLB 2 Desember 2026 sekarang tersedia di situs resmi, sehingga entri dividen, susunan pengurus, dan penarikan saham treasuri sudah diverifikasi dari dokumennya. Dividen interim tahun buku 2026 diverifikasi dari halaman Riwayat Dividen dan siaran pers resmi. Entri dividen interim sebelumnya (Rp12 per saham) keliru: dividen interim tahun buku 2025 adalah Rp11 per saham, sedangkan Rp12 per saham adalah dividen final tahun buku 2025. Status belum lengkap karena daftar keterbukaan informasi 2026 belum diperiksa satu per satu.",
+   "catatan": "Diperbarui 2026-12-30. Risalah RUPST 9 April 2026 dan risalah RUPSLB 2 Desember 2026 sekarang tersedia di situs resmi, sehingga entri dividen, susunan pengurus, dan penarikan saham treasuri sudah diverifikasi dari dokumennya. Dividen interim tahun buku 2026 diverifikasi dari halaman Riwayat Dividen dan siaran pers resmi. Dividen interim tahun buku 2025 adalah Rp11 per saham; Rp12 per saham adalah dividen final tahun buku 2025. Status belum lengkap karena daftar keterbukaan informasi 2026 belum diperiksa satu per satu.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-04-09",
@@ -10120,7 +10120,7 @@
    "sektor": "Ritel",
    "situs_resmi": "https://alfamart.co.id/investor-area/laporan-keuangan",
    "status_data": "sebagian",
-   "catatan": "Diperbarui 2026-12-30. Situs resmi kini dapat dibuka dan memuat laporan keuangan 30 September 2026 serta risalah RUPST 4 Juni 2026. Pada pembaruan sebelumnya situs ini belum bisa diakses, sekarang sudah. Dokumen RUPST 4 Juni 2026 tidak memuat perubahan pengurus. Dalam risalah, tanggal daftar pemegang saham yang berhak (25 Juni 2026) berbeda dengan jadwal cum dividen (12 dan 17 Juni 2026). Tanggal pencatatan dividen tidak dicantumkan karena tidak bisa dipastikan dari dokumen; yang dicantumkan adalah jadwal cum, ex, dan pembayaran. Dividen interim 2026 dan aksi korporasi lain belum diperiksa, sehingga status belum lengkap.",
+   "catatan": "Diperbarui 2026-12-30. Situs resmi kini dapat dibuka dan memuat laporan keuangan 30 September 2026 serta risalah RUPST 4 Juni 2026. Pada pembaruan sebelumnya situs ini belum bisa diakses, sekarang sudah. Dokumen RUPST 4 Juni 2026 tidak memuat perubahan pengurus. Dalam risalah, tanggal daftar pemegang saham yang berhak (25 Juni 2026) berbeda dengan jadwal cum dividen (12 dan 17 Juni 2026). Tanggal pencatatan dividen tidak dicantumkan karena tidak bisa dipastikan dari dokumen; yang dicantumkan adalah jadwal cum, ex, dan pembayaran. Aksi korporasi lain belum diperiksa, sehingga status belum lengkap.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-06-04",
@@ -10135,6 +10135,19 @@
       },
       {
        "judul": "Laporan keuangan konsolidasian interim 30 September 2026 (catatan Saldo Laba, dividen)",
+       "url": "https://alfamart.co.id/media/report-lists/November2026/jK1pKNhZwatcKBcMq819.pdf",
+       "diakses": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-10-01",
+     "jenis": "Dividen",
+     "judul": "Dividen interim tahun buku 2026: Rp14,50 per saham (total Rp595.832 juta)",
+     "ringkasan": "Dividen interim Rp14,50 per saham, total Rp595.832 juta, disetujui 1 Oktober 2026 dan dibayar 27 Oktober 2026, sebagaimana tercantum di catatan 32 laporan keuangan 30 September 2026.",
+     "sumber": [
+      {
+       "judul": "Laporan keuangan konsolidasian interim 30 September 2026 (tidak diaudit)",
        "url": "https://alfamart.co.id/media/report-lists/November2026/jK1pKNhZwatcKBcMq819.pdf",
        "diakses": "2026-12-30"
       }
@@ -11502,7 +11515,7 @@
    "sektor": "Transportasi",
    "situs_resmi": "https://www.gmf-aeroasia.co.id/financial/report",
    "status_data": "sebagian",
-   "catatan": "Diperbarui 2026-12-30. Laporan keuangan 30 Juni 2026 sudah terbit di situs resmi (dipasang September 2026) dan menggantikan laporan 31 Maret 2026. Laporan 30 September 2026 belum ada di halaman laporan keuangan saat diperiksa. Risalah RUPST dan RUPSLB 22 Mei 2026, RUPSLB 28 Juli 2026, dan RUPSLB 8 Desember 2026 sudah dibaca langsung dari dokumen resminya. Pengumuman penundaan RUPSLB 1 Juli 2026 juga sudah diperiksa. Persetujuan PMHMETD yang sebelumnya tercatat 8 Desember diverifikasi sebagai keputusan RUPSLB 8 Desember 2026. Laporan keuangan dalam dolar AS penuh.",
+   "catatan": "Diperbarui 2026-12-30. Laporan keuangan 30 Juni 2026 sudah terbit di situs resmi (dipasang September 2026) dan menggantikan laporan 31 Maret 2026. Laporan 30 September 2026 belum ada di halaman laporan keuangan saat diperiksa. Risalah RUPST dan RUPSLB 22 Mei 2026, RUPSLB 28 Juli 2026, dan RUPSLB 8 Desember 2026 sudah dibaca langsung dari dokumen resminya. Pengumuman penundaan RUPSLB 1 Juli 2026 juga sudah diperiksa. Persetujuan PMHMETD diverifikasi sebagai keputusan RUPSLB 8 Desember 2026. Laporan keuangan dalam dolar AS penuh.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-05-25",
@@ -11741,8 +11754,8 @@
      "tanggal": "2026-09-25",
      "jenis": "Pemberhentian",
      "nama": "Fadlansyah Lubis",
-     "jabatan": "Komisaris Utama",
-     "ringkasan": "RUPSLB menyetujui dan mengukuhkan pemberhentian dengan hormat Fadlansyah Lubis.",
+     "jabatan": "Komisaris (disimpulkan, jabatan tidak disebut tegas di siaran pers)",
+     "ringkasan": "Disimpulkan dari siaran pers: RUPSLB menyetujui dan mengukuhkan pemberhentian dengan hormat Fadlansyah Lubis.",
      "sumber": [
       {
        "judul": "Siaran pers: RUPSLB Solusi Bangun Indonesia perkuat manajemen (25 September 2026)",

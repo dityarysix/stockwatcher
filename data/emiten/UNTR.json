@@ -108,7 +108,7 @@
       "tanggal": "2026-12-16",
       "jenis": "Lainnya",
       "judul": "Penambahan kepemilikan di PT Danusa Tambang Nusantara (DTN) oleh UNTR dan PAMA, nilai sekitar Rp8,84 triliun",
-      "ringkasan": "Transaksi afiliasi. UNTR membeli 530.400 saham dan PAMA 353.600 saham DTN, total 884.000 saham. Nilai nominal per saham Rp10 juta, sehingga totalnya sekitar Rp8,84 triliun (angka ini dihitung dari jumlah saham dan nilai nominal dalam keterbukaan, bukan angka yang tertulis langsung di dokumen). Tujuan: pendanaan modal kerja DTN. Setelah transaksi, UNTR memiliki 2.271.177 saham (60%) dan PAMA 1.514.118 saham (40%).",
+      "ringkasan": "Transaksi afiliasi. UNTR menambah kepemilikan 530.400 saham dan PAMA 353.600 saham DTN, total 884.000 saham. Nilai nominal per saham Rp10 juta, sehingga totalnya sekitar Rp8,84 triliun (angka ini dihitung dari jumlah saham dan nilai transaksi dalam keterbukaan; nilai nominal Rp10 juta per saham juga diturunkan dari dokumen dan tidak tertulis langsung). Tujuan: pendanaan modal kerja DTN. Setelah transaksi, UNTR memiliki 2.271.177 saham (60%) dan PAMA 1.514.118 saham (40%).",
       "sumber": [
         {
           "judul": "Keterbukaan Informasi Peningkatan Penyertaan DTN (16 Desember 2026)",
@@ -150,7 +150,7 @@
     "pembanding_neraca": "31 Desember 2025",
     "satuan": "juta rupiah",
     "format": "umum",
-    "audit": "Tidak diaudit (konsolidasian interim; catatan laporan menyebut bagian tertentu tidak diaudit)",
+    "audit": "Tidak diaudit (konsolidasian interim; diasumsikan tidak diaudit)",
     "pos": {
       "aset": [
         182808820,

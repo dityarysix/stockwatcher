@@ -4,7 +4,7 @@
   "sektor": "Ritel",
   "situs_resmi": "https://alfamart.co.id/investor-area/laporan-keuangan",
   "status_data": "sebagian",
-  "catatan": "Diperbarui 2026-12-30. Situs resmi kini dapat dibuka dan memuat laporan keuangan 30 September 2026 serta risalah RUPST 4 Juni 2026. Pada pembaruan sebelumnya situs ini belum bisa diakses, sekarang sudah. Dokumen RUPST 4 Juni 2026 tidak memuat perubahan pengurus. Dalam risalah, tanggal daftar pemegang saham yang berhak (25 Juni 2026) berbeda dengan jadwal cum dividen (12 dan 17 Juni 2026). Tanggal pencatatan dividen tidak dicantumkan karena tidak bisa dipastikan dari dokumen; yang dicantumkan adalah jadwal cum, ex, dan pembayaran. Dividen interim 2026 dan aksi korporasi lain belum diperiksa, sehingga status belum lengkap.",
+  "catatan": "Diperbarui 2026-12-30. Situs resmi kini dapat dibuka dan memuat laporan keuangan 30 September 2026 serta risalah RUPST 4 Juni 2026. Pada pembaruan sebelumnya situs ini belum bisa diakses, sekarang sudah. Dokumen RUPST 4 Juni 2026 tidak memuat perubahan pengurus. Dalam risalah, tanggal daftar pemegang saham yang berhak (25 Juni 2026) berbeda dengan jadwal cum dividen (12 dan 17 Juni 2026). Tanggal pencatatan dividen tidak dicantumkan karena tidak bisa dipastikan dari dokumen; yang dicantumkan adalah jadwal cum, ex, dan pembayaran. Aksi korporasi lain belum diperiksa, sehingga status belum lengkap.",
   "aksi_korporasi": [
     {
       "tanggal": "2026-06-04",
@@ -19,6 +19,19 @@
         },
         {
           "judul": "Laporan keuangan konsolidasian interim 30 September 2026 (catatan Saldo Laba, dividen)",
+          "url": "https://alfamart.co.id/media/report-lists/November2026/jK1pKNhZwatcKBcMq819.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-10-01",
+      "jenis": "Dividen",
+      "judul": "Dividen interim tahun buku 2026: Rp14,50 per saham (total Rp595.832 juta)",
+      "ringkasan": "Dividen interim Rp14,50 per saham, total Rp595.832 juta, disetujui 1 Oktober 2026 dan dibayar 27 Oktober 2026, sebagaimana tercantum di catatan 32 laporan keuangan 30 September 2026.",
+      "sumber": [
+        {
+          "judul": "Laporan keuangan konsolidasian interim 30 September 2026 (tidak diaudit)",
           "url": "https://alfamart.co.id/media/report-lists/November2026/jK1pKNhZwatcKBcMq819.pdf",
           "diakses": "2026-12-30"
         }
