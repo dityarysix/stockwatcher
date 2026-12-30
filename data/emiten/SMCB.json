@@ -4,8 +4,21 @@
   "sektor": "Material dasar",
   "situs_resmi": "https://solusibangunindonesia.com",
   "status_data": "sebagian",
-  "catatan": "Laporan keuangan diganti dari 30 September 2025 ke 30 Juni 2026 (interim, tidak diaudit) karena lebih baru; laporan 30 September 2026 belum ditemukan di halaman laporan keuangan konsolidasi situs resmi. Siaran pers resmi 25 September 2026 memuat RUPSLB 25 September 2026 (pemberhentian Fadlansyah Lubis, pengangkatan Daniel Tumpal Sumurung Simanjuntak sebagai Komisaris Utama, susunan Dewan Direksi, dan penyesuaian Pasal 3 Anggaran Dasar).",
+  "catatan": "Diperbarui 2026-12-30. Laporan keuangan diganti dari 30 Juni 2026 ke 30 September 2026 (interim, tidak diaudit), yang sudah dipasang di halaman laporan keuangan konsolidasi situs resmi. Angka sudah dicek ulang terhadap laporan itu. Rencana penggabungan anak usaha tanggal 21 Agustus 2026 tidak ditemukan di halaman situs resmi yang diperiksa, sehingga tidak dicantumkan. Keterbukaan informasi 21 Oktober 2026 dan 25 November 2026 hanya diketahui dari siaran pers 27 November 2026, belum dibuka langsung. Status belum lengkap karena dokumen keterbukaan informasi belum diperiksa satu per satu.",
   "aksi_korporasi": [
+    {
+      "tanggal": "2026-09-25",
+      "jenis": "Lainnya",
+      "judul": "RUPSLB 25 September 2026: penyusunan ulang Pasal 3 anggaran dasar (kegiatan usaha dan KBLI 2025)",
+      "ringkasan": "RUPSLB 25 September 2026 menyetujui penyusunan ulang Pasal 3 anggaran dasar tentang maksud, tujuan, dan kegiatan usaha, untuk perizinan berusaha berbasis risiko (OSS) dan penyelarasan dengan KBLI 2025. RUPSLB juga mendelegasikan kepada Dewan Komisaris persetujuan perubahan RJPP 2026–2030.",
+      "sumber": [
+        {
+          "judul": "Siaran pers: RUPSLB Solusi Bangun Indonesia perkuat manajemen, bidik pertumbuhan dari pasar domestik dan ekspor (25 September 2026)",
+          "url": "https://solusibangunindonesia.com/rupslb-solusi-bangun-indonesia-perkuat-manajemen-bidik-pertumbuhan-dari-pasar-domestik-dan-ekspor/",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
     {
       "tanggal": "2026-11-27",
       "jenis": "Lainnya",
@@ -15,7 +28,7 @@
         {
           "judul": "Siaran pers: Solusi Bangun Indonesia Optimalkan Model Bisnis, Perluas Peluang Pasar Bahan Konstruksi (27 November 2026)",
           "url": "https://solusibangunindonesia.com/solusi-bangun-indonesia-optimalkan-model-bisnis-perluas-peluang-pasar-bahan-konstruksi/",
-          "diakses": "2026-11-30"
+          "diakses": "2026-12-30"
         }
       ]
     },
@@ -28,52 +41,52 @@
         {
           "judul": "Siaran pers: Solusi Bangun Indonesia Optimalkan Model Bisnis, Perluas Peluang Pasar Bahan Konstruksi (27 November 2026)",
           "url": "https://solusibangunindonesia.com/solusi-bangun-indonesia-optimalkan-model-bisnis-perluas-peluang-pasar-bahan-konstruksi/",
-          "diakses": "2026-11-30"
+          "diakses": "2026-12-30"
         }
       ]
     }
   ],
   "laporan_keuangan": {
-    "periode": "30 Juni 2026 (6 bulan)",
-    "pembanding_lr": "30 Juni 2025 (6 bulan)",
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
     "pembanding_neraca": "31 Desember 2025",
     "satuan": "juta rupiah",
     "format": "umum",
     "audit": "Tidak diaudit (konsolidasian interim)",
     "pos": {
       "aset": [
-        20420307,
+        20152707,
         20379501
       ],
       "pendapatan": [
-        5502337,
-        4973697
+        8480683,
+        7878869
       ],
       "beban_usaha": [
-        765264,
-        574043
+        1153009,
+        956737
       ],
       "laba_bersih": [
-        278007,
-        266527
+        476688,
+        474524
       ],
       "liabilitas": [
-        7251164,
+        6792599,
         7174882
       ]
     },
     "label": {
       "pendapatan": "Pendapatan",
-      "beban_usaha": "Beban usaha (distribusi dan penjualan 619.846 + umum dan administrasi 145.418; pembanding 430.204 + 143.839)",
+      "beban_usaha": "Beban usaha (distribusi dan penjualan 913.890 + umum dan administrasi 239.119; pembanding 728.462 + 228.275)",
       "laba_bersih": "Laba periode berjalan yang dapat diatribusikan kepada pemilik entitas induk",
       "liabilitas": "Jumlah liabilitas"
     },
-    "catatan": "Angka dicek ulang dari PDF laporan interim resmi (pdftotext -layout). Beban usaha = distribusi dan penjualan + umum dan administrasi, tidak termasuk beban pokok pendapatan. Laba periode berjalan sama dengan laba yang diatribusikan kepada pemilik entitas induk (tidak ada kepentingan non-pengendali pada laba). Menggantikan laporan 30 September 2025 karena periode 30 Juni 2026 lebih baru.",
+    "catatan": "Angka dicek ulang dari laporan interim resmi 30 September 2026. Beban usaha = distribusi dan penjualan + umum dan administrasi, tidak termasuk beban pokok pendapatan. Dalam laporan perubahan ekuitas, seluruh laba periode berjalan dialokasikan kepada pemilik entitas induk, sehingga laba periode berjalan sama dengan laba yang diatribusikan kepada pemilik entitas induk.",
     "sumber": [
       {
-        "judul": "Laporan keuangan konsolidasian interim 30 Juni 2026 (tidak diaudit, resmi)",
-        "url": "https://solusibangunindonesia.com/media/2026/09/PT-Solusi-Bangun-Indonesia-Tbk-dan-Entitas-Anak-30-Jun-2026-.pdf",
-        "diakses": "2026-11-30"
+        "judul": "Laporan keuangan konsolidasian interim 30 September 2026 (tidak diaudit)",
+        "url": "https://solusibangunindonesia.com/media/2026/12/PT-Solusi-Bangun-Indonesia-Tbk-dan-Entitas-Anak-30-September-2026.pdf",
+        "diakses": "2026-12-30"
       }
     ]
   },
@@ -88,7 +101,7 @@
         {
           "judul": "Siaran pers: RUPSLB Solusi Bangun Indonesia perkuat manajemen (25 September 2026)",
           "url": "https://solusibangunindonesia.com/rupslb-solusi-bangun-indonesia-perkuat-manajemen-bidik-pertumbuhan-dari-pasar-domestik-dan-ekspor/",
-          "diakses": "2026-11-30"
+          "diakses": "2026-12-30"
         }
       ]
     },
@@ -102,7 +115,7 @@
         {
           "judul": "Siaran pers: RUPSLB Solusi Bangun Indonesia perkuat manajemen (25 September 2026)",
           "url": "https://solusibangunindonesia.com/rupslb-solusi-bangun-indonesia-perkuat-manajemen-bidik-pertumbuhan-dari-pasar-domestik-dan-ekspor/",
-          "diakses": "2026-11-30"
+          "diakses": "2026-12-30"
         }
       ]
     },
@@ -111,12 +124,12 @@
       "jenis": "Susunan baru",
       "nama": "Dewan Komisaris dan Direksi",
       "jabatan": "Seluruh pengurus",
-      "ringkasan": "Susunan setelah RUPSLB: Komisaris Utama Daniel Tumpal Sumurung Simanjuntak; Komisaris Prasetyo Suharto dan Shinji Fukami; Komisaris Independen Agnes Marcellina Tjhin dan Husnedi. Direksi: Direktur Utama Rizki Kresno Edhie Hambali; Direktur Asruddin, Edi Sarwono, dan Yasuhide Abe.",
+      "ringkasan": "Susunan setelah RUPSLB 25 September 2026: Komisaris Utama Daniel Tumpal Sumurung Simanjuntak; Komisaris Prasetyo Suharto dan Shinji Fukami; Komisaris Independen Agnes Marcellina Tjhin dan Husnedi. Direksi: Direktur Utama Rizki Kresno Edhie Hambali; Direktur Asruddin, Edi Sarwono, dan Yasuhide Abe.",
       "sumber": [
         {
           "judul": "Siaran pers: RUPSLB Solusi Bangun Indonesia perkuat manajemen (25 September 2026)",
           "url": "https://solusibangunindonesia.com/rupslb-solusi-bangun-indonesia-perkuat-manajemen-bidik-pertumbuhan-dari-pasar-domestik-dan-ekspor/",
-          "diakses": "2026-11-30"
+          "diakses": "2026-12-30"
         }
       ]
     }

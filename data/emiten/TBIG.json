@@ -4,7 +4,7 @@
   "sektor": "Infrastruktur telekomunikasi",
   "situs_resmi": "https://www.tower-bersama.com/id/hubungan-investor/rapat-umum-pemegang-saham",
   "status_data": "lengkap",
-  "catatan": "Laporan keuangan 30 September 2026 belum tersedia di halaman Laporan Keuangan per 23 November 2026 (terbaru Q2 2026), sehingga dipakai laporan 30 Juni 2026. RUPST 9 Juni 2026 tidak memuat mata acara perubahan pengurus; susunan pengurus per 30 Juni 2026 sama dengan 31 Desember 2025 (Presiden Komisaris Edwin Soeryadjaya, Direktur Utama Herman Setya Budi). RUPSLB 24 Agustus 2026 menyetujui penambahan kegiatan usaha anak usaha PT Tower Bersama (jasa gerbang akses internet/Network Access Point) dan perubahan Pasal 3 Anggaran Dasar (KBLI 2025); tidak dicatat sebagai aksi korporasi.",
+  "catatan": "Laporan keuangan 30 September 2026 sudah diambil dari dokumen resmi (tidak diaudit, laporan atas reviu auditor). Rencana buyback 52,8 juta saham dan akuisisi PT EDOTCO Infrastruktur Indonesia sudah diverifikasi dari keterbukaan resmi. RUPST 9 Juni 2026 tidak memuat mata acara perubahan pengurus; susunan pengurus per 30 Juni 2026 sama dengan 31 Desember 2025. RUPSLB 24 Agustus 2026 menyetujui penambahan kegiatan usaha anak usaha PT Tower Bersama (jasa gerbang akses internet/Network Access Point) dan perubahan Pasal 3 Anggaran Dasar (KBLI 2025); tidak dicatat sebagai aksi korporasi.",
   "aksi_korporasi": [
     {
       "tanggal": "2026-06-09",
@@ -12,7 +12,11 @@
       "judul": "Dividen tunai tahun buku 2025: Rp47 per saham",
       "ringkasan": "RUPS Tahunan 9 Juni 2026 menetapkan dividen tunai sekitar Rp1,06 triliun atau sekitar 74,28% laba bersih 2025 (Rp1,43 triliun), setara Rp47 per saham, serta Rp500 juta untuk cadangan umum. Cum dividen pasar reguler 18 Juni 2026, recording date 22 Juni 2026, pembayaran 9 Juli 2026.",
       "sumber": [
-        {"judul": "Ringkasan Risalah RUPS Tahunan 2026 PT Tower Bersama Infrastructure Tbk (Mata Acara 2 dan jadwal pembayaran dividen, 11 Juni 2026)", "url": "https://www.tower-bersama.com/api/file?name=files/2026/06/11/RUPST2026-_-Ringkasan-Risalah-Rapat-1780933443223.pdf", "diakses": "2026-11-23"}
+        {
+          "judul": "Ringkasan Risalah RUPS Tahunan 2026 PT Tower Bersama Infrastructure Tbk (Mata Acara 2 dan jadwal pembayaran dividen, 11 Juni 2026)",
+          "url": "https://www.tower-bersama.com/api/file?name=files/2026/06/11/RUPST2026-_-Ringkasan-Risalah-Rapat-1780933443223.pdf",
+          "diakses": "2026-11-23"
+        }
       ]
     },
     {
@@ -21,23 +25,68 @@
       "judul": "Persetujuan rencana penerbitan global notes hingga USD900 juta",
       "ringkasan": "RUPS Tahunan menyetujui rencana penerbitan surat utang (notes) dalam mata uang asing dengan pokok keseluruhan maksimal setara USD900 juta, dalam satu atau beberapa kali penerbitan dalam 12 bulan, ditawarkan kepada investor di luar Indonesia. Penerbitan ini tergolong transaksi material menurut POJK 17/2020; keterbukaan informasinya diumumkan 30 April 2026 dan diubah 8 Juni 2026.",
       "sumber": [
-        {"judul": "Ringkasan Risalah RUPS Tahunan 2026 (Mata Acara 5)", "url": "https://www.tower-bersama.com/api/file?name=files/2026/06/11/RUPST2026-_-Ringkasan-Risalah-Rapat-1780933443223.pdf", "diakses": "2026-11-23"}
+        {
+          "judul": "Ringkasan Risalah RUPS Tahunan 2026 (Mata Acara 5)",
+          "url": "https://www.tower-bersama.com/api/file?name=files/2026/06/11/RUPST2026-_-Ringkasan-Risalah-Rapat-1780933443223.pdf",
+          "diakses": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-10-30",
+      "jenis": "Buyback",
+      "judul": "Rencana pembelian kembali maksimal 52,8 juta saham (0,23%) dalam kondisi pasar berfluktuasi signifikan",
+      "ringkasan": "Perseroan berencana membeli kembali maksimal 52.800.000 saham atau 0,23% modal disetor penuh, secara bertahap dalam tiga bulan sejak keterbukaan, yaitu 2 November 2026 sampai 29 Januari 2027, melalui BEI. Dasarnya POJK 13/2023.",
+      "sumber": [
+        {
+          "judul": "TBIG plans to Repurchase its Shares under Significant Market Fluctuation Condition (30 Oktober 2026)",
+          "url": "https://www.tower-bersama.com/en/news/the-company-plan-to-repurchase-its-shares-buyback-in-a-significantly-fluctuating-market",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-11-23",
+      "jenis": "Akuisisi",
+      "judul": "Penandatanganan perjanjian jual beli untuk mengakuisisi 100% saham PT EDOTCO Infrastruktur Indonesia",
+      "ringkasan": "Perseroan menandatangani Perjanjian Jual Beli pada 23 November 2026 dengan Axiata Group Berhad, EDOTCO Group Sdn Bhd, dan EDOTCO Malaysia Sdn Bhd untuk mengakuisisi 100% saham PT EDOTCO Infrastruktur Indonesia. Penyelesaian transaksi bergantung pada pemenuhan syarat pendahuluan dalam perjanjian. Dampak terhadap operasional, hukum, keuangan, dan kelangsungan usaha disebut tidak ada.",
+      "sumber": [
+        {
+          "judul": "Laporan Informasi atau Fakta Material Penandatanganan Perjanjian Jual Beli (23 November 2026)",
+          "url": "https://www.tower-bersama.com/api/file?name=files/2026/11/23/8460-23Nov2026-Informasi-Fakta-Material-1795408744540.pdf",
+          "diakses": "2026-12-30"
+        }
       ]
     }
   ],
   "laporan_keuangan": {
-    "periode": "30 Juni 2026 (6 bulan)",
-    "pembanding_lr": "30 Juni 2025 (6 bulan)",
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
     "pembanding_neraca": "31 Desember 2025",
     "satuan": "juta rupiah",
     "format": "umum",
-    "audit": "Tidak diaudit (konsolidasian interim)",
+    "audit": "Tidak diaudit (konsolidasian interim; laporan atas reviu auditor)",
     "pos": {
-      "aset": [48241918, 46247268],
-      "pendapatan": [3460331, 3450626],
-      "beban_usaha": [314587, 293191],
-      "laba_bersih": [835932, 822646],
-      "liabilitas": [34691915, 33521911]
+      "aset": [
+        48566845,
+        46247268
+      ],
+      "pendapatan": [
+        5372880,
+        5162758
+      ],
+      "beban_usaha": [
+        487789,
+        441110
+      ],
+      "laba_bersih": [
+        1075704,
+        1108292
+      ],
+      "liabilitas": [
+        34589268,
+        33521911
+      ]
     },
     "label": {
       "pendapatan": "Pendapatan",
@@ -45,9 +94,13 @@
       "laba_bersih": "Laba periode berjalan yang dapat diatribusikan kepada pemilik entitas induk",
       "liabilitas": "Total liabilitas"
     },
-    "catatan": "Beban usaha diambil dari satu baris 'Beban usaha' di laporan laba rugi (Catatan 33), di luar beban pokok pendapatan (990.165; 2025: 964.634).",
+    "catatan": "Beban usaha diambil dari satu baris 'Beban usaha' di laporan laba rugi (Catatan 32), di luar beban pokok pendapatan (1.499.088; 2025: 1.460.462).",
     "sumber": [
-      {"judul": "TBIG Q2 2026 Financial Report (Laporan Keuangan Konsolidasian Interim 30 Juni 2026)", "url": "https://www.tower-bersama.com/api/file?name=files/2026/07/31/TBIG-Q22026-Financial-Report-1785091885690.pdf", "diakses": "2026-11-23"}
+      {
+        "judul": "TBIG Q3 2026 Financial Report (Laporan Keuangan Konsolidasian Interim 30 September 2026)",
+        "url": "https://www.tower-bersama.com/api/file?name=files/2026/11/30/TBI-Q32026-Financial-Report-1795569834499.pdf",
+        "diakses": "2026-12-30"
+      }
     ]
   },
   "perubahan_manajemen": []

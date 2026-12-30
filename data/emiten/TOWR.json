@@ -4,7 +4,7 @@
   "sektor": "Infrastruktur telekomunikasi",
   "situs_resmi": "https://www.ptsmn.co.id/investor-relations",
   "status_data": "lengkap",
-  "catatan": "Informasi buyback diambil dari Catatan 33 laporan keuangan 9M26 karena dokumen keterbukaan informasi buyback tidak dicari terpisah di situs. RUPST 20 Mei 2026 tidak memuat mata acara perubahan pengurus; RUPSLB 20 Mei 2026 hanya menyetujui perubahan Pasal 3 Anggaran Dasar (KBLI 2025) dan penambahan kegiatan usaha anak usaha PT Profesional Telekomunikasi Indonesia dan PT Iforte Solusi Infotek. RUPST juga memberi kuasa kepada Direksi untuk membagikan dividen interim tahun buku 2026; belum ditemukan pengumuman dividen interim 2026.",
+  "catatan": "Informasi buyback diambil dari Catatan 33 laporan keuangan 9M26 dan keterbukaan 17 Desember 2026 yang sudah dibaca. Pengumuman dividen interim 2026 (Rp7,81 per saham, 8 Desember 2026) sudah diverifikasi dari situs. Keterbukaan jadwal dan tata cara pembagian dividen interim berupa lampiran, belum dibuka isinya sehingga tanggal cum, ex, dan pembayaran belum dicatat. RUPST 20 Mei 2026 tidak memuat mata acara perubahan pengurus; RUPSLB 20 Mei 2026 hanya menyetujui perubahan Pasal 3 Anggaran Dasar (KBLI 2025) dan penambahan kegiatan usaha anak usaha PT Profesional Telekomunikasi Indonesia dan PT Iforte Solusi Infotek.",
   "aksi_korporasi": [
     {
       "tanggal": "2026-02-02",
@@ -12,7 +12,11 @@
       "judul": "Buyback Tahap V hingga Rp300 miliar tanpa RUPS (selesai 1 Mei 2026)",
       "ringkasan": "Buyback dalam kondisi pasar berfluktuasi signifikan (POJK 13/2023, Surat OJK S-102/D.04/2025) yang disampaikan dalam keterbukaan informasi 2 Februari 2026, maksimal Rp300 miliar di luar biaya transaksi (perkiraan sekitar 576 juta saham). Selesai 1 Mei 2026 dengan 501.690.200 saham dibeli kembali, sekitar 0,85% modal ditempatkan dan disetor.",
       "sumber": [
-        {"judul": "Laporan Keuangan Konsolidasian 30 September 2026 (Catatan 33 Modal Saham - Saham Treasuri)", "url": "https://media.ptsmn.co.id/content/CTC_CFCS_23893/PT%20Sarana%20Menara%20Nusantara%20Tbk_September%2030,%202026_released.pdf", "diakses": "2026-11-23"}
+        {
+          "judul": "Laporan Keuangan Konsolidasian 30 September 2026 (Catatan 33 Modal Saham - Saham Treasuri)",
+          "url": "https://media.ptsmn.co.id/content/CTC_CFCS_23893/PT%20Sarana%20Menara%20Nusantara%20Tbk_September%2030,%202026_released.pdf",
+          "diakses": "2026-11-23"
+        }
       ]
     },
     {
@@ -21,7 +25,11 @@
       "judul": "Dividen final tahun buku 2025: sekitar Rp6,89 per saham",
       "ringkasan": "RUPS Tahunan 20 Mei 2026 menetapkan sekitar Rp800 miliar dari laba bersih 2025 sebagai dividen. Setelah dikurangi dividen interim sekitar Rp399,9 miliar yang sudah dibagikan, sisa dividen final sekitar Rp400,1 miliar atau sekitar Rp6,89 per saham. Rp11,68 miliar dibukukan sebagai cadangan wajib. Tanggal pencatatan dan pembayaran diserahkan kepada Direksi.",
       "sumber": [
-        {"judul": "Ringkasan Risalah RUPS Tahunan PT Sarana Menara Nusantara Tbk 20 Mei 2026 (Mata Acara Kedua)", "url": "https://media.ptsmn.co.id/content/general/20052026%20-%20Website%20IND%20ENG%20Ringkasan%20Risalah%20RUPST%20TOWR%20(Clean)%20-%20MSW.pdf", "diakses": "2026-11-23"}
+        {
+          "judul": "Ringkasan Risalah RUPS Tahunan PT Sarana Menara Nusantara Tbk 20 Mei 2026 (Mata Acara Kedua)",
+          "url": "https://media.ptsmn.co.id/content/general/20052026%20-%20Website%20IND%20ENG%20Ringkasan%20Risalah%20RUPST%20TOWR%20(Clean)%20-%20MSW.pdf",
+          "diakses": "2026-11-23"
+        }
       ]
     },
     {
@@ -30,7 +38,63 @@
       "judul": "Buyback Tahap VI hingga Rp500 miliar tanpa RUPS",
       "ringkasan": "Berdasarkan Surat OJK S-112/D.04/2026, perseroan mengumumkan buyback dalam kondisi pasar berfluktuasi signifikan lewat keterbukaan informasi 30 September 2026, maksimal Rp500 miliar di luar biaya transaksi, atau sekitar 2% modal ditempatkan (sekitar 1,18 miliar saham). Jangka waktu tiga bulan sejak tanggal keterbukaan informasi.",
       "sumber": [
-        {"judul": "Laporan Keuangan Konsolidasian 30 September 2026 (Catatan 33 Modal Saham - Saham Treasuri)", "url": "https://media.ptsmn.co.id/content/CTC_CFCS_23893/PT%20Sarana%20Menara%20Nusantara%20Tbk_September%2030,%202026_released.pdf", "diakses": "2026-11-23"}
+        {
+          "judul": "Laporan Keuangan Konsolidasian 30 September 2026 (Catatan 33 Modal Saham - Saham Treasuri)",
+          "url": "https://media.ptsmn.co.id/content/CTC_CFCS_23893/PT%20Sarana%20Menara%20Nusantara%20Tbk_September%2030,%202026_released.pdf",
+          "diakses": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-11-17",
+      "jenis": "Merger",
+      "judul": "Rencana penggabungan usaha anak usaha: PT Darmanusa Tritunggal dan PT Komet Infra Nusantara ke dalam PT Profesional Telekomunikasi Indonesia (Protelindo)",
+      "ringkasan": "Ringkasan rencana penggabungan diumumkan 17 November 2026 di Harian Kontan dan Harian Ekonomi Neraca. Protelindo sebagai perusahaan penerima penggabungan (surviving company), KIN dan DNT sebagai perusahaan yang digabung. KIN dan DNT dimiliki 99,99% oleh Protelindo dan SMN, langsung maupun tidak langsung.",
+      "sumber": [
+        {
+          "judul": "Summary of the Merger Plan of SMN's Subsidiaries (17 November 2026)",
+          "url": "https://www.ptsmn.co.id/news-articles/news/detail/merger-plan-of-smn-subsidiaries",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-12-08",
+      "jenis": "Dividen",
+      "judul": "Dividen interim tahun buku 2026: Rp7,81 per saham",
+      "ringkasan": "Berdasarkan keputusan sirkuler Dewan Komisaris tanggal 8 Desember 2026, perseroan berencana membagikan dividen tunai interim Rp7,81 per saham untuk tahun buku 2026. Jadwal dan tata cara pembagian dimuat dalam lampiran pengumuman terpisah.",
+      "sumber": [
+        {
+          "judul": "Interim Dividend Announcement for Financial Year of 2026 (8 Desember 2026)",
+          "url": "https://www.ptsmn.co.id/news-articles/news/detail/interim-dividend-announcement-for-financial-year-of-2026",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-12-17",
+      "jenis": "Buyback",
+      "judul": "Penghentian lebih awal program buyback (Tahap VI), berakhir 17 Desember 2026",
+      "ringkasan": "Perseroan mengakhiri pelaksanaan pembelian kembali saham pada akhir sesi kedua perdagangan 17 Desember 2026, lebih awal dari jadwal 30 Desember 2026. Alasan: evaluasi struktur permodalan dan prioritas alokasi dana. Keterbukaan informasi ini merujuk pada keterbukaan 30 September 2026. Jumlah saham yang sudah dibeli tidak tercantum di keterbukaan ini.",
+      "sumber": [
+        {
+          "judul": "Keterbukaan Informasi Pengakhiran Periode Buyback (17 Desember 2026)",
+          "url": "https://media.protelindo.net//content/general/TOWR%20-%20Information%20Disclosure_Pengakhiran%20Periode%20Buyback%20(final).pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-12-29",
+      "jenis": "Merger",
+      "judul": "Penggabungan usaha Protelindo dengan PT Komet Infra Nusantara dan PT Darmanusa Tritunggal, berlaku 1 Januari 2027",
+      "ringkasan": "Fakta material tanggal kejadian 28 Desember 2026, diumumkan 29 Desember 2026. Penggabungan KIN dan DNT ke Protelindo berlaku efektif 1 Januari 2027. Penggabungan ini bukan transaksi material menurut POJK 17/2020 dan tidak berdampak negatif material terhadap operasional, hukum, keuangan, atau kelangsungan usaha perseroan.",
+      "sumber": [
+        {
+          "judul": "Merger between Companies Controlled by PT Sarana Menara Nusantara Tbk (29 Desember 2026)",
+          "url": "https://www.ptsmn.co.id/news-articles/news/detail/merger-between-companies-controlled-by-pt-sarana-menara-nusantara-tbk",
+          "diakses": "2026-12-30"
+        }
       ]
     }
   ],
@@ -42,11 +106,26 @@
     "format": "umum",
     "audit": "Tidak diaudit (konsolidasian)",
     "pos": {
-      "aset": [83928700, 77269692],
-      "pendapatan": [11060107, 9686701],
-      "beban_usaha": [995494, 851693],
-      "laba_bersih": [2774129, 2555244],
-      "liabilitas": [53745734, 50186386]
+      "aset": [
+        83928700,
+        77269692
+      ],
+      "pendapatan": [
+        11060107,
+        9686701
+      ],
+      "beban_usaha": [
+        995494,
+        851693
+      ],
+      "laba_bersih": [
+        2774129,
+        2555244
+      ],
+      "liabilitas": [
+        53745734,
+        50186386
+      ]
     },
     "label": {
       "pendapatan": "Pendapatan",
@@ -56,7 +135,11 @@
     },
     "catatan": "Beban usaha = beban penjualan dan pemasaran (277.707; 2025: 215.596) + beban umum dan administrasi (717.787; 2025: 636.097). Beban usaha lainnya neto (351.510; 2025: 280.424) tidak dimasukkan.",
     "sumber": [
-      {"judul": "Laporan Keuangan Konsolidasian PT Sarana Menara Nusantara Tbk 30 September 2026 (tidak diaudit)", "url": "https://media.ptsmn.co.id/content/CTC_CFCS_23893/PT%20Sarana%20Menara%20Nusantara%20Tbk_September%2030,%202026_released.pdf", "diakses": "2026-11-23"}
+      {
+        "judul": "Laporan Keuangan Konsolidasian PT Sarana Menara Nusantara Tbk 30 September 2026 (tidak diaudit)",
+        "url": "https://media.ptsmn.co.id/content/CTC_CFCS_23893/PT%20Sarana%20Menara%20Nusantara%20Tbk_September%2030,%202026_released.pdf",
+        "diakses": "2026-11-23"
+      }
     ]
   },
   "perubahan_manajemen": []

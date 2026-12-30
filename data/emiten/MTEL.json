@@ -4,7 +4,7 @@
   "sektor": "Infrastruktur telekomunikasi",
   "situs_resmi": "https://www.mitratel.co.id/informasi-kepada-investor/",
   "status_data": "lengkap",
-  "catatan": "Dua dokumen (pengunduran diri komisaris April 2026 dan informasi perubahan pengurus Juli 2026) tersedia dalam bentuk gambar tanpa teks dan belum diringkas; perubahan pengurus diambil dari ringkasan risalah RUPS Tahunan.",
+  "catatan": "Dua dokumen (pengunduran diri komisaris April 2026 dan informasi perubahan pengurus Juli 2026) tersedia dalam bentuk gambar tanpa teks dan belum diringkas; perubahan pengurus diambil dari ringkasan risalah RUPS Tahunan. Keterbukaan rencana pembelian kembali saham 30 November 2026 sudah dibaca langsung dari dokumen (berupa gambar) dan dicatat sebagai aksi korporasi.",
   "aksi_korporasi": [
     {
       "tanggal": "2026-06-30",
@@ -57,6 +57,19 @@
           "judul": "Ringkasan Risalah RUPS Luar Biasa MTEL 30 Juni 2026",
           "url": "https://www.mitratel.co.id/wp-content/uploads/2026/07/Ina_Ringkasan-Risalah-RUPSLB.pdf",
           "diakses": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-11-30",
+      "jenis": "Buyback",
+      "judul": "Rencana pembelian kembali saham dalam kondisi pasar berfluktuasi signifikan, maksimal Rp500 miliar",
+      "ringkasan": "Keterbukaan informasi 30 November 2026. Nilai pembelian kembali maksimal Rp500 miliar (sekitar 3,06% dari modal disetor). Periode 30 November 2026 sampai 26 Februari 2027, dilakukan melalui BEI dan dibiayai dari kas internal. Berdasarkan proforma dalam keterbukaan, total aset turun dari Rp58.772.163 juta menjadi Rp58.272.163 juta dan total ekuitas dari Rp32.264.713 juta menjadi Rp31.764.713 juta (posisi 30 September 2026). Rencana ini mengacu pada surat OJK S-112/D.04/2026 dan perpanjangan kebijakan melalui surat OJK S-137/D.04/2026.",
+      "sumber": [
+        {
+          "judul": "Keterbukaan Informasi Rencana Pembelian Kembali Saham PT Dayamitra Telekomunikasi Tbk (30 November 2026)",
+          "url": "https://www.mitratel.co.id/wp-content/uploads/2026/12/ID_KI-Share-Buyback-2026.pdf",
+          "diakses": "2026-12-30"
         }
       ]
     }

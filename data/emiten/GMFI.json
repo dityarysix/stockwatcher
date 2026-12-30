@@ -2,63 +2,117 @@
   "kode": "GMFI",
   "nama": "Garuda Maintenance Facility Aero Asia Tbk",
   "sektor": "Transportasi",
-  "situs_resmi": "https://www.gmf-aeroasia.co.id/investor-relations",
+  "situs_resmi": "https://www.gmf-aeroasia.co.id/financial/report",
   "status_data": "sebagian",
-  "catatan": "Laporan 30 September 2026 belum ditemukan di situs resmi; laporan terbaru yang dipakai adalah kuartal I 2026 (tidak diaudit).",
+  "catatan": "Diperbarui 2026-12-30. Laporan keuangan 30 Juni 2026 sudah terbit di situs resmi (dipasang September 2026) dan menggantikan laporan 31 Maret 2026. Laporan 30 September 2026 belum ada di halaman laporan keuangan saat diperiksa. Risalah RUPST dan RUPSLB 22 Mei 2026, RUPSLB 28 Juli 2026, dan RUPSLB 8 Desember 2026 sudah dibaca langsung dari dokumen resminya. Pengumuman penundaan RUPSLB 1 Juli 2026 juga sudah diperiksa. Persetujuan PMHMETD yang sebelumnya tercatat 8 Desember diverifikasi sebagai keputusan RUPSLB 8 Desember 2026. Laporan keuangan dalam dolar AS penuh.",
   "aksi_korporasi": [
     {
       "tanggal": "2026-05-25",
-      "jenis": "Lainnya",
-      "judul": "Rencana kuasi reorganisasi dan pengurangan modal dasar (RUPSLB 2026)",
-      "ringkasan": "Keterbukaan informasi 25 Mei 2026, diperbarui 12 dan 19 Juni 2026, mengenai kuasi reorganisasi dan pengurangan modal dasar, modal ditempatkan, dan modal disetor. Perubahan anggaran dasar disahkan dalam Akta No. 9 tanggal 18 Juni 2026.",
+      "jenis": "Rights issue",
+      "judul": "Penambahan modal dengan memberikan HMETD (PMHMETD II) sebagai aksi korporasi pendahuluan",
+      "ringkasan": "Keterbukaan informasi 25 Mei 2026 mencantumkan PMHMETD II yang berlangsung 29 Desember 2025 sampai 9 Januari 2026 dan dipakai sebagai dasar penyesuaian laporan posisi keuangan 31 Januari 2026. Daftar pemegang saham yang dipakai adalah per 31 Januari 2026. Risalah RUPST 22 Mei 2026 melaporkan hasil PMHMETD tersebut senilai Rp6,02 triliun, termasuk penyertaan lahan non-tunai dari PT Angkasa Pura Indonesia.",
       "sumber": [
         {
-          "judul": "Keterbukaan informasi tambahan GMFI 2026 (RUPS)",
-          "url": "https://gmf-aeroasia.co.id/cfind/source/files/rups/2026/gmfi%20-%20tambahan%20keterbukaan%20informasi%201.pdf",
-          "diakses": "2026-11-30"
+          "judul": "Keterbukaan informasi tambahan GMFI 2026 (laporan posisi 31 Januari 2026 dan PMHMETD)",
+          "url": "https://www.gmf-aeroasia.co.id/cfind/source/files/rups/2026/gmfi%20-%20tambahan%20keterbukaan%20informasi%201.pdf",
+          "diakses": "2026-12-30"
+        },
+        {
+          "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 (RUPST 22 Mei 2026, laporan PMHMETD)",
+          "url": "https://www.gmf-aeroasia.co.id/cfind/source/files/rups/2026/ringkasan%20risalah%20rupst%2022%20mei%202026.pdf",
+          "diakses": "2026-12-30"
         }
       ]
     },
     {
       "tanggal": "2026-05-25",
-      "jenis": "Rights issue",
-      "judul": "Penambahan modal dengan memberikan HMETD (PMHMETD) sebagai aksi korporasi pendahuluan",
-      "ringkasan": "Aksi korporasi pendahuluan berupa penambahan modal dengan memberikan hak memesan efek terlebih dahulu (PMHMETD) menjadi dasar pertimbangan laporan posisi 31 Januari 2026, dengan daftar pemegang saham per 31 Januari 2026.",
+      "jenis": "Lainnya",
+      "judul": "Rencana kuasi reorganisasi dan pengurangan modal (RUPSLB 2026)",
+      "ringkasan": "Keterbukaan informasi 25 Mei 2026 memuat rencana kuasi reorganisasi: saldo laba negatif ditutup dengan penurunan nilai nominal saham tanpa mengurangi jumlah saham beredar. Sisa saldo laba negatif setelah eliminasi tercatat AS$212.164.337. Jadwal awal RUPSLB 1 Juli 2026, lalu ditunda (pengumuman 29 Juni 2026).",
       "sumber": [
         {
-          "judul": "Keterbukaan informasi tambahan GMFI 2026 (RUPS)",
-          "url": "https://gmf-aeroasia.co.id/cfind/source/files/rups/2026/gmfi%20-%20tambahan%20keterbukaan%20informasi%201.pdf",
-          "diakses": "2026-11-30"
+          "judul": "Keterbukaan informasi kuasi reorganisasi (25 Mei 2026)",
+          "url": "https://www.gmf-aeroasia.co.id/cfind/source/files/rups/2026/keterbukaan%20informasi%20kuasi%20reorganisasi.pdf",
+          "diakses": "2026-12-30"
+        },
+        {
+          "judul": "Pengumuman penundaan RUPSLB 1 Juli 2026 (29 Juni 2026)",
+          "url": "https://www.gmf-aeroasia.co.id/cfind/source/files/investor-relations/rups-report/29-juni-2026/gmfi%20-%20penundaan%20rupslb%201%20juli%202026%20.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-05-22",
+      "jenis": "Lainnya",
+      "judul": "RUPSLB 22 Mei 2026: perubahan anggaran dasar (KBLI 2025 dan penyelarasan)",
+      "ringkasan": "RUPSLB 22 Mei 2026 menyetujui penyesuaian anggaran dasar sesuai surat BP BUMN dan Danantara Asset Management, KBLI 2025, dan penyelarasan dengan anggaran dasar PT Garuda Indonesia (Persero) Tbk. Perubahan ini disahkan dalam Akta No. 9 tanggal 18 Juni 2026 dan dicatat di Kemenkum pada 23 Juni 2026.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPSLB 2026 (RUPSLB 22 Mei 2026)",
+          "url": "https://www.gmf-aeroasia.co.id/cfind/source/files/rups/2026/ringkasan%20risalah%20rupslb%2022%20mei%202026.pdf",
+          "diakses": "2026-12-30"
+        },
+        {
+          "judul": "Keterbukaan informasi tambahan GMFI 2026 (Akta No. 9/2026)",
+          "url": "https://www.gmf-aeroasia.co.id/cfind/source/files/rups/2026/gmfi%20-%20tambahan%20keterbukaan%20informasi%201.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-07-28",
+      "jenis": "Lainnya",
+      "judul": "RUPSLB 28 Juli 2026: persetujuan kuasi reorganisasi dan pengurangan modal",
+      "ringkasan": "RUPSLB 28 Juli 2026 menyetujui kuasi reorganisasi dan pengurangan modal dasar, modal ditempatkan, dan modal disetor melalui penurunan nilai nominal saham, serta perubahan Pasal 4 ayat (1), (2), dan (3) anggaran dasar. Rapat ini pengganti RUPSLB 1 Juli 2026 yang ditunda.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPSLB 2026 (RUPSLB 28 Juli 2026)",
+          "url": "https://www.gmf-aeroasia.co.id/cfind/source/files/rups/2026/ringkasan%20risalah%20gmf%20rupslb%2028%20juli%2026.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-12-08",
+      "jenis": "Rights issue",
+      "judul": "RUPSLB 8 Desember 2026: setujui PMHMETD hingga 22.029.751.488 saham Seri B",
+      "ringkasan": "RUPSLB 8 Desember 2026 menyetujui penambahan modal dengan memberikan HMETD (PMHMETD) dengan menerbitkan sebanyak-banyaknya 22.029.751.488 saham Seri B bernilai nominal Rp19 per saham. Dewan Komisaris diberi kewenangan menetapkan jumlah final saham, harga pelaksanaan, dan rasio HMETD. Ringkasan risalah ditandatangani 10 Desember 2026.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPSLB (RUPSLB 8 Desember 2026)",
+          "url": "https://www.gmf-aeroasia.co.id/cfind/source/files/8-desember-2026/ringkasan%20risalah%20gmf%20rupslb.pdf",
+          "diakses": "2026-12-30"
         }
       ]
     }
   ],
   "laporan_keuangan": {
-    "periode": "31 Maret 2026 (3 bulan)",
-    "pembanding_lr": "31 Maret 2025 (3 bulan)",
+    "periode": "30 Juni 2026 (6 bulan)",
+    "pembanding_lr": "30 Juni 2025 (6 bulan)",
     "pembanding_neraca": "31 Desember 2025",
     "satuan": "dolar AS",
     "format": "umum",
-    "audit": "Tidak diaudit (konsolidasian)",
+    "audit": "Tidak diaudit (konsolidasian interim)",
     "pos": {
       "aset": [
-        910188798,
+        826496513,
         812980121
       ],
       "pendapatan": [
-        114939368,
-        95361672
+        270288955,
+        178955312
       ],
       "beban_usaha": [
-        5203132,
-        6039134
+        13375277,
+        13130419
       ],
       "laba_bersih": [
-        6752726,
-        3796485
+        10813974,
+        8758757
       ],
       "liabilitas": [
-        769612273,
+        681876423,
         698413061
       ]
     },
@@ -68,12 +122,12 @@
       "laba_bersih": "Laba tahun berjalan yang diatribusikan ke pemilik entitas induk",
       "liabilitas": "Total liabilitas"
     },
-    "catatan": "Angka dalam dolar AS penuh. Laporan 31 Desember 2025 (diaudit) menunjukkan pendapatan US$491,9 juta untuk 2025; laba tahun berjalan yang diatribusikan ke pemilik entitas induk US$33,9 juta.",
+    "catatan": "Angka dalam dolar AS penuh. Beban usaha hanya memakai baris 'beban operasional', sama dengan pembaruan laporan 31 Maret 2026. Beban pegawai (64.412.638), beban material (116.652.145), beban subkontrak (41.033.084), dan beban penyusutan (6.973.907) tidak dimasukkan karena bagian dari biaya operasi utama, bukan beban usaha. Laba tahun berjalan total US$10.814.513 (2025: US$8.765.419). Laporan 31 Desember 2025 (diaudit) menunjukkan pendapatan US$491,9 juta dan laba tahun berjalan yang diatribusikan ke pemilik entitas induk US$33,9 juta.",
     "sumber": [
       {
-        "judul": "Laporan keuangan konsolidasian interim 31 Maret 2026 (tidak diaudit)",
-        "url": "https://www.gmf-aeroasia.co.id/cfind/source/files/investor-relations/laporan-keuangan/2026/surat%20pernyataan%20direksi%20-%20fs%20gmfi%20q1%20mar%2026.pdf",
-        "diakses": "2026-11-30"
+        "judul": "Laporan keuangan konsolidasian interim 30 Juni 2026",
+        "url": "https://www.gmf-aeroasia.co.id/cfind/source/files/investor-relations/laporan-keuangan/2026/doc-20260915-wa0002.pdf",
+        "diakses": "2026-12-30"
       }
     ]
   },

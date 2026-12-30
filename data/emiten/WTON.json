@@ -4,8 +4,169 @@
   "sektor": "Material dasar",
   "situs_resmi": "https://investor.wika-beton.co.id",
   "status_data": "sebagian",
-  "catatan": "Laporan keuangan lengkap 30 September 2026 belum ditemukan. Yang tersedia hanya surat pernyataan direksi tanpa angka, sehingga belum ada entri laporan keuangan baru.",
-  "aksi_korporasi": [],
-  "laporan_keuangan": null,
-  "perubahan_manajemen": []
+  "catatan": "Diperbarui 2026-12-30. Laporan keuangan konsolidasian interim 30 September 2026 (tidak diaudit) sekarang sudah bisa dibaca lengkap dari dokumen laporan di situs resmi, bukan hanya data ringkas dan surat pernyataan direksi seperti pada pembaruan sebelumnya. Angka sudah dicek ulang terhadap dokumen itu. Ringkasan risalah RUPST 13 Mei 2026 dan jadwal dividen juga sudah diverifikasi dari dokumennya. Perubahan pengurus dari informasi material 15 Februari 2026 juga sudah diverifikasi. Status belum lengkap karena aksi korporasi lain tahun 2026 (misalnya buyback atau transaksi material) belum diperiksa.",
+  "aksi_korporasi": [
+    {
+      "tanggal": "2026-05-13",
+      "jenis": "Dividen",
+      "judul": "Dividen tunai tahun buku 2025: Rp0,46 per saham (total sekitar Rp4,01 miliar)",
+      "ringkasan": "RUPST 13 Mei 2026 menetapkan 10% dari laba bersih 2025 yang dapat diatribusikan kepada pemilik entitas induk (Rp40,02 miliar) sebagai dividen tunai, yaitu Rp4.009.114.636 atau sekitar Rp0,46 per saham. Sisanya 90% dicatat sebagai cadangan lainnya. Cum dividen pasar reguler dan negosiasi 25 Mei 2026, ex dividen 26 Mei 2026, cum dividen pasar tunai 29 Mei 2026, ex dividen pasar tunai 2 Juni 2026, tanggal pencatatan 29 Mei 2026, dan pembayaran 12 Juni 2026.",
+      "sumber": [
+        {
+          "judul": "Pengumuman ringkasan risalah RUPST dan jadwal serta tata cara pembayaran dividen tunai tahun buku 2025 (18 Mei 2026)",
+          "url": "https://investor.wika-beton.co.id/cdn/announcements/2026/ringkasan-risalah-rapat-umum-para-pemegang-saham-tahunan-438cc83f.pdf",
+          "diakses": "2026-12-30"
+        },
+        {
+          "judul": "Keterbukaan informasi terkait aksi korporasi dividen tunai (18 Mei 2026)",
+          "url": "https://investor.wika-beton.co.id/cdn/announcements/2026/keterbukaan-informasi-terkait-aksi-korporasi-dividen-tunai-461e597e.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    }
+  ],
+  "laporan_keuangan": {
+    "periode": "30 September 2026 (9 bulan)",
+    "pembanding_lr": "30 September 2025 (9 bulan)",
+    "pembanding_neraca": "31 Desember 2025",
+    "satuan": "rupiah",
+    "format": "umum",
+    "audit": "Tidak diaudit (konsolidasian interim)",
+    "pos": {
+      "aset": [
+        6528805159770,
+        6290468416823
+      ],
+      "pendapatan": [
+        2548626969873,
+        2519605814557
+      ],
+      "beban_usaha": [
+        110439085873,
+        120683306932
+      ],
+      "laba_bersih": [
+        15152230284,
+        8350032541
+      ],
+      "liabilitas": [
+        2837708992758,
+        2604456185536
+      ]
+    },
+    "label": {
+      "pendapatan": "Pendapatan usaha",
+      "beban_usaha": "Jumlah beban usaha",
+      "laba_bersih": "Laba tahun berjalan yang dapat diatribusikan kepada pemilik entitas induk",
+      "liabilitas": "Jumlah liabilitas"
+    },
+    "catatan": "Pendapatan usaha dan beban usaha diambil dari laporan laba rugi konsolidasian interim (beban pokok pendapatan tidak termasuk). Laba bersih tahun berjalan konsolidasian Rp9.153.795.081 (2025: Rp1.342.883.853), dengan kepentingan nonpengendali minus Rp5.998.435.203 sehingga porsi pemilik entitas induk Rp15.152.230.284. Pembanding laba 2025 (Rp8.350.032.541) adalah porsi pemilik entitas induk periode 30 September 2025. Angka diambil dari dokumen laporan lengkap di situs resmi.",
+    "sumber": [
+      {
+        "judul": "Laporan keuangan konsolidasian interim 30 September 2026 (tidak diaudit, PT Wijaya Karya Beton Tbk)",
+        "url": "https://investor.wika-beton.co.id/cdn/announcements/2026/penyampaian-laporan-keuangan-interim-yang-tidak-diaudit-0f2269d3.pdf",
+        "diakses": "2026-12-30"
+      }
+    ]
+  },
+  "perubahan_manajemen": [
+    {
+      "tanggal": "2026-02-15",
+      "jenis": "Meninggal dunia",
+      "nama": "Dwi Gawan Islandhi H.B.",
+      "jabatan": "Komisaris Independen",
+      "ringkasan": "Meninggal dunia pada 15 Februari 2026, menurut informasi material perseroan tanggal 15 Februari 2026. RUPST 13 Mei 2026 mengukuhkan pemberhentiannya terhitung sejak 15 Februari 2026.",
+      "sumber": [
+        {
+          "judul": "Informasi atas meninggalnya Bapak Dwi Gawan Islandhi H.B. selaku Dewan Komisaris Independen Perseroan (15 Februari 2026)",
+          "url": "https://investor.wika-beton.co.id/cdn/announcements/2026/informasi-atas-meninggalnya-bapak-dwi-gawan-islandhi-hb-se-cd4f1cbd.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-05-13",
+      "jenis": "Pemberhentian",
+      "nama": "Agus Pramono",
+      "jabatan": "Direktur Operasi dan Supply Chain Management",
+      "ringkasan": "RUPST 13 Mei 2026 memberhentikan dengan hormat terhitung sejak ditutupnya rapat. Nomenklatur jabatan direktur operasi dan supply chain management dihapus dari susunan direksi.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 dan jadwal dividen (18 Mei 2026)",
+          "url": "https://investor.wika-beton.co.id/cdn/announcements/2026/ringkasan-risalah-rapat-umum-para-pemegang-saham-tahunan-438cc83f.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-05-13",
+      "jenis": "Pemberhentian",
+      "nama": "Tjia Marwan",
+      "jabatan": "Komisaris",
+      "ringkasan": "RUPST 13 Mei 2026 memberhentikan dengan hormat terhitung sejak ditutupnya rapat.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 dan jadwal dividen (18 Mei 2026)",
+          "url": "https://investor.wika-beton.co.id/cdn/announcements/2026/ringkasan-risalah-rapat-umum-para-pemegang-saham-tahunan-438cc83f.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-05-13",
+      "jenis": "Pengangkatan",
+      "nama": "Andrianto",
+      "jabatan": "Komisaris",
+      "ringkasan": "Diangkat RUPST 13 Mei 2026 sejak ditutupnya rapat, dengan masa jabatan sesuai anggaran dasar.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 dan jadwal dividen (18 Mei 2026)",
+          "url": "https://investor.wika-beton.co.id/cdn/announcements/2026/ringkasan-risalah-rapat-umum-para-pemegang-saham-tahunan-438cc83f.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-05-13",
+      "jenis": "Pengangkatan",
+      "nama": "Noor Aljanna Fitri Gayo",
+      "jabatan": "Komisaris Independen",
+      "ringkasan": "Diangkat RUPST 13 Mei 2026 sejak ditutupnya rapat, dengan masa jabatan sesuai anggaran dasar.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 dan jadwal dividen (18 Mei 2026)",
+          "url": "https://investor.wika-beton.co.id/cdn/announcements/2026/ringkasan-risalah-rapat-umum-para-pemegang-saham-tahunan-438cc83f.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-05-13",
+      "jenis": "Pengangkatan",
+      "nama": "Indriani Widiastuti",
+      "jabatan": "Komisaris",
+      "ringkasan": "Diangkat RUPST 13 Mei 2026 sejak ditutupnya rapat, dengan masa jabatan sesuai anggaran dasar.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 dan jadwal dividen (18 Mei 2026)",
+          "url": "https://investor.wika-beton.co.id/cdn/announcements/2026/ringkasan-risalah-rapat-umum-para-pemegang-saham-tahunan-438cc83f.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "tanggal": "2026-05-13",
+      "jenis": "Susunan baru",
+      "nama": "Dewan Komisaris dan Direksi",
+      "jabatan": "Seluruh pengurus",
+      "ringkasan": "Susunan setelah RUPST 13 Mei 2026: Komisaris Utama Wilan Oktavian; Komisaris Andrianto dan Indriani Widiastuti; Komisaris Independen Noor Aljanna Fitri Gayo. Direksi: Direktur Utama Kuntjara; Direktur Pemasaran dan Pengembangan Rija Judaswara; Direktur Keuangan, Human Capital, dan Manajemen Risiko Syailendra Ogan; Direktur Teknik dan Produksi Verly Widiantoro.",
+      "sumber": [
+        {
+          "judul": "Ringkasan Risalah RUPST Tahun Buku 2025 dan jadwal dividen (18 Mei 2026)",
+          "url": "https://investor.wika-beton.co.id/cdn/announcements/2026/ringkasan-risalah-rapat-umum-para-pemegang-saham-tahunan-438cc83f.pdf",
+          "diakses": "2026-12-30"
+        }
+      ]
+    }
+  ]
 }
