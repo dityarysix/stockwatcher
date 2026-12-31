@@ -4,7 +4,7 @@
   "sektor": "Infrastruktur telekomunikasi",
   "situs_resmi": "https://www.ptsmn.co.id/investor-relations",
   "status_data": "lengkap",
-  "catatan": "Informasi buyback diambil dari Catatan 33 laporan keuangan 9M26 dan keterbukaan 17 Desember 2026 yang sudah dibaca. Pengumuman dividen interim 2026 (Rp7,81 per saham, 8 Desember 2026) sudah diverifikasi dari situs. Keterbukaan jadwal dan tata cara pembagian dividen interim berupa lampiran, belum dibuka isinya sehingga tanggal cum, ex, dan pembayaran belum dicatat. RUPST 20 Mei 2026 tidak memuat mata acara perubahan pengurus; RUPSLB 20 Mei 2026 hanya menyetujui perubahan Pasal 3 Anggaran Dasar (KBLI 2025) dan penambahan kegiatan usaha anak usaha PT Profesional Telekomunikasi Indonesia dan PT Iforte Solusi Infotek.",
+  "catatan": "Informasi buyback diambil dari Catatan 33 laporan keuangan 9M26 dan keterbukaan 17 Desember 2026 yang sudah dibaca. Pengumuman dividen interim 2026 (Rp7,81 per saham, 8 Desember 2026) sudah diverifikasi dari situs. Jadwal dan tata cara pembagian dividen interim sudah diverifikasi dari lampiran pengumuman resmi. RUPST 20 Mei 2026 tidak memuat mata acara perubahan pengurus; RUPSLB 20 Mei 2026 hanya menyetujui perubahan Pasal 3 Anggaran Dasar (KBLI 2025) dan penambahan kegiatan usaha anak usaha PT Profesional Telekomunikasi Indonesia dan PT Iforte Solusi Infotek.",
   "aksi_korporasi": [
     {
       "tanggal": "2026-02-02",
@@ -62,12 +62,17 @@
       "tanggal": "2026-12-08",
       "jenis": "Dividen",
       "judul": "Dividen interim tahun buku 2026: Rp7,81 per saham",
-      "ringkasan": "Berdasarkan keputusan sirkuler Dewan Komisaris tanggal 8 Desember 2026, perseroan berencana membagikan dividen tunai interim Rp7,81 per saham untuk tahun buku 2026. Jadwal dan tata cara pembagian dimuat dalam lampiran pengumuman terpisah.",
+      "ringkasan": "Berdasarkan keputusan sirkuler Dewan Komisaris tanggal 8 Desember 2026, perseroan berencana membagikan dividen tunai interim Rp7,81 per saham untuk tahun buku 2026. Jadwal dan tata cara pembagian dimuat dalam lampiran pengumuman terpisah. Jadwal: cum dividen pasar reguler dan negosiasi 16 Desember 2026, cum pasar tunai 18 Desember 2026; ex dividen pasar reguler dan negosiasi 17 Desember 2026, ex pasar tunai 21 Desember 2026; tanggal daftar pemegang saham (recording date) 18 Desember 2026; pembayaran 23 Desember 2026.",
       "sumber": [
         {
           "judul": "Interim Dividend Announcement for Financial Year of 2026 (8 Desember 2026)",
           "url": "https://www.ptsmn.co.id/news-articles/news/detail/interim-dividend-announcement-for-financial-year-of-2026",
           "diakses": "2026-12-30"
+        },
+        {
+          "judul": "Pengumuman jadwal dan tata cara pembagian dividen interim tahun buku 2026",
+          "url": "https://media.protelindo.net//content/general/3.%20Jadwal%20dan%20Tata%20Cara%20Pembagian%20Dividen.pdf",
+          "diakses": "2026-12-31"
         }
       ]
     },
