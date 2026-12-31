@@ -1,6 +1,6 @@
 # Panduan pengumpulan data emiten (Stockwatcher)
 
-Tugasmu: untuk setiap emiten yang ditugaskan, kumpulkan informasi sejak **1 Januari 2026** sampai hari ini (23 November 2026) dari **situs resmi emiten itu saja**, lalu tulis satu file JSON per emiten di `data/emiten/KODE.json`.
+Tugasmu: untuk setiap emiten yang ditugaskan, kumpulkan informasi sejak **1 Januari 2026** sampai hari ini (tanggal pengumpulan dijalankan) dari **situs resmi emiten itu saja**, lalu tulis satu file JSON per emiten di `data/emiten/KODE.json`.
 
 Contoh file yang sudah benar dan menjadi acuan format serta gaya: `data/emiten/BBCA.json`. Baca dulu sebelum mulai.
 
@@ -45,7 +45,7 @@ Tempat umum: menu "Hubungan Investor" / "Investor Relations", "Keterbukaan Infor
 
 ## Format JSON
 
-Ikuti persis struktur BBCA.json: `kode`, `nama`, `sektor`, `situs_resmi` (URL halaman Hubungan Investor), `status_data` (`lengkap` | `sebagian` | `tidak_dapat_diakses`), `catatan`, `aksi_korporasi`, `laporan_keuangan` (objek atau `null`), `perubahan_manajemen`. Setiap entri wajib punya `sumber`: daftar `{judul, url, diakses: "2026-11-23"}` yang menunjuk dokumen asli di situs resmi.
+Ikuti persis struktur BBCA.json: `kode`, `nama`, `sektor`, `situs_resmi` (URL halaman Hubungan Investor), `status_data` (`lengkap` | `sebagian` | `tidak_dapat_diakses`), `catatan`, `aksi_korporasi`, `laporan_keuangan` (objek atau `null`), `perubahan_manajemen`. Setiap entri wajib punya `sumber`: daftar `{judul, url, diakses: "YYYY-MM-DD"}` (tanggal dokumen diakses) yang menunjuk dokumen asli di situs resmi.
 
 Setelah menulis file, validasi dengan:
 

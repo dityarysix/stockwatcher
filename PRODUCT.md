@@ -16,7 +16,7 @@ Investor ritel pemula di Indonesia. Mereka ingin tahu apa yang sedang terjadi pa
 
 ## Product Purpose
 
-Cek Saham merangkum keterbukaan informasi 100 emiten Bursa Efek Indonesia sejak 1 Januari 2026 ke dalam tiga bagian: aksi korporasi, laporan keuangan, dan perubahan manajemen. Keberhasilannya diukur dari seberapa cepat pembaca memahami apa yang terjadi pada sebuah emiten dan dari mana informasinya berasal.
+Cek Saham merangkum keterbukaan informasi 116 emiten Bursa Efek Indonesia sejak 1 Januari 2026 ke dalam tiga bagian: aksi korporasi, laporan keuangan, dan perubahan manajemen. Keberhasilannya diukur dari seberapa cepat pembaca memahami apa yang terjadi pada sebuah emiten dan dari mana informasinya berasal.
 
 ## Positioning
 
