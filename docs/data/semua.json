@@ -9106,7 +9106,7 @@
    "sektor": "Infrastruktur telekomunikasi",
    "situs_resmi": "https://www.mitratel.co.id/informasi-kepada-investor/",
    "status_data": "lengkap",
-   "catatan": "Dua dokumen (pengunduran diri komisaris April 2026 dan informasi perubahan pengurus Juli 2026) tersedia dalam bentuk gambar tanpa teks dan belum diringkas; perubahan pengurus diambil dari ringkasan risalah RUPS Tahunan. Keterbukaan rencana pembelian kembali saham 30 November 2026 sudah dibaca langsung dari dokumen (berupa gambar) dan dicatat sebagai aksi korporasi.",
+   "catatan": "Surat pengunduran diri komisaris (14 April 2026) dan informasi perubahan pengurus (2 Juli 2026) sudah dibaca dan dicocokkan dengan entri pengurus. Keterbukaan rencana pembelian kembali saham 30 November 2026 sudah dibaca dan dicatat sebagai aksi korporasi. Laporan hasil program kepemilikan saham karyawan Tahap III (27 November 2026) berbentuk gambar dan belum diringkas.",
    "aksi_korporasi": [
     {
      "tanggal": "2026-06-30",
@@ -9223,15 +9223,20 @@
    "perubahan_manajemen": [
     {
      "tanggal": "2026-04-13",
-     "jenis": "Pemberhentian",
+     "jenis": "Pengunduran diri",
      "nama": "Faisal Amir Masduki",
      "jabatan": "Komisaris",
-     "ringkasan": "Pemberhentiannya berlaku efektif 13 April 2026 dan dikukuhkan RUPS Tahunan 30 Juni 2026.",
+     "ringkasan": "Surat pengunduran diri diterima 13 April 2026 dan dilaporkan ke OJK pada 14 April 2026. Pengunduran diri dikukuhkan RUPS Tahunan 30 Juni 2026.",
      "sumber": [
       {
        "judul": "Ringkasan Risalah RUPS Tahunan MTEL 30 Juni 2026",
        "url": "https://www.mitratel.co.id/wp-content/uploads/2026/07/Ina_Ringkasan-Risalah-RUPST-2025.pdf",
        "diakses": "2026-11-23"
+      },
+      {
+       "judul": "Laporan pengunduran diri komisaris (14 April 2026)",
+       "url": "https://www.mitratel.co.id/wp-content/uploads/2026/04/Informasi-Perihal-Pengunduran-Diri-Komisaris.pdf",
+       "diakses": "2026-12-31"
       }
      ]
     },
@@ -9260,6 +9265,18 @@
        "judul": "Ringkasan Risalah RUPS Tahunan MTEL 30 Juni 2026",
        "url": "https://www.mitratel.co.id/wp-content/uploads/2026/07/Ina_Ringkasan-Risalah-RUPST-2025.pdf",
        "diakses": "2026-11-23"
+      }
+     ]
+    },
+    {
+     "tanggal": "2026-06-30",
+     "jenis": "Susunan baru",
+     "ringkasan": "Susunan setelah RUPS Tahunan 30 Juni 2026: Komisaris Utama Fadli Tri Hartono; Komisaris Ibnu Sulistyo Riza Pradipto, Mira Tayyiba, dan Ratu Isyana Bagoes Oka; Komisaris Independen Gunawan Susanto. Direktur Utama Theodorus Ardi Hartoko; Direktur Keuangan dan Manajemen Risiko Ian Sigit Kurniawan; Direktur Operasi dan Pembangunan Hastining Bagyo Astuti; Direktur Bisnis Agus Winarno; Direktur Investasi Noorhayati Candrasuci; Direktur Pengelolaan Aset Fandi Wijaya.",
+     "sumber": [
+      {
+       "judul": "Informasi perubahan pengurus (2 Juli 2026)",
+       "url": "https://www.mitratel.co.id/wp-content/uploads/2026/07/Informasi-Perubahan-Pengurus-MTEL.pdf",
+       "diakses": "2026-12-31"
       }
      ]
     }
